@@ -1,0 +1,60 @@
+{
+  "_id": "33mspb20m4RL1bXO",
+  "name": "Short Bow",
+  "type": "weapon",
+  "img": "systems/ose/assets/default/weapon.png",
+  "system": {
+    "damage": "1d6",
+    "description": "<p>Fires arrows (quiver of 20, 5 gp). Weight includes 20 arrows.</p>",
+    "tags": [
+      {
+        "title": "Two-handed",
+        "value": "Two-handed",
+        "label": "Two-handed"
+      }
+    ],
+    "equipped": false,
+    "save": "",
+    "range": {
+      "short": 50,
+      "medium": 100,
+      "long": 150
+    },
+    "bonus": 0,
+    "pattern": "transparent",
+    "missile": true,
+    "melee": false,
+    "slow": false,
+    "counter": {
+      "value": 0,
+      "max": 0
+    },
+    "cost": 25,
+    "containerId": "",
+    "quantity": {
+      "value": 1,
+      "max": 0
+    },
+    "weight": 30,
+    "itemslots": 2
+  },
+  "effects": [],
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!33mspb20m4RL1bXO"
+}

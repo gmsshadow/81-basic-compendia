@@ -1,0 +1,38 @@
+{
+  "_id": "PGgDI0306JsbouxR",
+  "name": "Protection from Evil",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "",
+    "lvl": 1,
+    "class": "Magic-User",
+    "castAs": "",
+    "duration": "6 turns",
+    "range": "Caster only",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>As the clerical spell: −1 to hit the caster and +1 to their saves against enchanted or evil attackers, and enchanted monsters cannot touch them.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 100,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!PGgDI0306JsbouxR"
+}

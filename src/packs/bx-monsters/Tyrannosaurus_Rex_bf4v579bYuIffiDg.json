@@ -1,0 +1,175 @@
+{
+  "_id": "bf4v579bYuIffiDg",
+  "name": "Tyrannosaurus Rex",
+  "type": "monster",
+  "img": "icons/svg/mystery-man.svg",
+  "sort": 0,
+  "system": {
+    "retainer": {
+      "enabled": false,
+      "loyalty": 0,
+      "wage": ""
+    },
+    "hp": {
+      "hd": "20d8",
+      "value": 90,
+      "max": 90
+    },
+    "ac": {
+      "value": 3,
+      "mod": 0
+    },
+    "aac": {
+      "value": 16,
+      "mod": 0
+    },
+    "thac0": {
+      "value": 6,
+      "bba": 13,
+      "mod": {
+        "missile": 0,
+        "melee": 0
+      }
+    },
+    "saves": {
+      "death": {
+        "value": 6
+      },
+      "wand": {
+        "value": 7
+      },
+      "paralysis": {
+        "value": 8
+      },
+      "breath": {
+        "value": 8
+      },
+      "spell": {
+        "value": 10
+      }
+    },
+    "movement": {
+      "base": 120,
+      "value": ""
+    },
+    "initiative": {
+      "value": 0,
+      "mod": 0
+    },
+    "languages": {
+      "value": []
+    },
+    "details": {
+      "biography": "<p><em>Prehistoric Animal</em></p><table><tr><th>Armour Class</th><td>3</td></tr><tr><th>Hit Dice</th><td>20 (G)</td></tr><tr><th>Move</th><td>120’ (40’)</td></tr><tr><th>Attacks</th><td>1 bite</td></tr><tr><th>Damage</th><td>6-36</td></tr><tr><th>No. Appearing</th><td>0 (1, V x3)</td></tr><tr><th>Save As</th><td>Fighter 10</td></tr><tr><th>Morale</th><td>11</td></tr><tr><th>Treasure Type</th><td>V x3</td></tr><tr><th>Alignment</th><td>Neutral</td></tr><tr><th>XP</th><td>2000</td></tr></table><p>Special abilities and full description: <strong>B/X Rules Omnibus, page 116</strong>.</p>",
+      "alignment": "Neutral",
+      "xp": 2000,
+      "specialAbilities": 0,
+      "treasure": {
+        "table": "",
+        "type": "V x3"
+      },
+      "appearing": {
+        "d": "",
+        "w": "1"
+      },
+      "morale": 11,
+      "movement": "120’ (40’)"
+    },
+    "attacks": "1 bite",
+    "spells": {
+      "enabled": false
+    },
+    "config": {}
+  },
+  "prototypeToken": {
+    "name": "Tyrannosaurus Rex",
+    "displayName": 20,
+    "actorLink": false,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "hp"
+    },
+    "lockRotation": true,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg",
+      "fit": "contain"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "PhvsoVNPrOoUyzb2",
+      "name": "Bite",
+      "type": "weapon",
+      "img": "systems/ose/assets/default/weapon.png",
+      "sort": 400000,
+      "flags": {},
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "ose",
+        "systemVersion": "3.7.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!bf4v579bYuIffiDg.PhvsoVNPrOoUyzb2",
+      "system": {
+        "description": "",
+        "quantity": {
+          "value": 1,
+          "max": 0
+        },
+        "weight": 0,
+        "cost": 0,
+        "containerId": "",
+        "save": "",
+        "equipped": false,
+        "range": {
+          "short": 0,
+          "medium": 0,
+          "long": 0
+        },
+        "pattern": "green",
+        "damage": "6d6",
+        "bonus": 0,
+        "tags": [],
+        "slow": false,
+        "missile": false,
+        "melee": true,
+        "counter": {
+          "value": 1,
+          "max": 1
+        },
+        "itemslots": 1
+      }
+    }
+  ],
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!actors!bf4v579bYuIffiDg"
+}

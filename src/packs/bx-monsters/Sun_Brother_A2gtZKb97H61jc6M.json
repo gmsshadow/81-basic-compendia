@@ -1,0 +1,175 @@
+{
+  "_id": "A2gtZKb97H61jc6M",
+  "name": "Sun Brother",
+  "type": "monster",
+  "img": "icons/svg/mystery-man.svg",
+  "sort": 0,
+  "system": {
+    "retainer": {
+      "enabled": false,
+      "loyalty": 0,
+      "wage": ""
+    },
+    "hp": {
+      "hd": "10d8",
+      "value": 45,
+      "max": 45
+    },
+    "ac": {
+      "value": 0,
+      "mod": 0
+    },
+    "aac": {
+      "value": 19,
+      "mod": 0
+    },
+    "thac0": {
+      "value": 11,
+      "bba": 8,
+      "mod": {
+        "missile": 0,
+        "melee": 0
+      }
+    },
+    "saves": {
+      "death": {
+        "value": 6
+      },
+      "wand": {
+        "value": 7
+      },
+      "paralysis": {
+        "value": 8
+      },
+      "breath": {
+        "value": 8
+      },
+      "spell": {
+        "value": 10
+      }
+    },
+    "movement": {
+      "base": 120,
+      "value": ""
+    },
+    "initiative": {
+      "value": 0,
+      "mod": 0
+    },
+    "languages": {
+      "value": []
+    },
+    "details": {
+      "biography": "<p><em>Humanoid</em></p><table><tr><th>Armour Class</th><td>0</td></tr><tr><th>Hit Dice</th><td>10* - 14* (L)</td></tr><tr><th>Move</th><td>120’ (40’)</td></tr><tr><th>Attacks</th><td>1 weapon</td></tr><tr><th>Damage</th><td>1-8+3 or by weapon +3</td></tr><tr><th>No. Appearing</th><td>1 (1)</td></tr><tr><th>Save As</th><td>Fighter 10-14</td></tr><tr><th>Morale</th><td>9 (12)</td></tr><tr><th>Treasure Type</th><td>Nil</td></tr><tr><th>Alignment</th><td>Lawful</td></tr><tr><th>XP</th><td>2300</td></tr></table><p>Special abilities and full description: <strong>B/X Rules Omnibus, page 114</strong>.</p>",
+      "alignment": "Lawful",
+      "xp": 2300,
+      "specialAbilities": 2,
+      "treasure": {
+        "table": "",
+        "type": ""
+      },
+      "appearing": {
+        "d": "1",
+        "w": "1"
+      },
+      "morale": 9,
+      "movement": "120’ (40’)"
+    },
+    "attacks": "1 weapon",
+    "spells": {
+      "enabled": false
+    },
+    "config": {}
+  },
+  "prototypeToken": {
+    "name": "Sun Brother",
+    "displayName": 20,
+    "actorLink": false,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "hp"
+    },
+    "lockRotation": true,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg",
+      "fit": "contain"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "xSXVBfQ1LbheUYaQ",
+      "name": "Weapon",
+      "type": "weapon",
+      "img": "systems/ose/assets/default/weapon.png",
+      "sort": 400000,
+      "flags": {},
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "ose",
+        "systemVersion": "3.7.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!A2gtZKb97H61jc6M.xSXVBfQ1LbheUYaQ",
+      "system": {
+        "description": "",
+        "quantity": {
+          "value": 1,
+          "max": 0
+        },
+        "weight": 0,
+        "cost": 0,
+        "containerId": "",
+        "save": "",
+        "equipped": false,
+        "range": {
+          "short": 0,
+          "medium": 0,
+          "long": 0
+        },
+        "pattern": "green",
+        "damage": "1d8",
+        "bonus": 0,
+        "tags": [],
+        "slow": false,
+        "missile": false,
+        "melee": true,
+        "counter": {
+          "value": 1,
+          "max": 1
+        },
+        "itemslots": 1
+      }
+    }
+  ],
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!actors!A2gtZKb97H61jc6M"
+}

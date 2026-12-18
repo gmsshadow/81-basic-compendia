@@ -1,0 +1,139 @@
+{
+  "_id": "7OFv3NijiCzcCIUS",
+  "name": "81 Basic on Old-School Essentials",
+  "pages": [
+    {
+      "_id": "iafBuRkjpwhZyGeu",
+      "name": "Setup and use",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "\n<p>This module adds 1981 <em>Basic and Expert</em> (B/X) content to the <strong>Old-School Essentials</strong> system. OSE is itself a restatement of B/X, so the system's core rules (saves, THAC0, initiative, encumbrance, morale) already match. This module supplies B/X classes, spells, equipment, monsters and tables.</p>\n<h2>Recommended system settings</h2>\n<ul>\n<li><strong>Ascending AC:</strong> off. B/X uses descending Armour Class and the attack matrix, which equals THAC0.</li>\n<li><strong>Initiative:</strong> Group (d6 per side). Individual initiative is the B/X optional rule.</li>\n<li><strong>Encumbrance:</strong> Basic (armour-based movement) or Detailed (coin weights). Both match B/X; Detailed adds 80 coins for miscellaneous gear, exactly as B/X does.</li>\n<li><strong>Morale:</strong> on if you use the optional B/X morale rule.</li>\n<li><strong>Multiple classes:</strong> off. B/X has no multi-classing.</li>\n<li><strong>Advanced hit dice:</strong> off.</li>\n</ul>\n<h2>Using the compendia</h2>\n<ul>\n<li><strong>B/X Classes:</strong> drag a class onto a character. Saves, THAC0, hit dice, spell slots, XP, titles and level-up come from the class's B/X tables. You'll be offered the class's abilities.</li>\n<li><strong>B/X Class Abilities:</strong> thief skills read their chance from the class table at the thief's current level.</li>\n<li><strong>B/X Spells:</strong> cleric and magic-user/elf lists, levels 1–6, plus the NPC-only higher level spells.</li>\n<li><strong>B/X Equipment:</strong> B/X prices, weights in coins, variable weapon damage and missile ranges. Two-handed weapons are marked Slow, because in B/X their wielder always loses initiative.</li>\n<li><strong>B/X Monsters:</strong> the monster list with stats, saves, THAC0 and XP calculated from the B/X tables. Each entry gives the page of the B/X Rules Omnibus for its full description.</li>\n</ul>\n"
+      },
+      "sort": 100000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "ose",
+        "systemVersion": "3.7.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "category": null,
+      "_key": "!journal.pages!7OFv3NijiCzcCIUS.iafBuRkjpwhZyGeu"
+    },
+    {
+      "_id": "7kHN2Gx0yNA6WwWx",
+      "name": "Rule differences from OSE",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "\n<p>Checked against the OSE system's built-in Classic Fantasy tables. Everything else matched.</p>\n<ul>\n<li><strong>Thief 5th level XP:</strong> 10,000 here (from the B/X Omnibus); OSE uses 9,600.</li>\n<li><strong>Thief Hide in Shadows at 6th:</strong> 35% here; OSE uses 36%.</li>\n<li><strong>Turning undead:</strong> indexed by undead type (Skeleton to Vampire) rather than by Hit Dice.</li>\n<li><strong>Weapon qualities:</strong> OSE's Brace, Charge, Splash and Reload are not B/X rules and are not used. Two-handed weapons are marked Slow (always lose initiative), and clerics' weapons are marked Blunt.</li>\n<li><strong>Weapon list:</strong> B/X has the flail (two-handed, 1d8) and lance, and no war hammer two-handed variants.</li>\n<li><strong>Elf and halfling XP bonuses:</strong> elf 5% with STR 13 and INT 13, or 10% with STR 13 and INT 16; halfling 5% with STR or DEX 13, or 10% with both.</li>\n<li><strong>Ability score adjustment:</strong> B/X lets a player lower some scores by 2 to raise a prime requisite by 1. Apply this by hand when creating a character.</li>\n</ul>\n"
+      },
+      "sort": 200000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "ose",
+        "systemVersion": "3.7.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "category": null,
+      "_key": "!journal.pages!7OFv3NijiCzcCIUS.7kHN2Gx0yNA6WwWx"
+    },
+    {
+      "_id": "y5713sW3VgK5fjvn",
+      "name": "Quick reference",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<h2>Character attacks (roll needed to hit AC)</h2><table><thead><tr><th>Attacker</th><th>9</th><th>8</th><th>7</th><th>6</th><th>5</th><th>4</th><th>3</th><th>2</th><th>1</th><th>0</th><th>-1</th><th>-2</th><th>-3</th></tr></thead><tbody><tr><td>Normal man</td><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td><td>17</td><td>18</td><td>19</td><td>20</td><td>20</td><td>20</td><td>20</td></tr><tr><td>F 1–3 · C/T 1–4 · MU 1–5</td><td>10</td><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td><td>17</td><td>18</td><td>19</td><td>20</td><td>20</td><td>20</td></tr><tr><td>F 4–6 · C/T 5–8 · MU 6–10</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td><td>17</td><td>18</td><td>19</td><td>20</td></tr><tr><td>F 7–9 · C/T 9–12 · MU 11–15</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td><td>17</td></tr><tr><td>F 10–12 · C/T 13–16 · MU 16+</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td></tr><tr><td>F 13–15 · C/T 17+</td><td>2</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td><td>13</td></tr></tbody></table><p>Dwarves, elves and halflings attack as fighters; thieves as clerics.</p><h2>Ability score adjustments</h2><table><thead><tr><th>Score</th><th>Adjustment</th><th>Dex initiative (optional)</th><th>Cha reactions</th><th>Max retainers</th><th>Retainer morale</th></tr></thead><tbody><tr><td>3</td><td>−3</td><td>−2</td><td>−2</td><td>1</td><td>4</td></tr><tr><td>4–5</td><td>−2</td><td>−1</td><td>−1</td><td>2</td><td>5</td></tr><tr><td>6–8</td><td>−1</td><td>−1</td><td>−1</td><td>3</td><td>6</td></tr><tr><td>9–12</td><td>0</td><td>0</td><td>0</td><td>4</td><td>7</td></tr><tr><td>13–15</td><td>+1</td><td>+1</td><td>+1</td><td>5</td><td>8</td></tr><tr><td>16–17</td><td>+2</td><td>+1</td><td>+1</td><td>6</td><td>9</td></tr><tr><td>18</td><td>+3</td><td>+2</td><td>+2</td><td>7</td><td>10</td></tr></tbody></table><p>The adjustment column applies to Strength (melee hit, damage, opening doors), Dexterity (missile hit, AC, as a bonus to AC), Constitution (hit points per die) and Wisdom (saves against magic).</p><h2>XP for monsters</h2><table><thead><tr><th>Hit Dice</th><th>Base XP</th><th>Per asterisk</th></tr></thead><tbody><tr><td>Under 1</td><td>5</td><td>1</td></tr><tr><td>1</td><td>10</td><td>3</td></tr><tr><td>1+</td><td>15</td><td>4</td></tr><tr><td>2</td><td>20</td><td>5</td></tr><tr><td>2+</td><td>25</td><td>10</td></tr><tr><td>3</td><td>35</td><td>15</td></tr><tr><td>3+</td><td>50</td><td>25</td></tr><tr><td>4</td><td>75</td><td>50</td></tr><tr><td>4+</td><td>125</td><td>75</td></tr><tr><td>5</td><td>175</td><td>125</td></tr><tr><td>5+</td><td>225</td><td>175</td></tr><tr><td>6</td><td>275</td><td>225</td></tr><tr><td>6+</td><td>350</td><td>300</td></tr><tr><td>7</td><td>450</td><td>400</td></tr><tr><td>7+</td><td>550</td><td>475</td></tr><tr><td>8</td><td>650</td><td>550</td></tr><tr><td>8+</td><td>775</td><td>625</td></tr><tr><td>9 to 10+</td><td>900</td><td>700</td></tr><tr><td>11 to 12+</td><td>1100</td><td>800</td></tr><tr><td>13 to 16+</td><td>1350</td><td>950</td></tr><tr><td>17 to 20+</td><td>2000</td><td>1150</td></tr><tr><td>21+</td><td>2500</td><td>2000</td></tr></tbody></table><p>Above 21 HD, add 250 to both columns per extra Hit Die.</p><h2>Encumbrance and movement</h2><table><thead><tr><th>Load</th><th>Normal (per turn)</th><th>Encounter (per round)</th></tr></thead><tbody><tr><td>Up to 400 cn, or unarmoured</td><td>120′</td><td>40′</td></tr><tr><td>401–600 cn, or leather armour</td><td>90′</td><td>30′</td></tr><tr><td>601–800 cn, or metal armour</td><td>60′</td><td>20′</td></tr><tr><td>801–1,600 cn, or metal armour and treasure</td><td>30′</td><td>10′</td></tr></tbody></table>"
+      },
+      "sort": 300000,
+      "flags": {},
+      "ownership": {
+        "default": -1
+      },
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "ose",
+        "systemVersion": "3.7.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "category": null,
+      "_key": "!journal.pages!7OFv3NijiCzcCIUS.y5713sW3VgK5fjvn"
+    }
+  ],
+  "sort": 0,
+  "categories": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!7OFv3NijiCzcCIUS"
+}

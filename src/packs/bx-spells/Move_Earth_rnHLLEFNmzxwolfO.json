@@ -1,0 +1,38 @@
+{
+  "_id": "rnHLLEFNmzxwolfO",
+  "name": "Move Earth",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "",
+    "lvl": 6,
+    "class": "Magic-User",
+    "castAs": "",
+    "duration": "6 turns",
+    "range": "240′",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>Outdoors, moves soil (not rock) at 60′ per turn, reshaping hills, ditches and ramparts.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 600,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!rnHLLEFNmzxwolfO"
+}

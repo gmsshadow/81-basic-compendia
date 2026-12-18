@@ -1,0 +1,110 @@
+{
+  "_id": "0aT1AdzdcMMwueaX",
+  "name": "Rest Healing (1d6)",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "Each full day of complete rest.",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "sort": 0,
+  "results": [
+    {
+      "_id": "0nPoG3Cosb7ePIze",
+      "type": "text",
+      "name": "1 hp recovered",
+      "img": "icons/svg/d20-black.svg",
+      "description": "",
+      "weight": 2,
+      "range": [
+        1,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "ose",
+        "systemVersion": "3.7.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "documentUuid": null,
+      "_key": "!tables.results!0aT1AdzdcMMwueaX.0nPoG3Cosb7ePIze"
+    },
+    {
+      "_id": "hd096hltcXCkHDHJ",
+      "type": "text",
+      "name": "2 hp recovered",
+      "img": "icons/svg/d20-black.svg",
+      "description": "",
+      "weight": 2,
+      "range": [
+        3,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "ose",
+        "systemVersion": "3.7.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "documentUuid": null,
+      "_key": "!tables.results!0aT1AdzdcMMwueaX.hd096hltcXCkHDHJ"
+    },
+    {
+      "_id": "eOHOSEdk8yfMBk7K",
+      "type": "text",
+      "name": "3 hp recovered",
+      "img": "icons/svg/d20-black.svg",
+      "description": "",
+      "weight": 2,
+      "range": [
+        5,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "ose",
+        "systemVersion": "3.7.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "documentUuid": null,
+      "_key": "!tables.results!0aT1AdzdcMMwueaX.eOHOSEdk8yfMBk7K"
+    }
+  ],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!tables!0aT1AdzdcMMwueaX"
+}

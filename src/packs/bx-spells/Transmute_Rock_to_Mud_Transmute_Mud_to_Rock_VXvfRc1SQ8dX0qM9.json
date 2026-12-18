@@ -1,0 +1,38 @@
+{
+  "_id": "VXvfRc1SQ8dX0qM9",
+  "name": "Transmute Rock to Mud / Transmute Mud to Rock",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "",
+    "lvl": 5,
+    "class": "Magic-User",
+    "castAs": "",
+    "duration": "3d6 days",
+    "range": "120′",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>Turns up to 3,000 square feet of rock into deep mud that slows movement to a tenth. Reversed, it hardens mud into rock.</p><p><strong>Reversible:</strong> Transmute Mud to Rock.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 500,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!VXvfRc1SQ8dX0qM9"
+}

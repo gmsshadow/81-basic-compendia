@@ -1,0 +1,38 @@
+{
+  "_id": "ARvv2lBwrK6QYVTj",
+  "name": "Dimension Door",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "spell",
+    "lvl": 4,
+    "class": "Magic-User",
+    "castAs": "",
+    "duration": "1 round",
+    "range": "10′",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>Teleports one creature up to 360′ to a place the caster chooses; an unwilling target may save vs. Spells. If the destination is solid, the spell fails.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 400,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!ARvv2lBwrK6QYVTj"
+}

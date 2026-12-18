@@ -1,0 +1,292 @@
+{
+  "_id": "E4h5AfZxUPdGbBYP",
+  "name": "Gold Dragon (Adult)",
+  "type": "monster",
+  "img": "icons/svg/mystery-man.svg",
+  "sort": 0,
+  "system": {
+    "retainer": {
+      "enabled": false,
+      "loyalty": 0,
+      "wage": ""
+    },
+    "hp": {
+      "hd": "11d8",
+      "value": 49,
+      "max": 49
+    },
+    "ac": {
+      "value": -2,
+      "mod": 0
+    },
+    "aac": {
+      "value": 21,
+      "mod": 0
+    },
+    "thac0": {
+      "value": 11,
+      "bba": 8,
+      "mod": {
+        "missile": 0,
+        "melee": 0
+      }
+    },
+    "saves": {
+      "death": {
+        "value": 6
+      },
+      "wand": {
+        "value": 7
+      },
+      "paralysis": {
+        "value": 8
+      },
+      "breath": {
+        "value": 8
+      },
+      "spell": {
+        "value": 10
+      }
+    },
+    "movement": {
+      "base": 90,
+      "value": ""
+    },
+    "initiative": {
+      "value": 0,
+      "mod": 0
+    },
+    "languages": {
+      "value": []
+    },
+    "details": {
+      "biography": "<p><em></em></p><table><tr><th>Armour Class</th><td>-2</td></tr><tr><th>Hit Dice</th><td>11** (M)</td></tr><tr><th>Move</th><td>90’ (30’) / 240’ (80’) flying</td></tr><tr><th>Attacks</th><td>2 claws/1 bite or breath weapon</td></tr><tr><th>Damage</th><td>2-8/2-8/6-36</td></tr><tr><th>No. Appearing</th><td>1-4 (1-4, H)</td></tr><tr><th>Save As</th><td>Fighter 11</td></tr><tr><th>Morale</th><td>10</td></tr><tr><th>Treasure Type</th><td>H</td></tr><tr><th>Alignment</th><td>Lawful</td></tr><tr><th>XP</th><td>2700</td></tr><tr><th>Spells</th><td>4/4/4</td></tr></table><p>Special abilities and full description: <strong>B/X Rules Omnibus, page 75</strong>.</p>",
+      "alignment": "Lawful",
+      "xp": 2700,
+      "specialAbilities": 2,
+      "treasure": {
+        "table": "",
+        "type": "H"
+      },
+      "appearing": {
+        "d": "1d4",
+        "w": "1d4"
+      },
+      "morale": 10,
+      "movement": "90’ (30’) / 240’ (80’) flying"
+    },
+    "attacks": "2 claws/1 bite or breath weapon",
+    "spells": {
+      "enabled": true,
+      "1": {
+        "max": 4
+      },
+      "2": {
+        "max": 4
+      },
+      "3": {
+        "max": 4
+      }
+    },
+    "config": {}
+  },
+  "prototypeToken": {
+    "name": "Gold Dragon (Adult)",
+    "displayName": 20,
+    "actorLink": false,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "hp"
+    },
+    "lockRotation": true,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg",
+      "fit": "contain"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "Bv7YmeEte5NTSB4h",
+      "name": "Claw",
+      "type": "weapon",
+      "img": "systems/ose/assets/default/weapon.png",
+      "sort": 400000,
+      "flags": {},
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "ose",
+        "systemVersion": "3.7.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!E4h5AfZxUPdGbBYP.Bv7YmeEte5NTSB4h",
+      "system": {
+        "description": "",
+        "quantity": {
+          "value": 1,
+          "max": 0
+        },
+        "weight": 0,
+        "cost": 0,
+        "containerId": "",
+        "save": "",
+        "equipped": false,
+        "range": {
+          "short": 0,
+          "medium": 0,
+          "long": 0
+        },
+        "pattern": "green",
+        "damage": "2d4",
+        "bonus": 0,
+        "tags": [],
+        "slow": false,
+        "missile": false,
+        "melee": true,
+        "counter": {
+          "value": 2,
+          "max": 2
+        },
+        "itemslots": 1
+      }
+    },
+    {
+      "_id": "VJNoYHXl1TKmcP37",
+      "name": "Bite",
+      "type": "weapon",
+      "img": "systems/ose/assets/default/weapon.png",
+      "sort": 400001,
+      "flags": {},
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "ose",
+        "systemVersion": "3.7.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!E4h5AfZxUPdGbBYP.VJNoYHXl1TKmcP37",
+      "system": {
+        "description": "",
+        "quantity": {
+          "value": 1,
+          "max": 0
+        },
+        "weight": 0,
+        "cost": 0,
+        "containerId": "",
+        "save": "",
+        "equipped": false,
+        "range": {
+          "short": 0,
+          "medium": 0,
+          "long": 0
+        },
+        "pattern": "green",
+        "damage": "6d6",
+        "bonus": 0,
+        "tags": [],
+        "slow": false,
+        "missile": false,
+        "melee": true,
+        "counter": {
+          "value": 1,
+          "max": 1
+        },
+        "itemslots": 1
+      }
+    },
+    {
+      "_id": "09igTb1DQ3aHfWjB",
+      "name": "Breath weapon",
+      "type": "weapon",
+      "img": "systems/ose/assets/default/weapon.png",
+      "sort": 400002,
+      "flags": {},
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "ose",
+        "systemVersion": "3.7.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!E4h5AfZxUPdGbBYP.09igTb1DQ3aHfWjB",
+      "system": {
+        "description": "Alternative attack.",
+        "quantity": {
+          "value": 1,
+          "max": 0
+        },
+        "weight": 0,
+        "cost": 0,
+        "containerId": "",
+        "save": "",
+        "equipped": false,
+        "range": {
+          "short": 0,
+          "medium": 0,
+          "long": 0
+        },
+        "pattern": "red",
+        "damage": "",
+        "bonus": 0,
+        "tags": [],
+        "slow": false,
+        "missile": false,
+        "melee": true,
+        "counter": {
+          "value": 1,
+          "max": 1
+        },
+        "itemslots": 1
+      }
+    }
+  ],
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!actors!E4h5AfZxUPdGbBYP"
+}

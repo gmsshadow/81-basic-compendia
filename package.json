@@ -1,0 +1,13 @@
+{
+  "name": "81-basic-compendia",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "python3 tools/build.py",
+    "compile": "node tools/compile.mjs src/packs packs",
+    "all": "npm run build && npm run compile"
+  },
+  "devDependencies": {
+    "@foundryvtt/foundryvtt-cli": "^3.0.5"
+  }
+}

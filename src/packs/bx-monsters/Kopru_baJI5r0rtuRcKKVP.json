@@ -1,0 +1,229 @@
+{
+  "_id": "baJI5r0rtuRcKKVP",
+  "name": "Kopru",
+  "type": "monster",
+  "img": "icons/svg/mystery-man.svg",
+  "sort": 0,
+  "system": {
+    "retainer": {
+      "enabled": false,
+      "loyalty": 0,
+      "wage": ""
+    },
+    "hp": {
+      "hd": "8d8+4",
+      "value": 40,
+      "max": 40
+    },
+    "ac": {
+      "value": 3,
+      "mod": 0
+    },
+    "aac": {
+      "value": 16,
+      "mod": 0
+    },
+    "thac0": {
+      "value": 12,
+      "bba": 7,
+      "mod": {
+        "missile": 0,
+        "melee": 0
+      }
+    },
+    "saves": {
+      "death": {
+        "value": 8
+      },
+      "wand": {
+        "value": 9
+      },
+      "paralysis": {
+        "value": 10
+      },
+      "breath": {
+        "value": 10
+      },
+      "spell": {
+        "value": 12
+      }
+    },
+    "movement": {
+      "base": 30,
+      "value": ""
+    },
+    "initiative": {
+      "value": 0,
+      "mod": 0
+    },
+    "languages": {
+      "value": []
+    },
+    "details": {
+      "biography": "<p><em>Monstrous</em></p><table><tr><th>Armour Class</th><td>3</td></tr><tr><th>Hit Dice</th><td>8+4 (M)</td></tr><tr><th>Move</th><td>30’ (10’) / 150’ (50’) flying</td></tr><tr><th>Attacks</th><td>1 bite/1 tail</td></tr><tr><th>Damage</th><td>1-4/3-18</td></tr><tr><th>No. Appearing</th><td>1-3 (1-3, I+N)</td></tr><tr><th>Save As</th><td>Fighter 9</td></tr><tr><th>Morale</th><td>9</td></tr><tr><th>Treasure Type</th><td>I+N</td></tr><tr><th>Alignment</th><td>Chaotic</td></tr><tr><th>XP</th><td>775</td></tr></table><p>Special abilities and full description: <strong>B/X Rules Omnibus, page 90</strong>.</p>",
+      "alignment": "Chaotic",
+      "xp": 775,
+      "specialAbilities": 0,
+      "treasure": {
+        "table": "",
+        "type": "I+N"
+      },
+      "appearing": {
+        "d": "1d3",
+        "w": "1d3"
+      },
+      "morale": 9,
+      "movement": "30’ (10’) / 150’ (50’) flying"
+    },
+    "attacks": "1 bite/1 tail",
+    "spells": {
+      "enabled": false
+    },
+    "config": {}
+  },
+  "prototypeToken": {
+    "name": "Kopru",
+    "displayName": 20,
+    "actorLink": false,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "hp"
+    },
+    "lockRotation": true,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg",
+      "fit": "contain"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "nuQ6xxSLNKgGqaEM",
+      "name": "Bite",
+      "type": "weapon",
+      "img": "systems/ose/assets/default/weapon.png",
+      "sort": 400000,
+      "flags": {},
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "ose",
+        "systemVersion": "3.7.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!baJI5r0rtuRcKKVP.nuQ6xxSLNKgGqaEM",
+      "system": {
+        "description": "",
+        "quantity": {
+          "value": 1,
+          "max": 0
+        },
+        "weight": 0,
+        "cost": 0,
+        "containerId": "",
+        "save": "",
+        "equipped": false,
+        "range": {
+          "short": 0,
+          "medium": 0,
+          "long": 0
+        },
+        "pattern": "green",
+        "damage": "1d4",
+        "bonus": 0,
+        "tags": [],
+        "slow": false,
+        "missile": false,
+        "melee": true,
+        "counter": {
+          "value": 1,
+          "max": 1
+        },
+        "itemslots": 1
+      }
+    },
+    {
+      "_id": "9HuvvpCipq0Bf0mW",
+      "name": "Tail",
+      "type": "weapon",
+      "img": "systems/ose/assets/default/weapon.png",
+      "sort": 400001,
+      "flags": {},
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "ose",
+        "systemVersion": "3.7.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!baJI5r0rtuRcKKVP.9HuvvpCipq0Bf0mW",
+      "system": {
+        "description": "",
+        "quantity": {
+          "value": 1,
+          "max": 0
+        },
+        "weight": 0,
+        "cost": 0,
+        "containerId": "",
+        "save": "",
+        "equipped": false,
+        "range": {
+          "short": 0,
+          "medium": 0,
+          "long": 0
+        },
+        "pattern": "green",
+        "damage": "3d6",
+        "bonus": 0,
+        "tags": [],
+        "slow": false,
+        "missile": false,
+        "melee": true,
+        "counter": {
+          "value": 1,
+          "max": 1
+        },
+        "itemslots": 1
+      }
+    }
+  ],
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!actors!baJI5r0rtuRcKKVP"
+}

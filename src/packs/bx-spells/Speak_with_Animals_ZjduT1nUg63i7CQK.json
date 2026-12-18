@@ -1,0 +1,38 @@
+{
+  "_id": "ZjduT1nUg63i7CQK",
+  "name": "Speak with Animals",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "",
+    "lvl": 2,
+    "class": "Cleric",
+    "castAs": "",
+    "duration": "6 turns",
+    "range": "30′",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>The caster can talk with one kind of normal or giant animal within range; the animals may help if their reaction is good.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 200,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!ZjduT1nUg63i7CQK"
+}

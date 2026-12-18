@@ -1,0 +1,39 @@
+{
+  "_id": "vfblkl3M7Du1aBvf",
+  "name": "Immune to Ghoul Paralysis",
+  "type": "ability",
+  "img": "systems/ose/assets/default/ability.png",
+  "system": {
+    "save": "",
+    "pattern": "white",
+    "requirements": "Elf",
+    "roll": "",
+    "rollType": "result",
+    "rollTarget": 0,
+    "targetFrom": "",
+    "noTableLink": false,
+    "exploration": "",
+    "blindroll": false,
+    "description": "<p>Elves cannot be paralysed by the touch of ghouls.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!vfblkl3M7Du1aBvf"
+}

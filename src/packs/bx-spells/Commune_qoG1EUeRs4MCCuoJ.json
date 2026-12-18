@@ -1,0 +1,38 @@
+{
+  "_id": "qoG1EUeRs4MCCuoJ",
+  "name": "Commune",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "",
+    "lvl": 5,
+    "class": "Cleric",
+    "castAs": "",
+    "duration": "3 turns",
+    "range": "Caster",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>The caster may ask three yes-or-no questions of their deity, once a week. Once a year, six questions may be asked.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 500,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!qoG1EUeRs4MCCuoJ"
+}

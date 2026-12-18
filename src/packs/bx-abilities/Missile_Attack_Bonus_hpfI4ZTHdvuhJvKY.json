@@ -1,0 +1,39 @@
+{
+  "_id": "hpfI4ZTHdvuhJvKY",
+  "name": "Missile Attack Bonus",
+  "type": "ability",
+  "img": "systems/ose/assets/default/ability.png",
+  "system": {
+    "save": "",
+    "pattern": "white",
+    "requirements": "Halfling",
+    "roll": "",
+    "rollType": "result",
+    "rollTarget": 0,
+    "targetFrom": "",
+    "noTableLink": false,
+    "exploration": "",
+    "blindroll": false,
+    "description": "<p>+1 to hit with all missile weapons, in addition to Dexterity adjustments.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!hpfI4ZTHdvuhJvKY"
+}

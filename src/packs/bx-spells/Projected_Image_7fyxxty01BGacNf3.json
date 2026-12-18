@@ -1,0 +1,38 @@
+{
+  "_id": "7fyxxty01BGacNf3",
+  "name": "Projected Image",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "",
+    "lvl": 6,
+    "class": "Magic-User",
+    "castAs": "",
+    "duration": "6 turns",
+    "range": "240′",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>Creates an image of the caster that can cast spells as if it were the caster. Physical attacks pass through it.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 600,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!7fyxxty01BGacNf3"
+}

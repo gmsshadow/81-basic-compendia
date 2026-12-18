@@ -1,0 +1,38 @@
+{
+  "_id": "HD9jHy2I8NxueIDn",
+  "name": "Telekinesis",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "spell",
+    "lvl": 5,
+    "class": "Magic-User",
+    "castAs": "",
+    "duration": "6 rounds",
+    "range": "120′",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>The caster moves objects or creatures by concentration, up to 200 coins of weight per level, at 20′ per round. A creature may save vs. Spells to resist.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 500,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!HD9jHy2I8NxueIDn"
+}

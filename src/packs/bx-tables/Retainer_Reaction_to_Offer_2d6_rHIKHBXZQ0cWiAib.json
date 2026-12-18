@@ -1,0 +1,164 @@
+{
+  "_id": "rHIKHBXZQ0cWiAib",
+  "name": "Retainer Reaction to Offer (2d6)",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "Adjust by the hiring character's Charisma reaction adjustment.",
+  "formula": "2d6",
+  "replacement": true,
+  "displayRoll": true,
+  "sort": 0,
+  "results": [
+    {
+      "_id": "9LSxqwjd9kGDNPti",
+      "type": "text",
+      "name": "Refuses, and spreads bad word: −1 to further offers in town",
+      "img": "icons/svg/d20-black.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "ose",
+        "systemVersion": "3.7.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "documentUuid": null,
+      "_key": "!tables.results!rHIKHBXZQ0cWiAib.9LSxqwjd9kGDNPti"
+    },
+    {
+      "_id": "6NRbMgZ2qkbjNgYL",
+      "type": "text",
+      "name": "Refuses",
+      "img": "icons/svg/d20-black.svg",
+      "description": "",
+      "weight": 3,
+      "range": [
+        3,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "ose",
+        "systemVersion": "3.7.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "documentUuid": null,
+      "_key": "!tables.results!rHIKHBXZQ0cWiAib.6NRbMgZ2qkbjNgYL"
+    },
+    {
+      "_id": "lnaGNxdib7bCRNsO",
+      "type": "text",
+      "name": "Roll again",
+      "img": "icons/svg/d20-black.svg",
+      "description": "",
+      "weight": 3,
+      "range": [
+        6,
+        8
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "ose",
+        "systemVersion": "3.7.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "documentUuid": null,
+      "_key": "!tables.results!rHIKHBXZQ0cWiAib.lnaGNxdib7bCRNsO"
+    },
+    {
+      "_id": "ywbcd8CDYlCVVlFx",
+      "type": "text",
+      "name": "Accepts",
+      "img": "icons/svg/d20-black.svg",
+      "description": "",
+      "weight": 3,
+      "range": [
+        9,
+        11
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "ose",
+        "systemVersion": "3.7.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "documentUuid": null,
+      "_key": "!tables.results!rHIKHBXZQ0cWiAib.ywbcd8CDYlCVVlFx"
+    },
+    {
+      "_id": "EOYYLIU69HVvWaf6",
+      "type": "text",
+      "name": "Accepts, with +1 morale",
+      "img": "icons/svg/d20-black.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "ose",
+        "systemVersion": "3.7.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "documentUuid": null,
+      "_key": "!tables.results!rHIKHBXZQ0cWiAib.EOYYLIU69HVvWaf6"
+    }
+  ],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!tables!rHIKHBXZQ0cWiAib"
+}

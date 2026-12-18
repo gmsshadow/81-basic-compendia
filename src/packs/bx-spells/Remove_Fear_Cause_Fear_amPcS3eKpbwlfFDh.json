@@ -1,0 +1,38 @@
+{
+  "_id": "amPcS3eKpbwlfFDh",
+  "name": "Remove Fear / Cause Fear",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "",
+    "lvl": 1,
+    "class": "Cleric",
+    "castAs": "",
+    "duration": "2 turns",
+    "range": "Touch",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>Calms a creature touched and removes magical fear; against magical fear the target may make a save vs. Spells with a bonus equal to the caster's level. Reversed, it makes a creature flee for 2 turns unless it saves vs. Spells.</p><p><strong>Reversible:</strong> Cause Fear.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 100,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!amPcS3eKpbwlfFDh"
+}

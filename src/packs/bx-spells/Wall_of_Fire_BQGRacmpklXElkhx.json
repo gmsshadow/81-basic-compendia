@@ -1,0 +1,38 @@
+{
+  "_id": "BQGRacmpklXElkhx",
+  "name": "Wall of Fire",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "",
+    "lvl": 4,
+    "class": "Magic-User",
+    "castAs": "",
+    "duration": "Special",
+    "range": "60′",
+    "roll": "1d6",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>Creates an opaque wall of flame up to 1,200 square feet. Creatures under 4 HD cannot pass it; others take 1d6 (double for undead and cold creatures) when they cross.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 400,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!BQGRacmpklXElkhx"
+}

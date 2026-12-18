@@ -1,0 +1,39 @@
+{
+  "_id": "m54Px5DPC3Cg8BDT",
+  "name": "Rations, Iron (1 week)",
+  "type": "item",
+  "img": "systems/ose/assets/default/item.png",
+  "system": {
+    "treasure": false,
+    "description": "<p>Preserved food for one person for a week.</p>",
+    "tags": [],
+    "equipped": false,
+    "cost": 15,
+    "containerId": "",
+    "quantity": {
+      "value": 1,
+      "max": 0
+    },
+    "weight": 0,
+    "itemslots": 1
+  },
+  "effects": [],
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!m54Px5DPC3Cg8BDT"
+}

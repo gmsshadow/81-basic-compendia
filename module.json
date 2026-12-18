@@ -1,0 +1,36 @@
+{
+  "id": "81-basic-compendia",
+  "title": "81 Basic Compendia for Old-School Essentials",
+  "description": "1981 Basic/Expert classes, class abilities, spells, equipment, monsters, tables and a setup guide for the Old-School Essentials system.",
+  "version": "1.0.0",
+  "authors": [{ "name": "Nicholas" }],
+  "url": "https://github.com/gmsshadow/81-basic-compendia",
+  "manifest": "https://github.com/gmsshadow/81-basic-compendia/releases/latest/download/module.json",
+  "download": "https://github.com/gmsshadow/81-basic-compendia/releases/latest/download/81-basic-compendia.zip",
+  "compatibility": { "minimum": "13", "verified": "14" },
+  "relationships": {
+    "systems": [
+      { "id": "ose", "type": "system", "compatibility": { "minimum": "3.7.0" } }
+    ]
+  },
+  "packs": [
+    { "name": "bx-rules", "label": "81 Basic Rules Guide", "path": "packs/bx-rules", "type": "JournalEntry", "system": "ose",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" } },
+    { "name": "bx-classes", "label": "81 Basic Classes", "path": "packs/bx-classes", "type": "Item", "system": "ose",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" } },
+    { "name": "bx-abilities", "label": "81 Basic Class Abilities", "path": "packs/bx-abilities", "type": "Item", "system": "ose",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" } },
+    { "name": "bx-spells", "label": "81 Basic Spells", "path": "packs/bx-spells", "type": "Item", "system": "ose",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" } },
+    { "name": "bx-equipment", "label": "81 Basic Equipment", "path": "packs/bx-equipment", "type": "Item", "system": "ose",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" } },
+    { "name": "bx-monsters", "label": "81 Basic Monsters", "path": "packs/bx-monsters", "type": "Actor", "system": "ose",
+      "ownership": { "PLAYER": "NONE", "ASSISTANT": "OWNER" } },
+    { "name": "bx-tables", "label": "81 Basic Tables", "path": "packs/bx-tables", "type": "RollTable", "system": "ose",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" } }
+  ],
+  "packFolders": [
+    { "name": "81 Basic", "sorting": "m",
+      "packs": ["bx-rules", "bx-classes", "bx-abilities", "bx-spells", "bx-equipment", "bx-monsters", "bx-tables"] }
+  ]
+}

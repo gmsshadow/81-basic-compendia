@@ -1,0 +1,164 @@
+{
+  "_id": "VsPPJjw22XUh3Gzk",
+  "name": "Gem Values (d%)",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "formula": "1d100",
+  "replacement": true,
+  "displayRoll": true,
+  "sort": 0,
+  "results": [
+    {
+      "_id": "wYH2JiYfrSgC64u1",
+      "type": "text",
+      "name": "10 gp gem",
+      "img": "icons/svg/d20-black.svg",
+      "description": "",
+      "weight": 20,
+      "range": [
+        1,
+        20
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "ose",
+        "systemVersion": "3.7.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "documentUuid": null,
+      "_key": "!tables.results!VsPPJjw22XUh3Gzk.wYH2JiYfrSgC64u1"
+    },
+    {
+      "_id": "VrI8CO1DMLGjAIYU",
+      "type": "text",
+      "name": "50 gp gem",
+      "img": "icons/svg/d20-black.svg",
+      "description": "",
+      "weight": 25,
+      "range": [
+        21,
+        45
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "ose",
+        "systemVersion": "3.7.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "documentUuid": null,
+      "_key": "!tables.results!VsPPJjw22XUh3Gzk.VrI8CO1DMLGjAIYU"
+    },
+    {
+      "_id": "ctphpHxQvfpOlSrf",
+      "type": "text",
+      "name": "100 gp gem",
+      "img": "icons/svg/d20-black.svg",
+      "description": "",
+      "weight": 30,
+      "range": [
+        46,
+        75
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "ose",
+        "systemVersion": "3.7.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "documentUuid": null,
+      "_key": "!tables.results!VsPPJjw22XUh3Gzk.ctphpHxQvfpOlSrf"
+    },
+    {
+      "_id": "Ko7gkBJgQNqEskOi",
+      "type": "text",
+      "name": "500 gp gem",
+      "img": "icons/svg/d20-black.svg",
+      "description": "",
+      "weight": 20,
+      "range": [
+        76,
+        95
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "ose",
+        "systemVersion": "3.7.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "documentUuid": null,
+      "_key": "!tables.results!VsPPJjw22XUh3Gzk.Ko7gkBJgQNqEskOi"
+    },
+    {
+      "_id": "STuLfBJKEN6i3naD",
+      "type": "text",
+      "name": "1,000 gp gem",
+      "img": "icons/svg/d20-black.svg",
+      "description": "",
+      "weight": 5,
+      "range": [
+        96,
+        100
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "ose",
+        "systemVersion": "3.7.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "documentUuid": null,
+      "_key": "!tables.results!VsPPJjw22XUh3Gzk.STuLfBJKEN6i3naD"
+    }
+  ],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!tables!VsPPJjw22XUh3Gzk"
+}

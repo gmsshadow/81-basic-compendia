@@ -1,0 +1,175 @@
+{
+  "_id": "vXtblRSdQhHYn040",
+  "name": "Pixie",
+  "type": "monster",
+  "img": "icons/svg/mystery-man.svg",
+  "sort": 0,
+  "system": {
+    "retainer": {
+      "enabled": false,
+      "loyalty": 0,
+      "wage": ""
+    },
+    "hp": {
+      "hd": "1d8",
+      "value": 4,
+      "max": 4
+    },
+    "ac": {
+      "value": 3,
+      "mod": 0
+    },
+    "aac": {
+      "value": 16,
+      "mod": 0
+    },
+    "thac0": {
+      "value": 19,
+      "bba": 0,
+      "mod": {
+        "missile": 0,
+        "melee": 0
+      }
+    },
+    "saves": {
+      "death": {
+        "value": 12
+      },
+      "wand": {
+        "value": 13
+      },
+      "paralysis": {
+        "value": 13
+      },
+      "breath": {
+        "value": 15
+      },
+      "spell": {
+        "value": 15
+      }
+    },
+    "movement": {
+      "base": 90,
+      "value": ""
+    },
+    "initiative": {
+      "value": 0,
+      "mod": 0
+    },
+    "languages": {
+      "value": []
+    },
+    "details": {
+      "biography": "<p><em>Humanoid</em></p><table><tr><th>Armour Class</th><td>3</td></tr><tr><th>Hit Dice</th><td>1* (S)</td></tr><tr><th>Move</th><td>90’ (30’) / 180’ (60’) flying</td></tr><tr><th>Attacks</th><td>1 dagger</td></tr><tr><th>Damage</th><td>1-4</td></tr><tr><th>No. Appearing</th><td>2-8, R+S (10-40, R+S)</td></tr><tr><th>Save As</th><td>Elf 1</td></tr><tr><th>Morale</th><td>7</td></tr><tr><th>Treasure Type</th><td>R+S</td></tr><tr><th>Alignment</th><td>Neutral</td></tr><tr><th>XP</th><td>13</td></tr></table><p>Special abilities and full description: <strong>B/X Rules Omnibus, page 103</strong>.</p>",
+      "alignment": "Neutral",
+      "xp": 13,
+      "specialAbilities": 1,
+      "treasure": {
+        "table": "",
+        "type": "R+S"
+      },
+      "appearing": {
+        "d": "2d4",
+        "w": "10d4"
+      },
+      "morale": 7,
+      "movement": "90’ (30’) / 180’ (60’) flying"
+    },
+    "attacks": "1 dagger",
+    "spells": {
+      "enabled": false
+    },
+    "config": {}
+  },
+  "prototypeToken": {
+    "name": "Pixie",
+    "displayName": 20,
+    "actorLink": false,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "hp"
+    },
+    "lockRotation": true,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg",
+      "fit": "contain"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "2vE33p2kHHCuaxkY",
+      "name": "Dagger",
+      "type": "weapon",
+      "img": "systems/ose/assets/default/weapon.png",
+      "sort": 400000,
+      "flags": {},
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "ose",
+        "systemVersion": "3.7.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!vXtblRSdQhHYn040.2vE33p2kHHCuaxkY",
+      "system": {
+        "description": "",
+        "quantity": {
+          "value": 1,
+          "max": 0
+        },
+        "weight": 0,
+        "cost": 0,
+        "containerId": "",
+        "save": "",
+        "equipped": false,
+        "range": {
+          "short": 0,
+          "medium": 0,
+          "long": 0
+        },
+        "pattern": "green",
+        "damage": "1d4",
+        "bonus": 0,
+        "tags": [],
+        "slow": false,
+        "missile": false,
+        "melee": true,
+        "counter": {
+          "value": 1,
+          "max": 1
+        },
+        "itemslots": 1
+      }
+    }
+  ],
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!actors!vXtblRSdQhHYn040"
+}

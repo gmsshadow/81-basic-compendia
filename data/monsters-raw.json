@@ -1,0 +1,9567 @@
+[
+ {
+  "name": "Acolyte",
+  "meta": "Humanoid, Any",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "2"
+     ],
+     "Hit Dice": [
+      "1 (M)"
+     ],
+     "Move": [
+      "60’ (20’)"
+     ],
+     "Attacks": [
+      "1 mace"
+     ],
+     "Damage": [
+      "1-6"
+     ],
+     "No. Appearing": [
+      "1-8, U (1-20, U)"
+     ],
+     "Save As": [
+      "Cleric 1"
+     ],
+     "Morale": [
+      "12"
+     ]
+    }
+   }
+  ],
+  "page": 61
+ },
+ {
+  "name": "Allosaurus",
+  "meta": "Prehistoric Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "5"
+     ],
+     "Hit Dice": [
+      "13 (G)"
+     ],
+     "Move": [
+      "150’ (50’)"
+     ],
+     "Attacks": [
+      "1 bite"
+     ],
+     "Damage": [
+      "4-24"
+     ],
+     "No. Appearing": [
+      "0 (1-4, V)"
+     ],
+     "Save As": [
+      "Fighter 7"
+     ],
+     "Morale": [
+      "9"
+     ]
+    }
+   }
+  ],
+  "page": 61
+ },
+ {
+  "name": "Amber Lotus Flower",
+  "meta": "Plant, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "9"
+     ],
+     "Hit Dice": [
+      "½ (S)"
+     ],
+     "Move": [
+      "0"
+     ],
+     "Attacks": [
+      "1 spray"
+     ],
+     "Damage": [
+      "special"
+     ],
+     "No. Appearing": [
+      "0 (3-18)"
+     ],
+     "Save As": [
+      "Normal Man"
+     ],
+     "Morale": [
+      "Nil"
+     ]
+    }
+   }
+  ],
+  "page": 61
+ },
+ {
+  "name": "Amoeba, Giant",
+  "meta": "Mold/Ooze, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "9"
+     ],
+     "Hit Dice": [
+      "10-15 (G)"
+     ],
+     "Move": [
+      "30’ (10’)"
+     ],
+     "Attacks": [
+      "1 enveloping"
+     ],
+     "Damage": [
+      "2-12"
+     ],
+     "No. Appearing": [
+      "1 (0)"
+     ],
+     "Save As": [
+      "Fighter 5-7"
+     ],
+     "Morale": [
+      "10"
+     ]
+    }
+   }
+  ],
+  "page": 62
+ },
+ {
+  "name": "Ankylosaurus",
+  "meta": "Prehistoric Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "0"
+     ],
+     "Hit Dice": [
+      "7 (G)"
+     ],
+     "Move": [
+      "60’ (20’)"
+     ],
+     "Attacks": [
+      "1 tail"
+     ],
+     "Damage": [
+      "2-12"
+     ],
+     "No. Appearing": [
+      "0 (1-8)"
+     ],
+     "Save As": [
+      "Fighter 4"
+     ],
+     "Morale": [
+      "6"
+     ]
+    }
+   }
+  ],
+  "page": 62
+ },
+ {
+  "name": "Antelope",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "7"
+     ],
+     "Hit Dice": [
+      "1-4 (S-L)"
+     ],
+     "Move": [
+      "240’ (80’)"
+     ],
+     "Attacks": [
+      "1 head butt"
+     ],
+     "Damage": [
+      "1-4 (1HD), 1-6 (2-3 HD), or 1-8 (4HD)"
+     ],
+     "No. Appearing": [
+      "0 (3-30)"
+     ],
+     "Save As": [
+      "Fighter 1 or 2"
+     ],
+     "Morale": [
+      "5"
+     ]
+    }
+   }
+  ],
+  "page": 62
+ },
+ {
+  "name": "Ape, White",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "6"
+     ],
+     "Hit Dice": [
+      "4 (M)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "2 claws"
+     ],
+     "Damage": [
+      "1-4/1-4"
+     ],
+     "No. Appearing": [
+      "1-6 (2-8)"
+     ],
+     "Save As": [
+      "Fighter 2"
+     ],
+     "Morale": [
+      "7"
+     ]
+    }
+   }
+  ],
+  "page": 62
+ },
+ {
+  "name": "Archer Bush",
+  "meta": "Plant, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "9"
+     ],
+     "Hit Dice": [
+      "1 (S)"
+     ],
+     "Move": [
+      "0’"
+     ],
+     "Attacks": [
+      "1 (10-40 needles)"
+     ],
+     "Damage": [
+      "1 point per 10 needles"
+     ],
+     "No. Appearing": [
+      "0 (1-100)"
+     ],
+     "Save As": [
+      "Fighter 1"
+     ],
+     "Morale": [
+      "12"
+     ]
+    }
+   }
+  ],
+  "page": 62
+ },
+ {
+  "name": "Bandit",
+  "meta": "Humanoid, Neutral or Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "6"
+     ],
+     "Hit Dice": [
+      "1 (M)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 weapon"
+     ],
+     "Damage": [
+      "1-6 or by weapon"
+     ],
+     "No. Appearing": [
+      "1-8, U (3-30, A)"
+     ],
+     "Save As": [
+      "Thief 1"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 63
+ },
+ {
+  "name": "Banshee*",
+  "meta": "Planar, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "3"
+     ],
+     "Hit Dice": [
+      "5* (M)"
+     ],
+     "Move": [
+      "150’ (50’)"
+     ],
+     "Attacks": [
+      "wail"
+     ],
+     "Damage": [
+      "1-4"
+     ],
+     "No. Appearing": [
+      "1 (1, C)"
+     ],
+     "Save As": [
+      "Fighter 5"
+     ],
+     "Morale": [
+      "12"
+     ]
+    }
+   }
+  ],
+  "page": 63
+ },
+ {
+  "name": "Baric",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "7"
+     ],
+     "Hit Dice": [
+      "5 (S to M)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "2 claws/1 bite"
+     ],
+     "Damage": [
+      "1-4/1-4/1-10"
+     ],
+     "No. Appearing": [
+      "0 (1-8)"
+     ],
+     "Save As": [
+      "Fighter 5"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 63
+ },
+ {
+  "name": "Basilisk",
+  "meta": "Monstrous, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "4"
+     ],
+     "Hit Dice": [
+      "6+1** (L)"
+     ],
+     "Move": [
+      "60’ (20’)"
+     ],
+     "Attacks": [
+      "1 bite + gaze"
+     ],
+     "Damage": [
+      "1-10 + petrification"
+     ],
+     "No. Appearing": [
+      "1-6 (1-6, F)"
+     ],
+     "Save As": [
+      "Fighter 6"
+     ],
+     "Morale": [
+      "9"
+     ]
+    }
+   }
+  ],
+  "page": 64
+ },
+ {
+  "name": "Bat",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "6"
+     ],
+     "Hit Dice": [
+      "1 hp (S)"
+     ],
+     "Move": [
+      "9’ (3’)"
+     ],
+     "Fly": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "Confusion"
+     ],
+     "Damage": [
+      "Nil"
+     ],
+     "No. Appearing": [
+      "1-100 (1-100)"
+     ],
+     "Save As": [
+      "Normal Man"
+     ],
+     "Morale": [
+      "6"
+     ]
+    }
+   }
+  ],
+  "page": 64
+ },
+ {
+  "name": "Bat, Giant",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "6"
+     ],
+     "Hit Dice": [
+      "2 (S)"
+     ],
+     "Move": [
+      "30’ (10’)"
+     ],
+     "Fly": [
+      "180’ (60’)"
+     ],
+     "Attacks": [
+      "1 bite"
+     ],
+     "Damage": [
+      "1-4"
+     ],
+     "No. Appearing": [
+      "1-10 (1-10)"
+     ],
+     "Save As": [
+      "Fighter 1"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 64
+ },
+ {
+  "name": "Bear, Black",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "6"
+     ],
+     "Hit Dice": [
+      "4 (M)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "2 claws/1 bite"
+     ],
+     "Damage": [
+      "1-3/1-3/1-6"
+     ],
+     "No. Appearing": [
+      "1-4, U (1-4)"
+     ],
+     "Save As": [
+      "Fighter 2"
+     ],
+     "Morale": [
+      "7"
+     ]
+    }
+   }
+  ],
+  "page": 65
+ },
+ {
+  "name": "Bear, Cave",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "5"
+     ],
+     "Hit Dice": [
+      "7 (G)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "2 claws/1 bite"
+     ],
+     "Damage": [
+      "1-8/1-8/2-12"
+     ],
+     "No. Appearing": [
+      "1-2, V (1-2)"
+     ],
+     "Save As": [
+      "Fighter 4"
+     ],
+     "Morale": [
+      "9"
+     ]
+    }
+   }
+  ],
+  "page": 65
+ },
+ {
+  "name": "Bear, Grizzly",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "6"
+     ],
+     "Hit Dice": [
+      "5 (L)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "2 claws/1 bite"
+     ],
+     "Damage": [
+      "1-4/1-4/1-8"
+     ],
+     "No. Appearing": [
+      "1, U (1-4)"
+     ],
+     "Save As": [
+      "Fighter 3"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 65
+ },
+ {
+  "name": "Bear, Polar",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "6"
+     ],
+     "Hit Dice": [
+      "6 (L)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "2 claws/1 bite"
+     ],
+     "Damage": [
+      "1-6/1-6/1-10"
+     ],
+     "No. Appearing": [
+      "1, U (1-2)"
+     ],
+     "Save As": [
+      "Fighter 3"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 65
+ },
+ {
+  "name": "Beetle, Giant Fire",
+  "meta": "Insect/Vermin, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "4"
+     ],
+     "Hit Dice": [
+      "1+2 (S)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 bite"
+     ],
+     "Damage": [
+      "2-8"
+     ],
+     "No. Appearing": [
+      "1-8 (2-12)"
+     ],
+     "Save As": [
+      "Fighter 1"
+     ],
+     "Morale": [
+      "7"
+     ]
+    }
+   }
+  ],
+  "page": 65
+ },
+ {
+  "name": "Beetle, Giant Oil",
+  "meta": "Insect/Vermin, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "4"
+     ],
+     "Hit Dice": [
+      "2* (S)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 bite + special"
+     ],
+     "Damage": [
+      "1-6 + special"
+     ],
+     "No. Appearing": [
+      "1-8 (2-12)"
+     ],
+     "Save As": [
+      "Fighter 1"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 65
+ },
+ {
+  "name": "Beetle, Giant Tiger",
+  "meta": "Insect/Vermin, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "3"
+     ],
+     "Hit Dice": [
+      "3+1 (S)"
+     ],
+     "Move": [
+      "150’ (50’)"
+     ],
+     "Attacks": [
+      "1 bite"
+     ],
+     "Damage": [
+      "2-12"
+     ],
+     "No. Appearing": [
+      "1-6, U (2-8)"
+     ],
+     "Save As": [
+      "Fighter 2"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 66
+ },
+ {
+  "name": "Berserker",
+  "meta": "Humanoid, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "7"
+     ],
+     "Hit Dice": [
+      "1+1* (M)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 weapon"
+     ],
+     "Damage": [
+      "1-8 or by weapon"
+     ],
+     "No. Appearing": [
+      "1-6, P (3-30, B)"
+     ],
+     "Save As": [
+      "Fighter 1"
+     ],
+     "Morale": [
+      "See below"
+     ]
+    }
+   }
+  ],
+  "page": 66
+ },
+ {
+  "name": "Black Pudding*",
+  "meta": "Mold/Ooze, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "6"
+     ],
+     "Hit Dice": [
+      "10* (M-G)"
+     ],
+     "Move": [
+      "60’ (20’)"
+     ],
+     "Attacks": [
+      "1 pseudopod"
+     ],
+     "Damage": [
+      "3-24"
+     ],
+     "No. Appearing": [
+      "1 (0)"
+     ],
+     "Save As": [
+      "Fighter 5"
+     ],
+     "Morale": [
+      "12"
+     ]
+    }
+   }
+  ],
+  "page": 66
+ },
+ {
+  "name": "Blink Dog",
+  "meta": "Animal, Lawful",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "5"
+     ],
+     "Hit Dice": [
+      "4* (S)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 bite"
+     ],
+     "Damage": [
+      "1-6"
+     ],
+     "No. Appearing": [
+      "1-6 (1-6, C)"
+     ],
+     "Save As": [
+      "Fighter 4"
+     ],
+     "Morale": [
+      "6"
+     ]
+    }
+   }
+  ],
+  "page": 66
+ },
+ {
+  "name": "Boar, Wild",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "7"
+     ],
+     "Hit Dice": [
+      "3 (M)"
+     ],
+     "Move": [
+      "150’ (50’)"
+     ],
+     "Attacks": [
+      "1 tusk"
+     ],
+     "Damage": [
+      "2-8"
+     ],
+     "No. Appearing": [
+      "1-6 (1-6)"
+     ],
+     "Save As": [
+      "Fighter 2"
+     ],
+     "Morale": [
+      "9"
+     ]
+    }
+   }
+  ],
+  "page": 66
+ },
+ {
+  "name": "Brain Collector",
+  "meta": "Planar, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "2"
+     ],
+     "Hit Dice": [
+      "10* (L)"
+     ],
+     "Move": [
+      "180’ (60’)"
+     ],
+     "Attacks": [
+      "1 bite or spell"
+     ],
+     "Damage": [
+      "1-10 or by spell"
+     ],
+     "No. Appearing": [
+      "1 (1, C)"
+     ],
+     "Save As": [
+      "Fighter 10"
+     ],
+     "Morale": [
+      "10"
+     ]
+    }
+   }
+  ],
+  "page": 66
+ },
+ {
+  "name": "Brontosaurus",
+  "meta": "Prehistoric Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "5"
+     ],
+     "Hit Dice": [
+      "26 (G)"
+     ],
+     "Move": [
+      "60’ (20’)"
+     ],
+     "Attacks": [
+      "1 bite/1 tail"
+     ],
+     "Damage": [
+      "2-12/3-18"
+     ],
+     "No. Appearing": [
+      "0 (1-3)"
+     ],
+     "Save As": [
+      "Fighter 13"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 67
+ },
+ {
+  "name": "Bugbear",
+  "meta": "Humanoid, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "5"
+     ],
+     "Hit Dice": [
+      "3+1 (M)"
+     ],
+     "Move": [
+      "90’ (30’)"
+     ],
+     "Attacks": [
+      "1 weapon"
+     ],
+     "Damage": [
+      "2-8 or by weapon + 1"
+     ],
+     "No. Appearing": [
+      "2-8 (5-20, B)"
+     ],
+     "Save As": [
+      "Fighter 3"
+     ],
+     "Morale": [
+      "9"
+     ]
+    }
+   }
+  ],
+  "page": 67
+ },
+ {
+  "name": "Caecilia",
+  "meta": "Insect/Vermin, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "6"
+     ],
+     "Hit Dice": [
+      "6* (G)"
+     ],
+     "Move": [
+      "60’ (20’)"
+     ],
+     "Attacks": [
+      "1 bite"
+     ],
+     "Damage": [
+      "1-8"
+     ],
+     "No. Appearing": [
+      "1-3 (1-3, B)"
+     ],
+     "Save As": [
+      "Fighter 3"
+     ],
+     "Morale": [
+      "9"
+     ]
+    }
+   }
+  ],
+  "page": 67
+ },
+ {
+  "name": "Camel",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "7"
+     ],
+     "Hit Dice": [
+      "2 (L)"
+     ],
+     "Move": [
+      "150’ (50’)"
+     ],
+     "Attacks": [
+      "1 bite/1 hoof"
+     ],
+     "Damage": [
+      "1 hp/1-4"
+     ],
+     "No. Appearing": [
+      "0 (2-8)"
+     ],
+     "Save As": [
+      "Fighter 1"
+     ],
+     "Morale": [
+      "7"
+     ]
+    }
+   }
+  ],
+  "page": 67
+ },
+ {
+  "name": "Carrion Crawler",
+  "meta": "Monstrous, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "7"
+     ],
+     "Hit Dice": [
+      "3+1* (L)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "8 tentacles"
+     ],
+     "Damage": [
+      "paralysis"
+     ],
+     "No. Appearing": [
+      "1-3 (1-3, B)"
+     ],
+     "Save As": [
+      "Fighter 2"
+     ],
+     "Morale": [
+      "9"
+     ]
+    }
+   }
+  ],
+  "page": 68
+ },
+ {
+  "name": "Cat, Great, Lion",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "6"
+     ],
+     "Hit Dice": [
+      "5 (L)"
+     ],
+     "Move": [
+      "150’ (50’)"
+     ],
+     "Attacks": [
+      "2 claws / 1 bite"
+     ],
+     "Damage": [
+      "2-5/2-5/1-10"
+     ],
+     "No. Appearing": [
+      "1-4, U (1-8)"
+     ],
+     "Save As": [
+      "Fighter 3"
+     ],
+     "Morale": [
+      "9"
+     ]
+    }
+   }
+  ],
+  "page": 68
+ },
+ {
+  "name": "Cat, Great, Mountain Lion",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "6"
+     ],
+     "Hit Dice": [
+      "3+2 (M)"
+     ],
+     "Move": [
+      "150’ (50’)"
+     ],
+     "Attacks": [
+      "2 claws / 1 bite"
+     ],
+     "Damage": [
+      "1-3/1-3/1-6"
+     ],
+     "No. Appearing": [
+      "1-4, U (1-4)"
+     ],
+     "Save As": [
+      "Fighter 2"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 68
+ },
+ {
+  "name": "Cat, Great, Panther",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "4"
+     ],
+     "Hit Dice": [
+      "4 (M)"
+     ],
+     "Move": [
+      "210’ (70’)"
+     ],
+     "Attacks": [
+      "2 claws / 1 bite"
+     ],
+     "Damage": [
+      "1-4/1-4/1-8"
+     ],
+     "No. Appearing": [
+      "1-2, U (1-6)"
+     ],
+     "Save As": [
+      "Fighter 2"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 68
+ },
+ {
+  "name": "Cat, Great, Sabre-tooth Tiger",
+  "meta": "Prehistoric Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "6"
+     ],
+     "Hit Dice": [
+      "8 (L)"
+     ],
+     "Move": [
+      "150’ (50’)"
+     ],
+     "Attacks": [
+      "2 claws / 1 bite"
+     ],
+     "Damage": [
+      "1-8/1-8/2-16"
+     ],
+     "No. Appearing": [
+      "1-4, V (1-4)"
+     ],
+     "Save As": [
+      "Fighter 4"
+     ],
+     "Morale": [
+      "10"
+     ]
+    }
+   }
+  ],
+  "page": 68
+ },
+ {
+  "name": "Cat, Great, Tiger",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "6"
+     ],
+     "Hit Dice": [
+      "6 (L)"
+     ],
+     "Move": [
+      "150’ (50’)"
+     ],
+     "Attacks": [
+      "2 claws / 1 bite"
+     ],
+     "Damage": [
+      "1-6/1-6/2-12"
+     ],
+     "No. Appearing": [
+      "1, U (1-3)"
+     ],
+     "Save As": [
+      "Fighter 3"
+     ],
+     "Morale": [
+      "9"
+     ]
+    }
+   }
+  ],
+  "page": 69
+ },
+ {
+  "name": "Cave Locust",
+  "meta": "Insect/Vermin, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "4"
+     ],
+     "Hit Dice": [
+      "2 (S)"
+     ],
+     "Move": [
+      "60’ (20’)"
+     ],
+     "Fly": [
+      "180’ (60’)"
+     ],
+     "Attacks": [
+      "1 bite or 1 bump or 1 spit"
+     ],
+     "Damage": [
+      "1-2 or 1-4 or see below"
+     ],
+     "No. Appearing": [
+      "2-20 (1-10)"
+     ],
+     "Save As": [
+      "Fighter 2"
+     ],
+     "Morale": [
+      "5"
+     ]
+    }
+   }
+  ],
+  "page": 69
+ },
+ {
+  "name": "Centaur",
+  "meta": "Monstrous, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "5"
+     ],
+     "Hit Dice": [
+      "4 (L)"
+     ],
+     "Move": [
+      "180’ (60’)"
+     ],
+     "Attacks": [
+      "2 hooves/1 weapon"
+     ],
+     "Damage": [
+      "1-6/1-6/1-6 or by weapon"
+     ],
+     "No. Appearing": [
+      "0 (2-20, A)"
+     ],
+     "Save As": [
+      "Fighter 4"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 69
+ },
+ {
+  "name": "Centipede, Giant",
+  "meta": "Insect/Vermin, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "9"
+     ],
+     "Hit Dice": [
+      "½ (1-4 hp, S)"
+     ],
+     "Move": [
+      "90’ (30’)"
+     ],
+     "Attacks": [
+      "1 bite"
+     ],
+     "Damage": [
+      "Poison"
+     ],
+     "No. Appearing": [
+      "2-8 (1-8)"
+     ],
+     "Save As": [
+      "Normal Man"
+     ],
+     "Morale": [
+      "7"
+     ]
+    }
+   }
+  ],
+  "page": 69
+ },
+ {
+  "name": "Chimera",
+  "meta": "Monstrous, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "4"
+     ],
+     "Hit Dice": [
+      "9** (L)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Fly": [
+      "180’ (60’)"
+     ],
+     "Attacks": [
+      "2 claws/3 heads + special"
+     ],
+     "Damage": [
+      "1-3/1-3/2-8/2-8/3-12 + special"
+     ],
+     "No. Appearing": [
+      "1-2 (1-4, F)"
+     ],
+     "Save As": [
+      "Fighter 9"
+     ],
+     "Morale": [
+      "9"
+     ]
+    }
+   }
+  ],
+  "page": 69
+ },
+ {
+  "name": "Cockatrice",
+  "meta": "Monstrous, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "6"
+     ],
+     "Hit Dice": [
+      "5** (S)"
+     ],
+     "Move": [
+      "90’ (30’)"
+     ],
+     "Fly": [
+      "180’ (60’)"
+     ],
+     "Attacks": [
+      "1 beak + special"
+     ],
+     "Damage": [
+      "1-6 + petrification"
+     ],
+     "No. Appearing": [
+      "1-4 (1-8, D)"
+     ],
+     "Save As": [
+      "Fighter 5"
+     ],
+     "Morale": [
+      "7"
+     ]
+    }
+   }
+  ],
+  "page": 70
+ },
+ {
+  "name": "Crab, Giant",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "2"
+     ],
+     "Hit Dice": [
+      "3 (M)"
+     ],
+     "Move": [
+      "60’ (20’)"
+     ],
+     "Attacks": [
+      "2 pincers"
+     ],
+     "Damage": [
+      "2-12/2-12"
+     ],
+     "No. Appearing": [
+      "1-2 (1-6, B)"
+     ],
+     "Save As": [
+      "Fighter 2"
+     ],
+     "Morale": [
+      "7"
+     ]
+    }
+   }
+  ],
+  "page": 70
+ },
+ {
+  "name": "Crocodile",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [
+     "Crocodile"
+    ],
+    "fields": {
+     "Armor Class": [
+      "6"
+     ],
+     "Hit Dice": [
+      "2 (M)"
+     ],
+     "Move": [
+      "90’ (30’)"
+     ],
+     "Swim": [
+      "90’ (30’)"
+     ],
+     "Attacks": [
+      "1 bite"
+     ],
+     "Damage": [
+      "1-8"
+     ],
+     "No. Appearing": [
+      "0 (1-8)"
+     ],
+     "Save As": [
+      "Fighter 1"
+     ],
+     "Morale": [
+      "7"
+     ]
+    }
+   }
+  ],
+  "page": 70
+ },
+ {
+  "name": "Crocodile, Giant",
+  "meta": "Prehistoric Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "1"
+     ],
+     "Hit Dice": [
+      "15 (G)"
+     ],
+     "Move": [
+      "90’ (30’)"
+     ],
+     "Swim": [
+      "90’ (30’)"
+     ],
+     "Attacks": [
+      "1 bite"
+     ],
+     "Damage": [
+      "3-24"
+     ],
+     "No. Appearing": [
+      "0 (1-3)"
+     ],
+     "Save As": [
+      "Fighter 8"
+     ],
+     "Morale": [
+      "9"
+     ]
+    }
+   }
+  ],
+  "page": 70
+ },
+ {
+  "name": "Cynidicean",
+  "meta": "Humanoid, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "9"
+     ],
+     "Hit Dice": [
+      "1 (M)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 weapon"
+     ],
+     "Damage": [
+      "1-6 or by weapon"
+     ],
+     "No. Appearing": [
+      "1-6 (10-100, A)"
+     ],
+     "Save As": [
+      "Fighter 1"
+     ],
+     "Morale": [
+      "special"
+     ]
+    }
+   }
+  ],
+  "page": 70
+ },
+ {
+  "name": "Death Demon",
+  "meta": "Planar, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "4"
+     ],
+     "Hit Dice": [
+      "7** (L)"
+     ],
+     "Move": [
+      "90’ (30’)"
+     ],
+     "Fly": [
+      "180’ (60’)"
+     ],
+     "Attacks": [
+      "2 claws/1 bite"
+     ],
+     "Damage": [
+      "1-4/1-4/2-8 + special"
+     ],
+     "No. Appearing": [
+      "1-4 (1-4, E)"
+     ],
+     "Save As": [
+      "Fighter 7"
+     ],
+     "Morale": [
+      "10"
+     ]
+    }
+   }
+  ],
+  "page": 71
+ },
+ {
+  "name": "Decapus",
+  "meta": "Monstrous, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "5"
+     ],
+     "Hit Dice": [
+      "3* (L)"
+     ],
+     "Move": [
+      "30’ (10’)",
+      "Tentacles:",
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "9 tentacles"
+     ],
+     "Damage": [
+      "1-6 each"
+     ],
+     "No. Appearing": [
+      "1 (1, B)"
+     ],
+     "Save As": [
+      "Fighter 3"
+     ],
+     "Morale": [
+      "9"
+     ]
+    }
+   }
+  ],
+  "page": 72
+ },
+ {
+  "name": "Diger",
+  "meta": "Mold/Slime, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "9"
+     ],
+     "Hit Dice": [
+      "2* (M)"
+     ],
+     "Move": [
+      "9’ (3’)"
+     ],
+     "Fly": [
+      "90’ (30’)"
+     ],
+     "Swim": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 strike"
+     ],
+     "Damage": [
+      "paralysis"
+     ],
+     "No. Appearing": [
+      "1 (1, O)"
+     ],
+     "Save As": [
+      "Magic-user 2"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 72
+ },
+ {
+  "name": "Dimetrodon",
+  "meta": "Prehistoric Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "5"
+     ],
+     "Hit Dice": [
+      "7 (L)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 bite"
+     ],
+     "Damage": [
+      "2-16"
+     ],
+     "No. Appearing": [
+      "0 (1-6, V)"
+     ],
+     "Save As": [
+      "Fighter 4"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 73
+ },
+ {
+  "name": "Displacer Beast",
+  "meta": "Monstrous, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "4"
+     ],
+     "Hit Dice": [
+      "6* (M)"
+     ],
+     "Move": [
+      "150’ (50’)"
+     ],
+     "Attacks": [
+      "2 tentacles"
+     ],
+     "Damage": [
+      "2-8/2-8"
+     ],
+     "No. Appearing": [
+      "1-4 (1-4, D)"
+     ],
+     "Save As": [
+      "Fighter 6"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 73
+ },
+ {
+  "name": "Djinni, Lesser*",
+  "meta": "Elemental, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "5"
+     ],
+     "Hit Dice": [
+      "7+1** (M)"
+     ],
+     "Move": [
+      "90’ (30’)"
+     ],
+     "Fly": [
+      "240’ (80’)"
+     ],
+     "Attacks": [
+      "1 + special"
+     ],
+     "Damage": [
+      "2-16 (fists) or 2-12 (whirlwind)"
+     ],
+     "No. Appearing": [
+      "1 (1)"
+     ],
+     "Save As": [
+      "Fighter 14"
+     ],
+     "Morale": [
+      "12"
+     ]
+    }
+   }
+  ],
+  "page": 73
+ },
+ {
+  "name": "Doppleganger",
+  "meta": "Humanoid, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "5"
+     ],
+     "Hit Dice": [
+      "4* (M)"
+     ],
+     "Move": [
+      "90’ (30’)"
+     ],
+     "Attacks": [
+      "1 strike"
+     ],
+     "Damage": [
+      "1-10"
+     ],
+     "No. Appearing": [
+      "1-6 (1-6, E)"
+     ],
+     "Save As": [
+      "Fighter 10"
+     ],
+     "Morale": [
+      "10"
+     ]
+    }
+   }
+  ],
+  "page": 73
+ },
+ {
+  "name": "White Dragon",
+  "meta": "Neutral",
+  "sections": [
+   {
+    "variants": [
+     "Young",
+     "Adult"
+    ],
+    "fields": {
+     "Armor Class": [
+      "5",
+      "3"
+     ],
+     "Hit Dice": [
+      "3** (S)",
+      "6** (M)"
+     ],
+     "Move": [
+      ". . . 90’ (30’) . . ."
+     ],
+     "Fly": [
+      ". . . 240’ (80’) . . ."
+     ],
+     "Attacks": [
+      "2 claws/1 bite or breath weapon"
+     ],
+     "Damage": [
+      "1-3/1-3/1-8",
+      "1-4/1-4/2-16"
+     ],
+     "No. Appearing": [
+      "1-4 (1-4, ½ H) 1-4 (1-4, H)"
+     ],
+     "Save As": [
+      "Fighter 3",
+      "Fighter 6"
+     ],
+     "Morale": [
+      "7",
+      "8"
+     ],
+     "Spells": [
+      "1",
+      "3"
+     ]
+    }
+   },
+   {
+    "variants": [
+     "Old",
+     "Ancient"
+    ],
+    "fields": {
+     "Armor Class": [
+      "1",
+      "-1"
+     ],
+     "Hit Dice": [
+      "9*** (L)",
+      "12**** (G)"
+     ],
+     "Move": [
+      ". . . 90’ (30’) . . ."
+     ],
+     "Fly": [
+      ". . . 240’ (80’) . . ."
+     ],
+     "Attacks": [
+      "2 claws/1 bite or breath weapon"
+     ],
+     "Damage": [
+      "3-6/3-6/3-24",
+      "5-8/5-8/4-32"
+     ],
+     "No. Appearing": [
+      "1-3 (1-3, H, I) 1-2 (1-2, Hx2, I)"
+     ],
+     "Save As": [
+      "Fighter 9",
+      "Fighter 12"
+     ],
+     "Morale": [
+      "9",
+      "10"
+     ],
+     "Spells": [
+      "4/2",
+      "5/3/1"
+     ]
+    }
+   }
+  ],
+  "page": 74
+ },
+ {
+  "name": "Black Dragon",
+  "meta": "Chaotic",
+  "sections": [
+   {
+    "variants": [
+     "Young",
+     "Adult"
+    ],
+    "fields": {
+     "Armor Class": [
+      "4",
+      "2"
+     ],
+     "Hit Dice": [
+      "4** (S)",
+      "7** (M)"
+     ],
+     "Move": [
+      ". . . 90’ (30’) . . ."
+     ],
+     "Fly": [
+      ". . . 240’ (80’) . . ."
+     ],
+     "Attacks": [
+      "2 claws/1 bite or breath weapon"
+     ],
+     "Damage": [
+      "1-3/1-3/1-10",
+      "1-4/1-4/2-20"
+     ],
+     "No. Appearing": [
+      "1-4 (1-4, ½ H) 1-4 (1-4, H)"
+     ],
+     "Save As": [
+      "Fighter 4",
+      "Fighter 7"
+     ],
+     "Morale": [
+      "7",
+      "8"
+     ],
+     "Spells": [
+      "2",
+      "4"
+     ]
+    }
+   },
+   {
+    "variants": [
+     "Old",
+     "Ancient"
+    ],
+    "fields": {
+     "Armor Class": [
+      "0",
+      "-2"
+     ],
+     "Hit Dice": [
+      "10+3*** (L)",
+      "14**** (G)"
+     ],
+     "Move": [
+      ". . . 90’ (30’) . . ."
+     ],
+     "Fly": [
+      ". . . 240’ (80’) . . ."
+     ],
+     "Attacks": [
+      "2 claws/1 bite or breath weapon"
+     ],
+     "Damage": [
+      "3-6/3-6/3-30",
+      "5-8/5-8/4-40"
+     ],
+     "No. Appearing": [
+      "1-3 (1-3, H, I) 1-2 (1-2, Hx2, I)"
+     ],
+     "Save As": [
+      "Fighter 10",
+      "Fighter 14"
+     ],
+     "Morale": [
+      "9",
+      "10"
+     ],
+     "Spells": [
+      "5/3",
+      "5/4/3"
+     ]
+    }
+   }
+  ],
+  "page": 74
+ },
+ {
+  "name": "Green Dragon",
+  "meta": "Chaotic",
+  "sections": [
+   {
+    "variants": [
+     "Young",
+     "Adult"
+    ],
+    "fields": {
+     "Armor Class": [
+      "3",
+      "1"
+     ],
+     "Hit Dice": [
+      "4** (S)",
+      "8** (M)"
+     ],
+     "Move": [
+      ". . . 90’ (30’) . . ."
+     ],
+     "Fly": [
+      ". . . 240’ (80’) . . ."
+     ],
+     "Attacks": [
+      "2 claws/1 bite or breath weapon"
+     ],
+     "Damage": [
+      "1-4/1-4/2-16",
+      "1-6/1-6/3-24"
+     ],
+     "No. Appearing": [
+      "1-4 (1-4, ½ H) 1-4 (1-4, H)"
+     ],
+     "Save As": [
+      "Fighter 4",
+      "Fighter 8"
+     ],
+     "Morale": [
+      "8",
+      "9"
+     ],
+     "Spells": [
+      "3",
+      "3/3"
+     ]
+    }
+   },
+   {
+    "variants": [
+     "Old",
+     "Ancient"
+    ],
+    "fields": {
+     "Armor Class": [
+      "-1",
+      "-3"
+     ],
+     "Hit Dice": [
+      "12*** (L)",
+      "16**** (G)"
+     ],
+     "Move": [
+      ". . . 90’ (30’) . . ."
+     ],
+     "Fly": [
+      ". . . 240’ (80’) . . ."
+     ],
+     "Attacks": [
+      "2 claws/1 bite or breath weapon"
+     ],
+     "Damage": [
+      "3-8/3-8/4-32",
+      "5-10/5-10/5-40"
+     ],
+     "No. Appearing": [
+      "1-3 (1-3, H, I) 1-2 (1-2, Hx2, I)"
+     ],
+     "Save As": [
+      "Fighter 12",
+      "Fighter 16+"
+     ],
+     "Morale": [
+      "9",
+      "10"
+     ],
+     "Spells": [
+      "4/4/3",
+      "5/5/4/3"
+     ]
+    }
+   }
+  ],
+  "page": 74
+ },
+ {
+  "name": "Blue Dragon",
+  "meta": "Neutral",
+  "sections": [
+   {
+    "variants": [
+     "Young",
+     "Adult"
+    ],
+    "fields": {
+     "Armor Class": [
+      "2",
+      "0"
+     ],
+     "Hit Dice": [
+      "5** (S)",
+      "9** (M)"
+     ],
+     "Move": [
+      ". . . 90’ (30’) . . ."
+     ],
+     "Fly": [
+      ". . . 240’ (80’) . . ."
+     ],
+     "Attacks": [
+      "2 claws/1 bite or breath weapon"
+     ],
+     "Damage": [
+      "2-5/2-5/2-16",
+      "2-7/2-7/3-30"
+     ],
+     "No. Appearing": [
+      "1-4 (1-4, ½ H) 1-4 (1-4, H)"
+     ],
+     "Save As": [
+      "Fighter 5",
+      "Fighter 9"
+     ],
+     "Morale": [
+      "9",
+      "10"
+     ],
+     "Spells": [
+      "4",
+      "4/4"
+     ]
+    }
+   },
+   {
+    "variants": [
+     "Old",
+     "Ancient"
+    ],
+    "fields": {
+     "Armor Class": [
+      "-2",
+      "-4"
+     ],
+     "Hit Dice": [
+      "13+3*** (L)",
+      "18**** (G)"
+     ],
+     "Move": [
+      ". . . 90’ (30’) . . ."
+     ],
+     "Fly": [
+      ". . . 240’ (80’) . . ."
+     ],
+     "Attacks": [
+      "2 claws/1 bite or breath weapon"
+     ],
+     "Damage": [
+      "3-8/3-8/4-40",
+      "5-10/5-10/5-50"
+     ],
+     "No. Appearing": [
+      "1-3 (1-3, H, I) 1-2 (1-2, Hx2, I)"
+     ],
+     "Save As": [
+      "Fighter 13",
+      "Fighter 16+"
+     ],
+     "Morale": [
+      "10",
+      "11"
+     ],
+     "Spells": [
+      "5/5/3",
+      "5/5/5/4"
+     ]
+    }
+   }
+  ],
+  "page": 74
+ },
+ {
+  "name": "Red Dragon",
+  "meta": "Chaotic",
+  "sections": [
+   {
+    "variants": [
+     "Young",
+     "Adult"
+    ],
+    "fields": {
+     "Armor Class": [
+      "1",
+      "-1"
+     ],
+     "Hit Dice": [
+      "5** (S)",
+      "10** (M)"
+     ],
+     "Move": [
+      ". . . 90’ (30’) . . ."
+     ],
+     "Fly": [
+      ". . . 240’ (80’) . . ."
+     ],
+     "Attacks": [
+      "2 claws/1 bite or breath weapon"
+     ],
+     "Damage": [
+      "1-6/1-6/2-16",
+      "1-8/1-8/4-32"
+     ],
+     "No. Appearing": [
+      "1-4 (1-4, ½ H) 1-4 (1-4, H)"
+     ],
+     "Save As": [
+      "Fighter 5",
+      "Fighter 10"
+     ],
+     "Morale": [
+      "7",
+      "8"
+     ],
+     "Spells": [
+      "3/1",
+      "3/3/3"
+     ]
+    }
+   },
+   {
+    "variants": [
+     "Old",
+     "Ancient"
+    ],
+    "fields": {
+     "Armor Class": [
+      "-3",
+      "-5"
+     ],
+     "Hit Dice": [
+      "15*** (L)",
+      "20**** (G)"
+     ],
+     "Move": [
+      ". . . 90’ (30’) . . ."
+     ],
+     "Fly": [
+      ". . . 240’ (80’) . . ."
+     ],
+     "Attacks": [
+      "2 claws/1 bite or breath weapon"
+     ],
+     "Damage": [
+      "3-10/3-10/5-40 5-12/5-12/6-48"
+     ],
+     "No. Appearing": [
+      "1-3 (1-3, H, I) 1-2 (1-2, Hx2, I)"
+     ],
+     "Save As": [
+      "Fighter 15",
+      "Fighter 16+"
+     ],
+     "Morale": [
+      "9",
+      "10"
+     ],
+     "Spells": [
+      "5/4/3/2",
+      "5/5/4/3/2"
+     ]
+    }
+   }
+  ],
+  "page": 75
+ },
+ {
+  "name": "Gold Dragon",
+  "meta": "Lawful",
+  "sections": [
+   {
+    "variants": [
+     "Young",
+     "Adult"
+    ],
+    "fields": {
+     "Armor Class": [
+      "0",
+      "-2"
+     ],
+     "Hit Dice": [
+      "6** (S)",
+      "11** (M)"
+     ],
+     "Move": [
+      ". . . 90’ (30’) . . ."
+     ],
+     "Fly": [
+      ". . . 240’ (80’) . . ."
+     ],
+     "Attacks": [
+      "2 claws/1 bite or breath weapon"
+     ],
+     "Damage": [
+      "1-8/1-8/3-18",
+      "2-8/2-8/6-36"
+     ],
+     "No. Appearing": [
+      "1-4 (1-4, ½ H) 1-4 (1-4, H)"
+     ],
+     "Save As": [
+      "Fighter 6",
+      "Fighter 11"
+     ],
+     "Morale": [
+      "9",
+      "10"
+     ],
+     "Spells": [
+      "4/2",
+      "4/4/4"
+     ]
+    }
+   },
+   {
+    "variants": [
+     "Old",
+     "Ancient"
+    ],
+    "fields": {
+     "Armor Class": [
+      "-4",
+      "-6"
+     ],
+     "Hit Dice": [
+      "16+3*** (L)",
+      "22**** (G)"
+     ],
+     "Move": [
+      ". . . 90’ (30’) . . ."
+     ],
+     "Fly": [
+      ". . . 240’ (80’) . . ."
+     ],
+     "Attacks": [
+      "2 claws/1 bite or breath weapon"
+     ],
+     "Damage": [
+      "3-10/3-10/7-42 5-12/5-12/8-48"
+     ],
+     "No. Appearing": [
+      "1-3 (1-3, H, I) 1-2 (1-2, Hx2, I)"
+     ],
+     "Save As": [
+      "Fighter 16+",
+      "Fighter 16+"
+     ],
+     "Morale": [
+      "10",
+      "11"
+     ],
+     "Spells": [
+      "5/5/4/3",
+      "5/5/5/4/3"
+     ]
+    }
+   }
+  ],
+  "page": 75
+ },
+ {
+  "name": "Dragon Turtle",
+  "meta": "Dragon, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "-2"
+     ],
+     "Hit Dice": [
+      "30* (G)"
+     ],
+     "Move": [
+      "30’ (10’)"
+     ],
+     "Swim": [
+      "90’ (30’)"
+     ],
+     "Attacks": [
+      "2 claws/1 bite"
+     ],
+     "Damage": [
+      "1-8/1-8/10-60"
+     ],
+     "No. Appearing": [
+      "0 (1, H)"
+     ],
+     "Save As": [
+      "Fighter 15"
+     ],
+     "Morale": [
+      "10"
+     ]
+    }
+   }
+  ],
+  "page": 77
+ },
+ {
+  "name": "Driver Ant",
+  "meta": "Insect/Vermin, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "3"
+     ],
+     "Hit Dice": [
+      "4* (M)"
+     ],
+     "Move": [
+      "180’ (60’)"
+     ],
+     "Attacks": [
+      "1 bite"
+     ],
+     "Damage": [
+      "2-12"
+     ],
+     "No. Appearing": [
+      "2-8 (4-24, U and see below)"
+     ],
+     "Save As": [
+      "Fighter 2"
+     ],
+     "Morale": [
+      "7 and see below"
+     ]
+    }
+   }
+  ],
+  "page": 77
+ },
+ {
+  "name": "Dryad",
+  "meta": "Humanoid, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "5"
+     ],
+     "Hit Dice": [
+      "2* (M)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "nature charm"
+     ],
+     "Damage": [
+      "see below"
+     ],
+     "No. Appearing": [
+      "0 (1-6, D)"
+     ],
+     "Save As": [
+      "Fighter 4"
+     ],
+     "Morale": [
+      "6"
+     ]
+    }
+   }
+  ],
+  "page": 77
+ },
+ {
+  "name": "Dwarf",
+  "meta": "Humanoid, Lawful or Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "4"
+     ],
+     "Hit Dice": [
+      "1 (S)"
+     ],
+     "Move": [
+      "60’ (20’)"
+     ],
+     "Attacks": [
+      "1 weapon"
+     ],
+     "Damage": [
+      "1-8 or by weapon"
+     ],
+     "No. Appearing": [
+      "1-6 (5-40, G)"
+     ],
+     "Save As": [
+      "Dwarf 1"
+     ],
+     "Morale": [
+      "8 and see below"
+     ]
+    }
+   }
+  ],
+  "page": 77
+ },
+ {
+  "name": "Efreeti, Lesser*",
+  "meta": "Planar, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "3"
+     ],
+     "Hit Dice": [
+      "10* (G)"
+     ],
+     "Move": [
+      "90’ (30’)"
+     ],
+     "Fly": [
+      "240’ (80’)"
+     ],
+     "Attacks": [
+      "1 strike"
+     ],
+     "Damage": [
+      "2-16"
+     ],
+     "No. Appearing": [
+      "1 (1)"
+     ],
+     "Save As": [
+      "Fighter 15"
+     ],
+     "Morale": [
+      "12"
+     ]
+    }
+   }
+  ],
+  "page": 78
+ },
+ {
+  "name": "Elemental*, Air",
+  "meta": "Planar, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "varies"
+     ],
+     "Hit Dice": [
+      "varies"
+     ],
+     "Move": [],
+     "Fly": [
+      "240’ (80’)"
+     ],
+     "Attacks": [
+      "special"
+     ],
+     "Damage": [
+      "variable"
+     ],
+     "No. Appearing": [
+      "1 (1)"
+     ],
+     "Save As": [
+      "variable"
+     ],
+     "Morale": [
+      "10"
+     ]
+    }
+   }
+  ],
+  "page": 78
+ },
+ {
+  "name": "Elemental*, Earth",
+  "meta": "Planar, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "varies"
+     ],
+     "Hit Dice": [
+      "varies"
+     ],
+     "Move": [
+      "60’ (20’)"
+     ],
+     "Attacks": [
+      "special"
+     ],
+     "Damage": [
+      "variable"
+     ],
+     "No. Appearing": [
+      "1 (1)"
+     ],
+     "Save As": [
+      "variable"
+     ],
+     "Morale": [
+      "10"
+     ]
+    }
+   }
+  ],
+  "page": 78
+ },
+ {
+  "name": "Elemental*, Fire",
+  "meta": "Planar, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "varies"
+     ],
+     "Hit Dice": [
+      "varies"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "special"
+     ],
+     "Damage": [
+      "variable"
+     ],
+     "No. Appearing": [
+      "1 (1)"
+     ],
+     "Save As": [
+      "variable"
+     ],
+     "Morale": [
+      "10"
+     ]
+    }
+   }
+  ],
+  "page": 78
+ },
+ {
+  "name": "Elemental*, Water",
+  "meta": "Planar, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "varies"
+     ],
+     "Hit Dice": [
+      "varies"
+     ],
+     "Move": [
+      "60’ (20’)"
+     ],
+     "Swim": [
+      "180’ (60’)"
+     ],
+     "Attacks": [
+      "special"
+     ],
+     "Damage": [
+      "variable"
+     ],
+     "No. Appearing": [
+      "1 (1)"
+     ],
+     "Save As": [
+      "variable"
+     ],
+     "Morale": [
+      "10"
+     ]
+    }
+   }
+  ],
+  "page": 79
+ },
+ {
+  "name": "Elephant",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "5"
+     ],
+     "Hit Dice": [
+      "9 (G)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "2 tusks or 1 trample"
+     ],
+     "Damage": [
+      "2-8/2-8 or 4-32"
+     ],
+     "No. Appearing": [
+      "0 (1-20, see below)"
+     ],
+     "Save As": [
+      "Fighter 5"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 79
+ },
+ {
+  "name": "Elf",
+  "meta": "Humanoid, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "5"
+     ],
+     "Hit Dice": [
+      "1+1 (M)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 weapon"
+     ],
+     "Damage": [
+      "1-8 or by weapon"
+     ],
+     "No. Appearing": [
+      "1-4 (2-24, E)"
+     ],
+     "Save As": [
+      "Elf 1"
+     ],
+     "Morale": [
+      "8 or see below"
+     ]
+    }
+   }
+  ],
+  "page": 79
+ },
+ {
+  "name": "Elk, Giant",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "6"
+     ],
+     "Hit Dice": [
+      "8 (L)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 head butt"
+     ],
+     "Damage": [
+      "1-12"
+     ],
+     "No. Appearing": [
+      "0 (1-6)"
+     ],
+     "Save As": [
+      "Fighter 4"
+     ],
+     "Morale": [
+      "7"
+     ]
+    }
+   }
+  ],
+  "page": 79
+ },
+ {
+  "name": "Ferret, Giant",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "4"
+     ],
+     "Hit Dice": [
+      "1 (S)"
+     ],
+     "Move": [
+      "150’ (50’)"
+     ],
+     "Attacks": [
+      "1 bite"
+     ],
+     "Damage": [
+      "1-8"
+     ],
+     "No. Appearing": [
+      "1-8 (1-12)"
+     ],
+     "Save As": [
+      "Fighter 1"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 79
+ },
+ {
+  "name": "Fish, Giant Catfish",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "4"
+     ],
+     "Hit Dice": [
+      "8+3* (G)"
+     ],
+     "Move (swim)": [
+      "90’ (30’)"
+     ],
+     "Attacks": [
+      "1 bite/4 feelers"
+     ],
+     "Damage": [
+      "2-16/1-4/1-4/1-4/1-4"
+     ],
+     "No. Appearing": [
+      "0 (1-2)"
+     ],
+     "Save As": [
+      "Fighter 4"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 79
+ },
+ {
+  "name": "Fish, Giant Piranha",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "6"
+     ],
+     "Hit Dice": [
+      "3+3 (M)"
+     ],
+     "Move (swim)": [
+      "150’ (50’)"
+     ],
+     "Attacks": [
+      "1 bite"
+     ],
+     "Damage": [
+      "1-8"
+     ],
+     "No. Appearing": [
+      "0 (2-8)"
+     ],
+     "Save As": [
+      "Fighter 2"
+     ],
+     "Morale": [
+      "7 and see below"
+     ]
+    }
+   }
+  ],
+  "page": 80
+ },
+ {
+  "name": "Fish, Giant Rockfish",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "7"
+     ],
+     "Hit Dice": [
+      "5+5* (M)"
+     ],
+     "Move (swim)": [
+      "180’ (60’)"
+     ],
+     "Attacks": [
+      "4 spines + poison"
+     ],
+     "Damage": [
+      "1-4/1-4/1-4/1-4 + poison"
+     ],
+     "No. Appearing": [
+      "0 (2-8)"
+     ],
+     "Save As": [
+      "Fighter 3"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 80
+ },
+ {
+  "name": "Fish, Giant Sturgeon",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "0"
+     ],
+     "Hit Dice": [
+      "10+2* (M)"
+     ],
+     "Move (swim)": [
+      "180’ (60’)"
+     ],
+     "Attacks": [
+      "1 bite"
+     ],
+     "Damage": [
+      "2-20"
+     ],
+     "No. Appearing": [
+      "0 (1)"
+     ],
+     "Save As": [
+      "Fighter 5"
+     ],
+     "Morale": [
+      "9"
+     ]
+    }
+   }
+  ],
+  "page": 80
+ },
+ {
+  "name": "Gargoyle*",
+  "meta": "Monstrous, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "5"
+     ],
+     "Hit Dice": [
+      "4 (M)"
+     ],
+     "Move": [
+      "90’ (30’)"
+     ],
+     "Fly": [
+      "150’ (50’)"
+     ],
+     "Attacks": [
+      "2 claws/1 bite/1 horn"
+     ],
+     "Damage": [
+      "1-3/1-3/1-6/1-4"
+     ],
+     "No. Appearing": [
+      "1-6 (2-8, C)"
+     ],
+     "Save As": [
+      "Fighter 8"
+     ],
+     "Morale": [
+      "11"
+     ]
+    }
+   }
+  ],
+  "page": 80
+ },
+ {
+  "name": "Gelatinous Cube",
+  "meta": "Mold/Slime, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "8"
+     ],
+     "Hit Dice": [
+      "4* (L)"
+     ],
+     "Move": [
+      "60’ (20’)"
+     ],
+     "Attacks": [
+      "1 pseudopod"
+     ],
+     "Damage": [
+      "2-8 + special"
+     ],
+     "No. Appearing": [
+      "1, V (0)"
+     ],
+     "Save As": [
+      "Fighter 2"
+     ],
+     "Morale": [
+      "12"
+     ]
+    }
+   }
+  ],
+  "page": 80
+ },
+ {
+  "name": "Ghoul",
+  "meta": "Undead, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "6"
+     ],
+     "Hit Dice": [
+      "2* (M)"
+     ],
+     "Move": [
+      "90’ (30’)"
+     ],
+     "Attacks": [
+      "2 claws/1 bite"
+     ],
+     "Damage": [
+      "1-3/1-3/1-3 + special"
+     ],
+     "No. Appearing": [
+      "1-6 (2-16, B)"
+     ],
+     "Save As": [
+      "Fighter 2"
+     ],
+     "Morale": [
+      "9"
+     ]
+    }
+   }
+  ],
+  "page": 80
+ },
+ {
+  "name": "Ghost",
+  "meta": "Undead, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "1"
+     ],
+     "Hit Dice": [
+      "5** (M)"
+     ],
+     "Move/Fly": [
+      "150’ (60’)"
+     ],
+     "Attacks": [
+      "1 strike"
+     ],
+     "Damage": [
+      "1-6 + aging"
+     ],
+     "No. Appearing": [
+      "0 (1-4, C)"
+     ],
+     "Save As": [
+      "Fighter 5"
+     ],
+     "Morale": [
+      "12"
+     ]
+    }
+   }
+  ],
+  "page": 81
+ },
+ {
+  "name": "Giant, Cloud",
+  "meta": "Giant, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "4"
+     ],
+     "Hit Dice": [
+      "12+3 (G)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 giant weapon"
+     ],
+     "Damage": [
+      "6-36"
+     ],
+     "No. Appearing": [
+      "1-2 (1-3, E + 5,000 gp)"
+     ],
+     "Save As": [
+      "Fighter 12"
+     ],
+     "Morale": [
+      "10"
+     ]
+    }
+   }
+  ],
+  "page": 81
+ },
+ {
+  "name": "Giant, Cyclops",
+  "meta": "Giant, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "5"
+     ],
+     "Hit Dice": [
+      "13* (G)"
+     ],
+     "Move": [
+      "90’ (30’)"
+     ],
+     "Attacks": [
+      "1 club or rock"
+     ],
+     "Damage": [
+      "3-30/3-18"
+     ],
+     "No. Appearing": [
+      "1 (1-4, E + 5,000 gp)"
+     ],
+     "Save As": [
+      "Fighter 13"
+     ],
+     "Morale": [
+      "9"
+     ]
+    }
+   }
+  ],
+  "page": 81
+ },
+ {
+  "name": "Giant, Fire",
+  "meta": "Giant, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "4"
+     ],
+     "Hit Dice": [
+      "11+2 (G)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 giant weapon"
+     ],
+     "Damage": [
+      "5-30"
+     ],
+     "No. Appearing": [
+      "1-2 (1-3, E + 5,000 gp)"
+     ],
+     "Save As": [
+      "Fighter 11"
+     ],
+     "Morale": [
+      "9"
+     ]
+    }
+   }
+  ],
+  "page": 82
+ },
+ {
+  "name": "Giant, Frost",
+  "meta": "Giant, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "4"
+     ],
+     "Hit Dice": [
+      "10+1 (G)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 giant weapon"
+     ],
+     "Damage": [
+      "4-24"
+     ],
+     "No. Appearing": [
+      "1-2 (1-4, E + 5,000 gp)"
+     ],
+     "Save As": [
+      "Fighter 10"
+     ],
+     "Morale": [
+      "9"
+     ]
+    }
+   }
+  ],
+  "page": 82
+ },
+ {
+  "name": "Giant, Hill",
+  "meta": "Giant, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "4"
+     ],
+     "Hit Dice": [
+      "8 (G)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 giant weapon"
+     ],
+     "Damage": [
+      "2-16"
+     ],
+     "No. Appearing": [
+      "1-4 (2-8, E + 5,000 gp)"
+     ],
+     "Save As": [
+      "Fighter 8"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 82
+ },
+ {
+  "name": "Giant, Stone",
+  "meta": "Giant, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "4"
+     ],
+     "Hit Dice": [
+      "9 (G)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 giant weapon"
+     ],
+     "Damage": [
+      "3-18"
+     ],
+     "No. Appearing": [
+      "1-2 (1-6, E + 5,000 gp)"
+     ],
+     "Save As": [
+      "Fighter 9"
+     ],
+     "Morale": [
+      "9"
+     ]
+    }
+   }
+  ],
+  "page": 82
+ },
+ {
+  "name": "Giant, Storm",
+  "meta": "Giant, Lawful",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "4"
+     ],
+     "Hit Dice": [
+      "15 (G)"
+     ],
+     "Move": [
+      "150’ (50’)"
+     ],
+     "Attacks": [
+      "1 giant weapon + special"
+     ],
+     "Damage": [
+      "8-48 + special"
+     ],
+     "No. Appearing": [
+      "1-2 (1-3, E + 5,000 gp)"
+     ],
+     "Save As": [
+      "Fighter 15"
+     ],
+     "Morale": [
+      "10"
+     ]
+    }
+   }
+  ],
+  "page": 82
+ },
+ {
+  "name": "Gnoll",
+  "meta": "Humanoid, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "5"
+     ],
+     "Hit Dice": [
+      "2 (M)"
+     ],
+     "Move": [
+      "90’ (30’)"
+     ],
+     "Attacks": [
+      "1 weapon"
+     ],
+     "Damage": [
+      "2-8 or by weapon +1"
+     ],
+     "No. Appearing": [
+      "1-6 (3-18, D)"
+     ],
+     "Save As": [
+      "Fighter 2"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 82
+ },
+ {
+  "name": "Gnome",
+  "meta": "Humanoid, Lawful or Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "4"
+     ],
+     "Hit Dice": [
+      "1 (S)"
+     ],
+     "Move": [
+      "60’ (20’)"
+     ],
+     "Attacks": [
+      "1 weapon"
+     ],
+     "Damage": [
+      "1-6 or by weapon"
+     ],
+     "No. Appearing": [
+      "1-8 (5-40, C)"
+     ],
+     "Save As": [
+      "Dwarf 1"
+     ],
+     "Morale": [
+      "8 or see below"
+     ]
+    }
+   }
+  ],
+  "page": 83
+ },
+ {
+  "name": "Goblin",
+  "meta": "Humanoid, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "6"
+     ],
+     "Hit Dice": [
+      "1-1 (S)"
+     ],
+     "Move": [
+      "60’ (20’)"
+     ],
+     "Attacks": [
+      "1 weapon"
+     ],
+     "Damage": [
+      "1-6 or by weapon"
+     ],
+     "No. Appearing": [
+      "2-8, R (6-60, C)"
+     ],
+     "Save As": [
+      "Normal Man"
+     ],
+     "Morale": [
+      "7 or see below"
+     ]
+    }
+   }
+  ],
+  "page": 83
+ },
+ {
+  "name": "Golem, Amber*",
+  "meta": "Golem, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "6"
+     ],
+     "Hit Dice": [
+      "10** (L)"
+     ],
+     "Move": [
+      "180’ (60’)"
+     ],
+     "Attacks": [
+      "2 claws/1 bite"
+     ],
+     "Damage": [
+      "2-12/2-12/2-20"
+     ],
+     "No. Appearing": [
+      "1 (1)"
+     ],
+     "Save As": [
+      "Fighter 5"
+     ],
+     "Morale": [
+      "12"
+     ]
+    }
+   }
+  ],
+  "page": 83
+ },
+ {
+  "name": "Golem, Bone*",
+  "meta": "Golem, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "3"
+     ],
+     "Hit Dice": [
+      "8** (M)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "up to 4 claws or weapons"
+     ],
+     "Damage": [
+      "1-6 or by weapons"
+     ],
+     "No. Appearing": [
+      "1 (1)"
+     ],
+     "Save As": [
+      "Fighter 4"
+     ],
+     "Morale": [
+      "12"
+     ]
+    }
+   }
+  ],
+  "page": 83
+ },
+ {
+  "name": "Golem, Bronze*",
+  "meta": "Golem, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "0"
+     ],
+     "Hit Dice": [
+      "20*** (G)"
+     ],
+     "Move": [
+      "240’ (80’)"
+     ],
+     "Attacks": [
+      "1 fist + special"
+     ],
+     "Damage": [
+      "3-30 + special"
+     ],
+     "No. Appearing": [
+      "1 (1)"
+     ],
+     "Save As": [
+      "Fighter 10"
+     ],
+     "Morale": [
+      "12"
+     ]
+    }
+   }
+  ],
+  "page": 84
+ },
+ {
+  "name": "Golem, Mud*",
+  "meta": "Golem, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "9"
+     ],
+     "Hit Dice": [
+      "8** (L)"
+     ],
+     "Move": [
+      "90’ (30’)"
+     ],
+     "Attacks": [
+      "1 hug"
+     ],
+     "Damage": [
+      "2-12 + smother"
+     ],
+     "No. Appearing": [
+      "1 (1)"
+     ],
+     "Save As": [
+      "Fighter 4"
+     ],
+     "Morale": [
+      "12"
+     ]
+    }
+   }
+  ],
+  "page": 84
+ },
+ {
+  "name": "Golem, Wood*",
+  "meta": "Golem, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "7"
+     ],
+     "Hit Dice": [
+      "2+2** (S)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 fist"
+     ],
+     "Damage": [
+      "1-8"
+     ],
+     "No. Appearing": [
+      "1 (1)"
+     ],
+     "Save As": [
+      "Fighter 1"
+     ],
+     "Morale": [
+      "12"
+     ]
+    }
+   }
+  ],
+  "page": 84
+ },
+ {
+  "name": "Gorgon",
+  "meta": "Monstrous, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "2"
+     ],
+     "Hit Dice": [
+      "8* (L)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 gore or breath"
+     ],
+     "Damage": [
+      "2-12 or petrification"
+     ],
+     "No. Appearing": [
+      "1-2 (1-4, E)"
+     ],
+     "Save As": [
+      "Fighter 8"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 84
+ },
+ {
+  "name": "Grab Grass",
+  "meta": "Plant, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "9"
+     ],
+     "Hit Dice": [
+      "1 per 5’ square (M-G)"
+     ],
+     "Move": [
+      "none"
+     ],
+     "Attacks": [
+      "1 grab"
+     ],
+     "Damage": [
+      "none"
+     ],
+     "No. Appearing": [
+      "not applicable"
+     ],
+     "Save As": [
+      "Normal Man"
+     ],
+     "Morale": [
+      "12"
+     ]
+    }
+   }
+  ],
+  "page": 84
+ },
+ {
+  "name": "Grangeri",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "5"
+     ],
+     "Hit Dice": [
+      "13 (G)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 bite or trample"
+     ],
+     "Damage": [
+      "2-12 or 3-18"
+     ],
+     "No. Appearing": [
+      "0 (1-6)"
+     ],
+     "Save As": [
+      "Fighter 7"
+     ],
+     "Morale": [
+      "7"
+     ]
+    }
+   }
+  ],
+  "page": 85
+ },
+ {
+  "name": "Gray Ooze",
+  "meta": "Mold/Slime, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "8"
+     ],
+     "Hit Dice": [
+      "3* (M)"
+     ],
+     "Move": [
+      "10’ (3’)"
+     ],
+     "Attacks": [
+      "1 pseudopod"
+     ],
+     "Damage": [
+      "2-16"
+     ],
+     "No. Appearing": [
+      "1 (1)"
+     ],
+     "Save As": [
+      "Fighter 2"
+     ],
+     "Morale": [
+      "12"
+     ]
+    }
+   }
+  ],
+  "page": 85
+ },
+ {
+  "name": "Green Slime",
+  "meta": "Mold/Slime, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "Can always be hit"
+     ],
+     "Hit Dice": [
+      "2* (M)"
+     ],
+     "Move": [
+      "3’ (1’)"
+     ],
+     "Attacks": [
+      "1 pseudopod"
+     ],
+     "Damage": [
+      "see below"
+     ],
+     "No. Appearing": [
+      "1 (0)"
+     ],
+     "Save As": [
+      "Fighter 1"
+     ],
+     "Morale": [
+      "12"
+     ]
+    }
+   }
+  ],
+  "page": 85
+ },
+ {
+  "name": "Gremlin",
+  "meta": "Humanoid, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "7"
+     ],
+     "Hit Dice": [
+      "1** (S)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "special"
+     ],
+     "Damage": [
+      "special"
+     ],
+     "No. Appearing": [
+      "1-6 (1-6)"
+     ],
+     "Save As": [
+      "Elf 1"
+     ],
+     "Morale": [
+      "12"
+     ]
+    }
+   }
+  ],
+  "page": 85
+ },
+ {
+  "name": "Griffon",
+  "meta": "Monstrous, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "5"
+     ],
+     "Hit Dice": [
+      "7 (L)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Fly": [
+      "360’ (120’)"
+     ],
+     "Attacks": [
+      "2 claws/1 bite"
+     ],
+     "Damage": [
+      "1-4/1-4/2-16"
+     ],
+     "No. Appearing": [
+      "0 (2-16, E)"
+     ],
+     "Save As": [
+      "Fighter 4"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 86
+ },
+ {
+  "name": "Halfling",
+  "meta": "Humanoid, Lawful",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "7"
+     ],
+     "Hit Dice": [
+      "1-1 (S)"
+     ],
+     "Move": [
+      "90’ (30’)"
+     ],
+     "Attacks": [
+      "1 weapon"
+     ],
+     "Damage": [
+      "1-6 or by weapon"
+     ],
+     "No. Appearing": [
+      "3-18, V (5-40, B)"
+     ],
+     "Save As": [
+      "Halfling 1"
+     ],
+     "Morale": [
+      "7"
+     ]
+    }
+   }
+  ],
+  "page": 86
+ },
+ {
+  "name": "Harpy",
+  "meta": "Monstrous, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "7"
+     ],
+     "Hit Dice": [
+      "3* (M)"
+     ],
+     "Move": [
+      "60’ (20’)"
+     ],
+     "Fly": [
+      "150’ (50’)"
+     ],
+     "Attacks": [
+      "2 claws/1 weapon + special"
+     ],
+     "Damage": [
+      "1-4/1-4/1-6 or by weapon + special"
+     ],
+     "No. Appearing": [
+      "1-6 (2-8, C)"
+     ],
+     "Save As": [
+      "Fighter 3"
+     ],
+     "Morale": [
+      "7"
+     ]
+    }
+   }
+  ],
+  "page": 86
+ },
+ {
+  "name": "Hawk",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "8"
+     ],
+     "Hit Dice": [
+      "½ (1-4 hit points, S)"
+     ],
+     "Move": [
+      "30’ (10’)"
+     ],
+     "Fly": [
+      "480’ (160’)"
+     ],
+     "Attacks": [
+      "1 claw or beak"
+     ],
+     "Damage": [
+      "1-2"
+     ],
+     "No. Appearing": [
+      "0 (1-6)"
+     ],
+     "Save As": [
+      "Normal Man"
+     ],
+     "Morale": [
+      "7"
+     ]
+    }
+   }
+  ],
+  "page": 87
+ },
+ {
+  "name": "Hawk, Giant",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "6"
+     ],
+     "Hit Dice": [
+      "3+3 (M)"
+     ],
+     "Move": [
+      "30’ (10’)"
+     ],
+     "Fly": [
+      "450’ (150’)"
+     ],
+     "Attacks": [
+      "1 claw or beak"
+     ],
+     "Damage": [
+      "1-6"
+     ],
+     "No. Appearing": [
+      "0 (1-3)"
+     ],
+     "Save As": [
+      "Fighter 2"
+     ]
+    }
+   }
+  ],
+  "page": 87
+ },
+ {
+  "name": "Hellhound",
+  "meta": "Planar, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "4"
+     ],
+     "Hit Dice": [
+      "3*-7* (M)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 bite or breath"
+     ],
+     "Damage": [
+      "1-6 or special"
+     ],
+     "No. Appearing": [
+      "2-8 (2-8, C)"
+     ],
+     "Save As": [
+      "Fighter equal to HD"
+     ],
+     "Morale": [
+      "9"
+     ]
+    }
+   }
+  ],
+  "page": 87
+ },
+ {
+  "name": "Hippogriff",
+  "meta": "Monstrous, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "5"
+     ],
+     "Hit Dice": [
+      "3+1 (L)"
+     ],
+     "Move": [
+      "180’ (60’)"
+     ],
+     "Fly": [
+      "360’ (120’)"
+     ],
+     "Attacks": [
+      "2 claws/1 bite"
+     ],
+     "Damage": [
+      "1-6/1-6/1-10"
+     ],
+     "No. Appearing": [
+      "0 (2-16)"
+     ],
+     "Save As": [
+      "Fighter 2"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 87
+ },
+ {
+  "name": "Hobgoblin",
+  "meta": "Humanoid, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "6"
+     ],
+     "Hit Dice": [
+      "1+1 (M)"
+     ],
+     "Move": [
+      "90’ (30’)"
+     ],
+     "Attacks": [
+      "1 weapon"
+     ],
+     "Damage": [
+      "1-8 or by weapon"
+     ],
+     "No. Appearing": [
+      "1-6 (4-24, D)"
+     ],
+     "Save As": [
+      "Fighter 1"
+     ],
+     "Morale": [
+      "8 or see below"
+     ]
+    }
+   }
+  ],
+  "page": 87
+ },
+ {
+  "name": "Horse, Draft",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "7"
+     ],
+     "Hit Dice": [
+      "3 (L)"
+     ],
+     "Move": [
+      "90’ (30’)"
+     ],
+     "Attacks": [
+      "Nil"
+     ],
+     "Damage": [
+      "Nil"
+     ],
+     "No. Appearing": [
+      "0 (domestic only)"
+     ],
+     "Save As": [
+      "Fighter 2"
+     ],
+     "Morale": [
+      "6"
+     ]
+    }
+   }
+  ],
+  "page": 87
+ },
+ {
+  "name": "Horse, Riding",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "7"
+     ],
+     "Hit Dice": [
+      "2 (L)"
+     ],
+     "Move": [
+      "240’ (80’)"
+     ],
+     "Attacks": [
+      "2 hooves"
+     ],
+     "Damage": [
+      "1-4/1-4"
+     ],
+     "No. Appearing": [
+      "0 (10-100)"
+     ],
+     "Save As": [
+      "Fighter 1"
+     ],
+     "Morale": [
+      "7"
+     ]
+    }
+   }
+  ],
+  "page": 88
+ },
+ {
+  "name": "Horse, War",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "7"
+     ],
+     "Hit Dice": [
+      "3 (L)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "2 hooves"
+     ],
+     "Damage": [
+      "1-6/1-6"
+     ],
+     "No. Appearing": [
+      "0 (domestic only)"
+     ],
+     "Save As": [
+      "Fighter 2"
+     ],
+     "Morale": [
+      "9"
+     ]
+    }
+   }
+  ],
+  "page": 88
+ },
+ {
+  "name": "Hydra",
+  "meta": "Dragon, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "5"
+     ],
+     "Hit Dice": [
+      "5-12 (G)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "5-12 bites"
+     ],
+     "Damage": [
+      "1-10 each"
+     ],
+     "No. Appearing": [
+      "1 (1, B)"
+     ],
+     "Save As": [
+      "Fighter equal to HD"
+     ],
+     "Morale": [
+      "9"
+     ]
+    }
+   }
+  ],
+  "page": 88
+ },
+ {
+  "name": "Insect Swarm*",
+  "meta": "Insect/Vermin, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "7"
+     ],
+     "Hit Dice": [
+      "2-4 (G)"
+     ],
+     "Move": [
+      "30’ (10’)"
+     ],
+     "Fly": [
+      "60’ (20’)"
+     ],
+     "Attacks": [
+      "1 swarm"
+     ],
+     "Damage": [
+      "see below"
+     ],
+     "No. Appearing": [
+      "1 swarm (1-3 swarms)"
+     ],
+     "Save As": [
+      "Normal Man"
+     ],
+     "Morale": [
+      "11"
+     ]
+    }
+   }
+  ],
+  "page": 88
+ },
+ {
+  "name": "Invisible Stalker",
+  "meta": "Planar, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "3"
+     ],
+     "Hit Dice": [
+      "8* (M)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 strike"
+     ],
+     "Damage": [
+      "4-16"
+     ],
+     "No. Appearing": [
+      "1 (1)"
+     ],
+     "Save As": [
+      "Fighter 8"
+     ],
+     "Morale": [
+      "12"
+     ]
+    }
+   }
+  ],
+  "page": 89
+ },
+ {
+  "name": "Jupiter Blood Sucker",
+  "meta": "Plant, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "3"
+     ],
+     "Hit Dice": [
+      "3 (M)"
+     ],
+     "Move": [
+      "9’ (3’)"
+     ],
+     "Attacks": [
+      "see below"
+     ],
+     "Damage": [
+      "1-6 + blood drain"
+     ],
+     "No. Appearing": [
+      "0 (1-10)"
+     ],
+     "Save As": [
+      "Fighter 2"
+     ],
+     "Morale": [
+      "12"
+     ]
+    }
+   }
+  ],
+  "page": 89
+ },
+ {
+  "name": "Killer Bee",
+  "meta": "Insect/Vermin, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "7"
+     ],
+     "Hit Dice": [
+      "½ (1-4 hit points, S)"
+     ],
+     "Move": [
+      "30’ (10’)"
+     ],
+     "Fly": [
+      "150’ (50’)"
+     ],
+     "Attacks": [
+      "1 sting"
+     ],
+     "Damage": [
+      "1-3 + special"
+     ],
+     "No. Appearing": [
+      "1-6 (5-30, see below)"
+     ],
+     "Save As": [
+      "Fighter 1"
+     ],
+     "Morale": [
+      "9"
+     ]
+    }
+   }
+  ],
+  "page": 89
+ },
+ {
+  "name": "Killer Tree",
+  "meta": "Plant, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "5"
+     ],
+     "Hit Dice": [
+      "6 (G)"
+     ],
+     "Move": [
+      "none"
+     ],
+     "Attacks": [
+      "4 limbs/1 bite"
+     ],
+     "Damage": [
+      "0/0/0/0/3-18"
+     ],
+     "No. Appearing": [
+      "0 (2-12)"
+     ],
+     "Save As": [
+      "Fighter 3"
+     ],
+     "Morale": [
+      "12"
+     ]
+    }
+   }
+  ],
+  "page": 89
+ },
+ {
+  "name": "Kobold",
+  "meta": "Humanoid, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "7"
+     ],
+     "Hit Dice": [
+      "½ (1-4 hit points, S)"
+     ],
+     "Move": [
+      "60’ (20’)"
+     ],
+     "Attacks": [
+      "1 weapon"
+     ],
+     "Damage": [
+      "1-4 or by weapon -1"
+     ],
+     "No. Appearing": [
+      "4-16, P (6-60, J)"
+     ],
+     "Save As": [
+      "Normal Man"
+     ],
+     "Morale": [
+      "6 and see below"
+     ]
+    }
+   }
+  ],
+  "page": 90
+ },
+ {
+  "name": "Kopru",
+  "meta": "Monstrous, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "3"
+     ],
+     "Hit Dice": [
+      "8+4 (M)"
+     ],
+     "Move": [
+      "30’ (10’)"
+     ],
+     "Fly": [
+      "150’ (50’)"
+     ],
+     "Attacks": [
+      "1 bite/1 tail"
+     ],
+     "Damage": [
+      "1-4/3-18"
+     ],
+     "No. Appearing": [
+      "1-3 (1-3, I+N)"
+     ],
+     "Save As": [
+      "Fighter 9"
+     ],
+     "Morale": [
+      "9"
+     ]
+    }
+   }
+  ],
+  "page": 90
+ },
+ {
+  "name": "Leech, Giant",
+  "meta": "Insect/Vermin, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "7"
+     ],
+     "Hit Dice": [
+      "6 (S)"
+     ],
+     "Move": [
+      "90’ (30’)"
+     ],
+     "Attacks": [
+      "blood suck"
+     ],
+     "Damage": [
+      "1-6"
+     ],
+     "No. Appearing": [
+      "0 (1-4)"
+     ],
+     "Save As": [
+      "Fighter 3"
+     ],
+     "Morale": [
+      "10"
+     ]
+    }
+   }
+  ],
+  "page": 91
+ },
+ {
+  "name": "Living Statue, Crystal",
+  "meta": "Golem, Lawful",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "4"
+     ],
+     "Hit Dice": [
+      "3 (varies)"
+     ],
+     "Move": [
+      "90’ (30’)"
+     ],
+     "Attacks": [
+      "2 strikes"
+     ],
+     "Damage": [
+      "1-6/1-6"
+     ],
+     "No. Appearing": [
+      "1-6 (1-6)"
+     ],
+     "Save As": [
+      "Fighter 3"
+     ],
+     "Morale": [
+      "11"
+     ]
+    }
+   }
+  ],
+  "page": 91
+ },
+ {
+  "name": "Living Statue, Iron",
+  "meta": "Golem, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "2"
+     ],
+     "Hit Dice": [
+      "4* (varies)"
+     ],
+     "Move": [
+      "30’ (10’)"
+     ],
+     "Attacks": [
+      "2 strikes"
+     ],
+     "Damage": [
+      "1-8/1-8"
+     ],
+     "No. Appearing": [
+      "1-4 (1-4)"
+     ],
+     "Save As": [
+      "Fighter 4"
+     ],
+     "Morale": [
+      "11"
+     ]
+    }
+   }
+  ],
+  "page": 91
+ },
+ {
+  "name": "Living Statue, Rock",
+  "meta": "Golem, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "4"
+     ],
+     "Hit Dice": [
+      "5** (varies)"
+     ],
+     "Move": [
+      "60’ (20’)"
+     ],
+     "Attacks": [
+      "2 magma squirts"
+     ],
+     "Damage": [
+      "2-12/2-12"
+     ],
+     "No. Appearing": [
+      "1-3 (1-3)"
+     ],
+     "Save As": [
+      "Fighter 5"
+     ],
+     "Morale": [
+      "11"
+     ]
+    }
+   }
+  ],
+  "page": 91
+ },
+ {
+  "name": "Living Statue, Winged Warrior",
+  "meta": "Golem, Lawful",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "5"
+     ],
+     "Hit Dice": [
+      "2* (M)"
+     ],
+     "Move": [
+      "60’ (20’)"
+     ],
+     "Fly": [
+      "180’ (60’)"
+     ],
+     "Attacks": [
+      "2 wings"
+     ],
+     "Damage": [
+      "1-6/1-6"
+     ],
+     "No. Appearing": [
+      "1-6 (1-6)"
+     ],
+     "Save As": [
+      "Fighter 2"
+     ],
+     "Morale": [
+      "11"
+     ]
+    }
+   }
+  ],
+  "page": 91
+ },
+ {
+  "name": "Lizard, Giant Draco",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "5"
+     ],
+     "Hit Dice": [
+      "4+2 (M)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Fly": [
+      "210’ (70’)"
+     ],
+     "Attacks": [
+      "1 bite"
+     ],
+     "Damage": [
+      "1-10"
+     ],
+     "No. Appearing": [
+      "1-4, U (1-8, U)"
+     ],
+     "Save As": [
+      "Fighter 3"
+     ],
+     "Morale": [
+      "7"
+     ]
+    }
+   }
+  ],
+  "page": 91
+ },
+ {
+  "name": "Lizard, Giant Gecko",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "5"
+     ],
+     "Hit Dice": [
+      "3+1 (M)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 bite"
+     ],
+     "Damage": [
+      "1-8"
+     ],
+     "No. Appearing": [
+      "1-6, U (1-10, U)"
+     ],
+     "Save As": [
+      "Fighter 2"
+     ],
+     "Morale": [
+      "7"
+     ]
+    }
+   }
+  ],
+  "page": 92
+ },
+ {
+  "name": "Lizard, Giant Horned Chameleon",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "2"
+     ],
+     "Hit Dice": [
+      "5** (L)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 bite/1 horn/1 tail"
+     ],
+     "Damage": [
+      "2-8/1-6/see below"
+     ],
+     "No. Appearing": [
+      "1-3, U (1-6, U)"
+     ],
+     "Save As": [
+      "Fighter 3"
+     ],
+     "Morale": [
+      "7"
+     ]
+    }
+   }
+  ],
+  "page": 92
+ },
+ {
+  "name": "Lizard, Giant Tuatara",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "4"
+     ],
+     "Hit Dice": [
+      "6 (L)"
+     ],
+     "Move": [
+      "90’ (30’)"
+     ],
+     "Attacks": [
+      "2 claws/1 bite"
+     ],
+     "Damage": [
+      "1-4/1-4/2-12"
+     ],
+     "No. Appearing": [
+      "1-2, V (1-4, V)"
+     ],
+     "Save As": [
+      "Fighter 3"
+     ],
+     "Morale": [
+      "6"
+     ]
+    }
+   }
+  ],
+  "page": 92
+ },
+ {
+  "name": "Lizard Man",
+  "meta": "Humanoid, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "5"
+     ],
+     "Hit Dice": [
+      "2+1 (M)"
+     ],
+     "Move": [
+      "60’ (20’)"
+     ],
+     "Swim": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 weapon"
+     ],
+     "Damage": [
+      "2-7 or by weapon +1"
+     ],
+     "No. Appearing": [
+      "2-8 (6-36, D)"
+     ],
+     "Save As": [
+      "Fighter 2"
+     ],
+     "Morale": [
+      "12"
+     ]
+    }
+   }
+  ],
+  "page": 92
+ },
+ {
+  "name": "Lupin",
+  "meta": "Humanoid, Lawful",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "6"
+     ],
+     "Hit Dice": [
+      "2 (M)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 weapon"
+     ],
+     "Damage": [
+      "1-8 or by weapon"
+     ],
+     "No. Appearing": [
+      "2-12 (5-40, C)"
+     ],
+     "Save As": [
+      "Fighter 2"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 92
+ },
+ {
+  "name": "Lycanthrope, Devil Swine*",
+  "meta": "Shapechanger, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "3 (9)"
+     ],
+     "Hit Dice": [
+      "9* (M)"
+     ],
+     "Move": [
+      "180’ (60’)",
+      "Human:",
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 gore or strike"
+     ],
+     "Damage": [
+      "2-12 or by weapon"
+     ],
+     "No. Appearing": [
+      "1-3 (1-4, C)"
+     ],
+     "Save As": [
+      "Fighter 9"
+     ],
+     "Morale": [
+      "10"
+     ]
+    }
+   }
+  ],
+  "page": 93
+ },
+ {
+  "name": "Lycanthrope, Werebear",
+  "meta": "Shapechanger, Lawful",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "2 (8 in human form)"
+     ],
+     "Hit Dice": [
+      "6* (L)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "2 claws/1 bite"
+     ],
+     "Damage": [
+      "2-8/2-8/2-16"
+     ],
+     "No. Appearing": [
+      "1-4 (1-4, C)"
+     ],
+     "Save As": [
+      "Fighter 6"
+     ],
+     "Morale": [
+      "10"
+     ]
+    }
+   }
+  ],
+  "page": 93
+ },
+ {
+  "name": "Lycanthrope, Wereboar",
+  "meta": "Shapechanger, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "4 (9 in human form)"
+     ],
+     "Hit Dice": [
+      "4+1* (M)"
+     ],
+     "Move": [
+      "150’ (50’)"
+     ],
+     "Attacks": [
+      "1 tusk"
+     ],
+     "Damage": [
+      "2-12"
+     ],
+     "No. Appearing": [
+      "1-4 (2-8, C)"
+     ],
+     "Save As": [
+      "Fighter 4"
+     ],
+     "Morale": [
+      "9"
+     ]
+    }
+   }
+  ],
+  "page": 93
+ },
+ {
+  "name": "Lycanthrope, Werefox",
+  "meta": "Shapechanger, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "6 (9 in human form)"
+     ],
+     "Hit Dice": [
+      "3+2* (M)"
+     ],
+     "Move": [
+      "180’ (60’)"
+     ],
+     "Attacks": [
+      "1 strike + charm"
+     ],
+     "Damage": [
+      "1-6"
+     ],
+     "No. Appearing": [
+      "1-4 (1-6, C)"
+     ],
+     "Save As": [
+      "Fighter 3"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 93
+ },
+ {
+  "name": "Lycanthrope, Wererat",
+  "meta": "Shapechanger, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "7 (9 in human form)"
+     ],
+     "Hit Dice": [
+      "3* (M)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 bite or weapon"
+     ],
+     "Damage": [
+      "1-4 or by weapon"
+     ],
+     "No. Appearing": [
+      "1-8 (2-16, C)"
+     ],
+     "Save As": [
+      "Fighter 3"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 94
+ },
+ {
+  "name": "Lycanthrope, Weretiger",
+  "meta": "Shapechanger, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "3 (9 in human form)"
+     ],
+     "Hit Dice": [
+      "5* (L)"
+     ],
+     "Move": [
+      "150’ (50’)"
+     ],
+     "Attacks": [
+      "2 claws/1 bite"
+     ],
+     "Damage": [
+      "1-6/1-6/2-12"
+     ],
+     "No. Appearing": [
+      "1-4 (1-4, C)"
+     ],
+     "Save As": [
+      "Fighter 5"
+     ],
+     "Morale": [
+      "9"
+     ]
+    }
+   }
+  ],
+  "page": 94
+ },
+ {
+  "name": "Lycanthrope, Werewolf",
+  "meta": "Shapechanger, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "5 (9 in human form)"
+     ],
+     "Hit Dice": [
+      "4* (L)"
+     ],
+     "Move": [
+      "180’ (60’)"
+     ],
+     "Attacks": [
+      "1 bite"
+     ],
+     "Damage": [
+      "2-8"
+     ],
+     "No. Appearing": [
+      "1-6 (2-12, C)"
+     ],
+     "Save As": [
+      "Fighter 4"
+     ],
+     "Morale": [
+      "4"
+     ]
+    }
+   }
+  ],
+  "page": 94
+ },
+ {
+  "name": "Magen, Caldron",
+  "meta": "Golem, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "5"
+     ],
+     "Hit Dice": [
+      "4* (M)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "special"
+     ],
+     "Damage": [
+      "1-10"
+     ],
+     "No. Appearing": [
+      "0 (1-4, V)"
+     ],
+     "Save As": [
+      "Fighter 4"
+     ],
+     "Morale": [
+      "12"
+     ]
+    }
+   }
+  ],
+  "page": 94
+ },
+ {
+  "name": "Magen, Demos",
+  "meta": "Golem, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "7"
+     ],
+     "Hit Dice": [
+      "3+2 (M)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 weapon"
+     ],
+     "Damage": [
+      "1-8 or by weapon"
+     ],
+     "No. Appearing": [
+      "0 (2-12, C)"
+     ],
+     "Save As": [
+      "Fighter 4"
+     ],
+     "Morale": [
+      "12"
+     ]
+    }
+   }
+  ],
+  "page": 95
+ },
+ {
+  "name": "Magen, Galvan",
+  "meta": "Golem, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "3"
+     ],
+     "Hit Dice": [
+      "5* (M)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 lightning bolt or 1 weapon"
+     ],
+     "Damage": [
+      "3-18 or by weapon"
+     ],
+     "No. Appearing": [
+      "0 (1-3, C)"
+     ],
+     "Save As": [
+      "Fighter 5"
+     ],
+     "Morale": [
+      "12"
+     ]
+    }
+   }
+  ],
+  "page": 95
+ },
+ {
+  "name": "Magen, Hypnos",
+  "meta": "Golem, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "7"
+     ],
+     "Hit Dice": [
+      "2* (M)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 weapon or charm"
+     ],
+     "Damage": [
+      "1-6 or by weapon"
+     ],
+     "No. Appearing": [
+      "0 (1, U)"
+     ],
+     "Save As": [
+      "Magic-user 2"
+     ],
+     "Morale": [
+      "12"
+     ]
+    }
+   }
+  ],
+  "page": 95
+ },
+ {
+  "name": "Manticore",
+  "meta": "Monstrous, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "4"
+     ],
+     "Hit Dice": [
+      "6+1 (L)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Fly": [
+      "180’ (60’)"
+     ],
+     "Attacks": [
+      "2 claws/1 bite or spikes"
+     ],
+     "Damage": [
+      "1-4/1-4/2-8 or special"
+     ],
+     "No. Appearing": [
+      "1-2 (1-4, D)"
+     ],
+     "Save As": [
+      "Fighter 6"
+     ],
+     "Morale": [
+      "9"
+     ]
+    }
+   }
+  ],
+  "page": 95
+ },
+ {
+  "name": "Mastodon",
+  "meta": "Prehistoric Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "4"
+     ],
+     "Hit Dice": [
+      "15 (G)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "2 tusks or trample"
+     ],
+     "Damage": [
+      "2-12/2-12 or 4-32"
+     ],
+     "No. Appearing": [
+      "0 (2-16, see below)"
+     ],
+     "Save As": [
+      "Fighter 8"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 95
+ },
+ {
+  "name": "Medium",
+  "meta": "Humanoid, Any",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "9"
+     ],
+     "Hit Dice": [
+      "1* (M)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 dagger or spell"
+     ],
+     "Damage": [
+      "1-4 or by spell"
+     ],
+     "No. Appearing": [
+      "1-4, V (1-12, V)"
+     ],
+     "Save As": [
+      "Magic-user 1"
+     ],
+     "Morale": [
+      "7"
+     ]
+    }
+   }
+  ],
+  "page": 95
+ },
+ {
+  "name": "Medusa",
+  "meta": "Humanoid, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "8"
+     ],
+     "Hit Dice": [
+      "4** (M)"
+     ],
+     "Move": [
+      "90’ (30’)"
+     ],
+     "Attacks": [
+      "1 snakebite + special"
+     ],
+     "Damage": [
+      "1-6 + poison and petrification"
+     ],
+     "No. Appearing": [
+      "1-3 (1-4, F)"
+     ],
+     "Save As": [
+      "Fighter 4"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 96
+ },
+ {
+  "name": "Megatherium",
+  "meta": "Prehistoric Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "6"
+     ],
+     "Hit Dice": [
+      "11 (G)"
+     ],
+     "Move": [
+      "90’ (30’)"
+     ],
+     "Attacks": [
+      "2 claws"
+     ],
+     "Damage": [
+      "2-12/2-12"
+     ],
+     "No. Appearing": [
+      "0 (1-6)"
+     ],
+     "Save As": [
+      "Fighter 6"
+     ],
+     "Morale": [
+      "7"
+     ]
+    }
+   }
+  ],
+  "page": 96
+ },
+ {
+  "name": "Men, Brigand",
+  "meta": "Humanoid, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "variable"
+     ],
+     "Hit Dice": [
+      "1 (M)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 weapon"
+     ],
+     "Damage": [
+      "1-6 or by weapon"
+     ],
+     "No. Appearing": [
+      "0 (10-40, A)"
+     ],
+     "Save As": [
+      "Fighter 1"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 96
+ },
+ {
+  "name": "Men, Buccaneer/Pirate",
+  "meta": "Humanoid, Neutral/Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "variable"
+     ],
+     "Hit Dice": [
+      "1 (M)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 weapon"
+     ],
+     "Damage": [
+      "1-6 or by weapon"
+     ],
+     "No. Appearing": [
+      "0 (special, A)"
+     ],
+     "Save As": [
+      "Fighter 1"
+     ],
+     "Morale": [
+      "6 (pirates 7)"
+     ]
+    }
+   }
+  ],
+  "page": 96
+ },
+ {
+  "name": "Men, Dervish",
+  "meta": "Humanoid, Lawful",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "variable"
+     ],
+     "Hit Dice": [
+      "1 (M)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 weapon"
+     ],
+     "Damage": [
+      "1-6 or by weapon"
+     ],
+     "No. Appearing": [
+      "0 (20-70, A)"
+     ],
+     "Save As": [
+      "Fighter 1"
+     ],
+     "Morale": [
+      "10"
+     ]
+    }
+   }
+  ],
+  "page": 97
+ },
+ {
+  "name": "Men, Merchant",
+  "meta": "Humanoid, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "5"
+     ],
+     "Hit Dice": [
+      "1 (M)"
+     ],
+     "Move": [
+      "90’ (30’)"
+     ],
+     "Attacks": [
+      "1 weapon"
+     ],
+     "Damage": [
+      "1-6 or by weapon"
+     ],
+     "No. Appearing": [
+      "0 (1-20, A)"
+     ],
+     "Save As": [
+      "Fighter 1"
+     ],
+     "Morale": [
+      "9"
+     ]
+    }
+   }
+  ],
+  "page": 97
+ },
+ {
+  "name": "Men, Native",
+  "meta": "Humanoid, Any",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "9"
+     ],
+     "Hit Dice": [
+      "1 (M)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 weapon"
+     ],
+     "Damage": [
+      "1-6 or by weapon"
+     ],
+     "No. Appearing": [
+      "0 (3-30, A)"
+     ],
+     "Save As": [
+      "Fighter 1"
+     ],
+     "Morale": [
+      "7"
+     ]
+    }
+   }
+  ],
+  "page": 97
+ },
+ {
+  "name": "Men, Nomad",
+  "meta": "Humanoid, Any",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "variable"
+     ],
+     "Hit Dice": [
+      "1 (M)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 weapon"
+     ],
+     "Damage": [
+      "1-6 or by weapon"
+     ],
+     "No. Appearing": [
+      "0 (10-40, A)"
+     ],
+     "Save As": [
+      "Fighter 1"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 98
+ },
+ {
+  "name": "Men, Normal Man",
+  "meta": "Humanoid, usually Lawful",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "9"
+     ],
+     "Hit Dice": [
+      "½ (1-4 hit points, M)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 weapon"
+     ],
+     "Damage": [
+      "1-6 or by weapon"
+     ],
+     "No. Appearing": [
+      "1-4, U (1-20, U)"
+     ],
+     "Save As": [
+      "Normal Man"
+     ],
+     "Morale": [
+      "6"
+     ]
+    }
+   }
+  ],
+  "page": 98
+ },
+ {
+  "name": "Men, Pagan",
+  "meta": "Humanoid, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "6"
+     ],
+     "Hit Dice": [
+      "1 (M)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 weapon"
+     ],
+     "Damage": [
+      "1-6 or by weapon"
+     ],
+     "No. Appearing": [
+      "2-8 (3-30, A)"
+     ],
+     "Save As": [
+      "Fighter 1"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 98
+ },
+ {
+  "name": "Merfolk",
+  "meta": "Monstrous, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "6"
+     ],
+     "Hit Dice": [
+      "1 (M)"
+     ],
+     "Move": [
+      "30’ (10’)"
+     ],
+     "Swim": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 strike or weapon"
+     ],
+     "Damage": [
+      "1-6 or by weapon"
+     ],
+     "No. Appearing": [
+      "0 (1-20, A)"
+     ],
+     "Save As": [
+      "Fighter 1"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 99
+ },
+ {
+  "name": "Minotaur",
+  "meta": "Humanoid, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "6"
+     ],
+     "Hit Dice": [
+      "6 (L)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 gore/1 bite or 1 weapon"
+     ],
+     "Damage": [
+      "1-6/1-6 or by weapon +2"
+     ],
+     "No. Appearing": [
+      "1-6 (1-8, C)"
+     ],
+     "Save As": [
+      "Fighter 6"
+     ],
+     "Morale": [
+      "12"
+     ]
+    }
+   }
+  ],
+  "page": 99
+ },
+ {
+  "name": "Monkey, Giant Marmoset",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "5"
+     ],
+     "Hit Dice": [
+      "3 (M)"
+     ],
+     "Move": [
+      "180’ (60’)"
+     ],
+     "Attacks": [
+      "2 claws/1 bite/1 tail"
+     ],
+     "Damage": [
+      "1-6/1-6/1-8/1-4"
+     ],
+     "No. Appearing": [
+      "2-8 (4-16, J)"
+     ],
+     "Save As": [
+      "Fighter 3"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 99
+ },
+ {
+  "name": "Mule",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "7"
+     ],
+     "Hit Dice": [
+      "2 (M)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 bite or 1 kick"
+     ],
+     "Damage": [
+      "1-3 or 1-4"
+     ],
+     "No. Appearing": [
+      "1-8 (2-12)"
+     ],
+     "Save As": [
+      "Normal Man"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 99
+ },
+ {
+  "name": "Mummy*",
+  "meta": "Undead, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "3"
+     ],
+     "Hit Dice": [
+      "5+1* (M)"
+     ],
+     "Move": [
+      "60’ (20’)"
+     ],
+     "Attacks": [
+      "1 touch + disease"
+     ],
+     "Damage": [
+      "1-12 + disease"
+     ],
+     "No. Appearing": [
+      "1-4 (1-12, D)"
+     ],
+     "Save As": [
+      "Fighter 5"
+     ],
+     "Morale": [
+      "12"
+     ]
+    }
+   }
+  ],
+  "page": 99
+ },
+ {
+  "name": "Neanderthal",
+  "meta": "Humanoid, Lawful",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "8"
+     ],
+     "Hit Dice": [
+      "2 (M)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 weapon"
+     ],
+     "Damage": [
+      "2-8 or by weapon +1"
+     ],
+     "No. Appearing": [
+      "1-10 (10-40, C)"
+     ],
+     "Save As": [
+      "Fighter 2"
+     ],
+     "Morale": [
+      "7"
+     ]
+    }
+   }
+  ],
+  "page": 100
+ },
+ {
+  "name": "Nixies",
+  "meta": "Humanoid, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "7"
+     ],
+     "Hit Dice": [
+      "1 (S)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 weapon"
+     ],
+     "Damage": [
+      "1-4 or by weapon"
+     ],
+     "No. Appearing": [
+      "0 (2-40, B)"
+     ],
+     "Save As": [
+      "Elf 1"
+     ],
+     "Morale": [
+      "6"
+     ]
+    }
+   }
+  ],
+  "page": 100
+ },
+ {
+  "name": "Noble",
+  "meta": "Humanoid, Any",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "2"
+     ],
+     "Hit Dice": [
+      "3 (M)"
+     ],
+     "Move": [
+      "60’ (20’)"
+     ],
+     "Attacks": [
+      "1 weapon"
+     ],
+     "Damage": [
+      "1-8 or by weapon"
+     ],
+     "No. Appearing": [
+      "2-12, Vx3 (2-12, Vx3)"
+     ],
+     "Save As": [
+      "Fighter 3"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 100
+ },
+ {
+  "name": "Ochre Jelly*",
+  "meta": "Mold/Slime, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "8"
+     ],
+     "Hit Dice": [
+      "5* (M)"
+     ],
+     "Move": [
+      "30’ (10’)"
+     ],
+     "Attacks": [
+      "1 pseudopod"
+     ],
+     "Damage": [
+      "2-12"
+     ],
+     "No. Appearing": [
+      "1 (0)"
+     ],
+     "Save As": [
+      "Fighter 3"
+     ],
+     "Morale": [
+      "12"
+     ]
+    }
+   }
+  ],
+  "page": 100
+ },
+ {
+  "name": "Octopus, Giant",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "7"
+     ],
+     "Hit Dice": [
+      "8 (G)"
+     ],
+     "Move (swim)": [
+      "90’ (30’)"
+     ],
+     "Attacks": [
+      "8 tentacles/1 bite"
+     ],
+     "Damage": [
+      "1-3 x8/1-6"
+     ],
+     "No. Appearing": [
+      "0 (1-2)"
+     ],
+     "Save As": [
+      "Fighter 4"
+     ],
+     "Morale": [
+      "7"
+     ]
+    }
+   }
+  ],
+  "page": 101
+ },
+ {
+  "name": "Ogre",
+  "meta": "Humanoid, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "5"
+     ],
+     "Hit Dice": [
+      "4+1 (L)"
+     ],
+     "Move": [
+      "90’ (30’)"
+     ],
+     "Attacks": [
+      "1 club"
+     ],
+     "Damage": [
+      "1-10"
+     ],
+     "No. Appearing": [
+      "1-6 (2-12, C+1,000 gp)"
+     ],
+     "Save As": [
+      "Fighter 4"
+     ],
+     "Morale": [
+      "10"
+     ]
+    }
+   }
+  ],
+  "page": 101
+ },
+ {
+  "name": "Orc",
+  "meta": "Humanoid, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "6"
+     ],
+     "Hit Dice": [
+      "1 (M)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 weapon"
+     ],
+     "Damage": [
+      "1-6 or by weapon"
+     ],
+     "No. Appearing": [
+      "2-8 (10-60, D)"
+     ],
+     "Save As": [
+      "Fighter 1"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 101
+ },
+ {
+  "name": "Owl Bear",
+  "meta": "Monstrous, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "5"
+     ],
+     "Hit Dice": [
+      "5 (L)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "2 claws/1 bite"
+     ],
+     "Damage": [
+      "1-8/1-8/1-8"
+     ],
+     "No. Appearing": [
+      "1-4 (1-4, C)"
+     ],
+     "Save As": [
+      "Fighter 3"
+     ],
+     "Morale": [
+      "9"
+     ]
+    }
+   }
+  ],
+  "page": 101
+ },
+ {
+  "name": "Pegasus",
+  "meta": "Animal, Lawful",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "6"
+     ],
+     "Hit Dice": [
+      "2+2 (L)"
+     ],
+     "Move": [
+      "240’ (80’)"
+     ],
+     "Fly": [
+      "480’ (160’)"
+     ],
+     "Attacks": [
+      "2 hooves"
+     ],
+     "Damage": [
+      "1-6/1-6"
+     ],
+     "No. Appearing": [
+      "0 (1-12)"
+     ],
+     "Save As": [
+      "Fighter 2"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 102
+ },
+ {
+  "name": "Phanaton",
+  "meta": "Humanoid, Lawful",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "7"
+     ],
+     "Hit Dice": [
+      "1-1 (S)"
+     ],
+     "Move": [
+      "150’ (50’)"
+     ],
+     "Attacks": [
+      "1 weapon"
+     ],
+     "Damage": [
+      "1-6 or by weapon"
+     ],
+     "No. Appearing": [
+      "0 (3-18)"
+     ],
+     "Save As": [
+      "Fighter 1"
+     ],
+     "Morale": [
+      "7"
+     ]
+    }
+   }
+  ],
+  "page": 102
+ },
+ {
+  "name": "Phantom*",
+  "meta": "Planar, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "9"
+     ],
+     "Hit Dice": [
+      "6* (M)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Fly": [
+      "240’ (80’)"
+     ],
+     "Attacks": [
+      "1 strike"
+     ],
+     "Damage": [
+      "1-4"
+     ],
+     "No. Appearing": [
+      "1-3 (1-4, C)"
+     ],
+     "Save As": [
+      "Fighter 6"
+     ],
+     "Morale": [
+      "6"
+     ]
+    }
+   }
+  ],
+  "page": 102
+ },
+ {
+  "name": "Phororhacos “Sword Beak”",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "6"
+     ],
+     "Hit Dice": [
+      "3 (M)"
+     ],
+     "Move": [
+      "150’ (50’)"
+     ],
+     "Attacks": [
+      "1 bite"
+     ],
+     "Damage": [
+      "1-8"
+     ],
+     "No. Appearing": [
+      "0 (1-8, U)"
+     ],
+     "Save As": [
+      "Fighter 2"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 103
+ },
+ {
+  "name": "Pixie",
+  "meta": "Humanoid, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "3"
+     ],
+     "Hit Dice": [
+      "1* (S)"
+     ],
+     "Move": [
+      "90’ (30’)"
+     ],
+     "Fly": [
+      "180’ (60’)"
+     ],
+     "Attacks": [
+      "1 dagger"
+     ],
+     "Damage": [
+      "1-4"
+     ],
+     "No. Appearing": [
+      "2-8, R+S (10-40, R+S)"
+     ],
+     "Save As": [
+      "Elf 1"
+     ],
+     "Morale": [
+      "7"
+     ]
+    }
+   }
+  ],
+  "page": 103
+ },
+ {
+  "name": "Plesiosaurus",
+  "meta": "Prehistoric Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "6"
+     ],
+     "Hit Dice": [
+      "16 (G)"
+     ],
+     "Move": [
+      "30’ (10’)"
+     ],
+     "Fly": [
+      "150’ (50’)"
+     ],
+     "Attacks": [
+      "1 bite"
+     ],
+     "Damage": [
+      "4-24"
+     ],
+     "No. Appearing": [
+      "0 (1-3)"
+     ],
+     "Save As": [
+      "Fighter 8"
+     ],
+     "Morale": [
+      "9"
+     ]
+    }
+   }
+  ],
+  "page": 103
+ },
+ {
+  "name": "Poltergeist",
+  "meta": "Undead, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "nil"
+     ],
+     "Hit Dice": [
+      "nil (G)"
+     ],
+     "Move": [
+      "special"
+     ],
+     "Attacks": [
+      "special"
+     ],
+     "Damage": [
+      "special"
+     ],
+     "No. Appearing": [
+      "1 (1, any)"
+     ],
+     "Save As": [
+      "n/a"
+     ],
+     "Morale": [
+      "12"
+     ]
+    }
+   }
+  ],
+  "page": 103
+ },
+ {
+  "name": "Polymar",
+  "meta": "Shapechanger, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "9"
+     ],
+     "Hit Dice": [
+      "10* (L)"
+     ],
+     "Move": [
+      "60’ (20’)"
+     ],
+     "Attacks": [
+      "3 strikes"
+     ],
+     "Damage": [
+      "1-6/1-6/1-6"
+     ],
+     "No. Appearing": [
+      "1-2 (1-3, B)"
+     ],
+     "Save As": [
+      "Fighter 10"
+     ],
+     "Morale": [
+      "10"
+     ]
+    }
+   }
+  ],
+  "page": 103
+ },
+ {
+  "name": "Protector",
+  "meta": "Humanoid, Lawful",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "2"
+     ],
+     "Hit Dice": [
+      "7 (M)"
+     ],
+     "Move": [
+      "210’ (70’)"
+     ],
+     "Attacks": [
+      "1 weapon"
+     ],
+     "Damage": [
+      "1-6 or by weapon"
+     ],
+     "No. Appearing": [
+      "0 (1-10, B)"
+     ],
+     "Save As": [
+      "Magic-user 7"
+     ],
+     "Morale": [
+      "10"
+     ]
+    }
+   }
+  ],
+  "page": 104
+ },
+ {
+  "name": "Pteranodon",
+  "meta": "Prehistoric Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "6"
+     ],
+     "Hit Dice": [
+      "5 (G)"
+     ],
+     "Move": [
+      "60’ (20’)"
+     ],
+     "Fly": [
+      "240’ (120’)"
+     ],
+     "Attacks": [
+      "1 claw"
+     ],
+     "Damage": [
+      "1-12"
+     ],
+     "No. Appearing": [
+      "0 (1-4, V)"
+     ],
+     "Save As": [
+      "Fighter 3"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 104
+ },
+ {
+  "name": "Pterodactyl",
+  "meta": "Prehistoric Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "7"
+     ],
+     "Hit Dice": [
+      "1 (M)"
+     ],
+     "Move": [
+      "60’ (20’)"
+     ],
+     "Fly": [
+      "180’ (60’)"
+     ],
+     "Attacks": [
+      "1 claw"
+     ],
+     "Damage": [
+      "1-3"
+     ],
+     "No. Appearing": [
+      "0 (2-8)"
+     ],
+     "Save As": [
+      "Fighter 1"
+     ],
+     "Morale": [
+      "7"
+     ]
+    }
+   }
+  ],
+  "page": 104
+ },
+ {
+  "name": "Purple Moss*",
+  "meta": "Plant, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "9"
+     ],
+     "Hit Dice": [
+      "1* (L)"
+     ],
+     "Move": [
+      "9’ (3’)"
+     ],
+     "Attacks": [
+      "special"
+     ],
+     "Damage": [
+      "special"
+     ],
+     "No. Appearing": [
+      "1-4 (1-8)"
+     ],
+     "Save As": [
+      "Fighter 1"
+     ],
+     "Morale": [
+      "12"
+     ]
+    }
+   }
+  ],
+  "page": 104
+ },
+ {
+  "name": "Purple Worm",
+  "meta": "Insect/Vermin, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "6"
+     ],
+     "Hit Dice": [
+      "15* (G)"
+     ],
+     "Move": [
+      "60’ (20’)"
+     ],
+     "Attacks": [
+      "1 bite/1 sting"
+     ],
+     "Damage": [
+      "2-16/1-8 + poison"
+     ],
+     "No. Appearing": [
+      "1-2 (1-4, D)"
+     ],
+     "Save As": [
+      "Fighter 8"
+     ],
+     "Morale": [
+      "10"
+     ]
+    }
+   }
+  ],
+  "page": 104
+ },
+ {
+  "name": "Rakasta",
+  "meta": "Humanoid, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "6"
+     ],
+     "Hit Dice": [
+      "2+1 (M)"
+     ],
+     "Move": [
+      "90’ (30’)"
+     ],
+     "Attacks": [
+      "2 claws/1 bite"
+     ],
+     "Damage": [
+      "1-4/1-4/1-4"
+     ],
+     "No. Appearing": [
+      "0 (3-30 + 1-8 saber-tooth tigers, M)"
+     ],
+     "Save As": [
+      "Fighter 2"
+     ],
+     "Morale": [
+      "9"
+     ]
+    }
+   }
+  ],
+  "page": 105
+ },
+ {
+  "name": "Rat",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "9"
+     ],
+     "Hit Dice": [
+      "1 hit point (S)"
+     ],
+     "Move": [
+      "60’ (20’)"
+     ],
+     "Swim": [
+      "30’ (10’)"
+     ],
+     "Attacks": [
+      "1 bite per pack"
+     ],
+     "Damage": [
+      "1-6 + disease"
+     ],
+     "No. Appearing": [
+      "5-50 (2-20, L)"
+     ],
+     "Save As": [
+      "Normal Man"
+     ],
+     "Morale": [
+      "5"
+     ]
+    }
+   }
+  ],
+  "page": 105
+ },
+ {
+  "name": "Rat, Giant",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "7"
+     ],
+     "Hit Dice": [
+      "1-4 (S)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Swim": [
+      "60’ (20’)"
+     ],
+     "Attacks": [
+      "1 bite"
+     ],
+     "Damage": [
+      "1-3 + disease"
+     ],
+     "No. Appearing": [
+      "3-18 (3-30, C)"
+     ],
+     "Save As": [
+      "Fighter 1"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 105
+ },
+ {
+  "name": "Rhinoceros",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "5"
+     ],
+     "Hit Dice": [
+      "6 (L)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 head butt or trample"
+     ],
+     "Damage": [
+      "2-8 or 2-16"
+     ],
+     "No. Appearing": [
+      "0 (1-12)"
+     ],
+     "Save As": [
+      "Fighter 3"
+     ],
+     "Morale": [
+      "6"
+     ]
+    }
+   }
+  ],
+  "page": 106
+ },
+ {
+  "name": "Rhinoceros, Wolly",
+  "meta": "Prehistoric Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "4"
+     ],
+     "Hit Dice": [
+      "8 (G)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 head butt or trample"
+     ],
+     "Damage": [
+      "2-12 or 2-24"
+     ],
+     "No. Appearing": [
+      "0 (1-8)"
+     ],
+     "Save As": [
+      "Fighter 4"
+     ],
+     "Morale": [
+      "6"
+     ]
+    }
+   }
+  ],
+  "page": 106
+ },
+ {
+  "name": "Robber Fly",
+  "meta": "Insect/Vermin, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "6"
+     ],
+     "Hit Dice": [
+      "2 (S)"
+     ],
+     "Move": [
+      "90’ (30’)"
+     ],
+     "Fly": [
+      "180’ (60’)"
+     ],
+     "Attacks": [
+      "1 bite"
+     ],
+     "Damage": [
+      "1-8"
+     ],
+     "No. Appearing": [
+      "1-6, U (2-12, U)"
+     ],
+     "Save As": [
+      "Fighter 1"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 106
+ },
+ {
+  "name": "Roc",
+  "meta": "Animal, Lawful",
+  "sections": [
+   {
+    "variants": [
+     "Small",
+     "Large"
+    ],
+    "fields": {
+     "Armor Class": [
+      "4",
+      "2"
+     ],
+     "Hit Dice": [
+      "6 (M)",
+      "12 (L)"
+     ],
+     "Move": [
+      ". . . 60’ (20’) . . ."
+     ],
+     "Fly": [
+      ". . . 480’ (160’) . . ."
+     ],
+     "Attacks": [
+      ". . . 2 claws/1 bite . . ."
+     ],
+     "Damage": [
+      "2-5/2-5/2-12",
+      "1-8/1-8/2-20"
+     ],
+     "No. Appearing": [
+      "0 (1-12, I)",
+      "0 (1-8, I)"
+     ],
+     "Save As": [
+      "Fighter 6",
+      "Fighter 12"
+     ],
+     "Morale": [
+      "8",
+      "9"
+     ]
+    }
+   },
+   {
+    "variants": [
+     "Giant"
+    ],
+    "fields": {
+     "Armor Class": [
+      "0"
+     ],
+     "Hit Dice": [
+      "36 (G)"
+     ],
+     "Move": [
+      "60’ (20’)"
+     ],
+     "Fly": [
+      "480’ (160’)"
+     ],
+     "Attacks": [
+      "2 claws/1 bite"
+     ],
+     "Damage": [
+      "3-18/3-18/8-48"
+     ],
+     "No. Appearing": [
+      "0 (1, I)"
+     ],
+     "Save As": [
+      "Fighter 16+"
+     ],
+     "Morale": [
+      "10"
+     ]
+    }
+   }
+  ],
+  "page": 106
+ },
+ {
+  "name": "Rock Baboon",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "6"
+     ],
+     "Hit Dice": [
+      "2 (M)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 club/1 bite"
+     ],
+     "Damage": [
+      "1-6/1-3"
+     ],
+     "No. Appearing": [
+      "2-12, U (5-30, U)"
+     ],
+     "Save As": [
+      "Fighter 2"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 106
+ },
+ {
+  "name": "Rust Monster*",
+  "meta": "Monstrous, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "2"
+     ],
+     "Hit Dice": [
+      "5* (S)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 feeler"
+     ],
+     "Damage": [
+      "see below"
+     ],
+     "No. Appearing": [
+      "1-4 (1-4)"
+     ],
+     "Save As": [
+      "Fighter 3"
+     ],
+     "Morale": [
+      "7"
+     ]
+    }
+   }
+  ],
+  "page": 107
+ },
+ {
+  "name": "Salamander, Flame*",
+  "meta": "Planar, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "2"
+     ],
+     "Hit Dice": [
+      "8* (G)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "2 claws/1 bite"
+     ],
+     "Damage": [
+      "1-4/1-4/1-8"
+     ],
+     "No. Appearing": [
+      "2-5 (2-8, F)"
+     ],
+     "Save As": [
+      "Fighter 8"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 107
+ },
+ {
+  "name": "Salamander, Frost*",
+  "meta": "Planar, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "3"
+     ],
+     "Hit Dice": [
+      "12* (G)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "4 claws/1 bite"
+     ],
+     "Damage": [
+      "1-6/1-6/1-6/1-6/1-8"
+     ],
+     "No. Appearing": [
+      "1-3 (1-3, E)"
+     ],
+     "Save As": [
+      "Fighter 12"
+     ],
+     "Morale": [
+      "9"
+     ]
+    }
+   }
+  ],
+  "page": 107
+ },
+ {
+  "name": "Scorpion, Giant",
+  "meta": "Animal, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "2"
+     ],
+     "Hit Dice": [
+      "4* (L)"
+     ],
+     "Move": [
+      "150’ (50’)"
+     ],
+     "Attacks": [
+      "2 claws/1 sting"
+     ],
+     "Damage": [
+      "1-10/1-10/1-4+poison"
+     ],
+     "No. Appearing": [
+      "1-6, V (1-6, V)"
+     ],
+     "Save As": [
+      "Fighter 2"
+     ],
+     "Morale": [
+      "11"
+     ]
+    }
+   }
+  ],
+  "page": 107
+ },
+ {
+  "name": "Sea Dragon",
+  "meta": "Dragon, Neutral",
+  "sections": [
+   {
+    "variants": [
+     "Young",
+     "Adult"
+    ],
+    "fields": {
+     "Armor Class": [
+      "3",
+      "1"
+     ],
+     "Hit Dice": [
+      "4** (S)",
+      "8** (M)"
+     ],
+     "Move Swim/Fly": [
+      ". . . 180’ (60’) . . ."
+     ],
+     "Attacks": [
+      ". . . 1 bite or spit . . ."
+     ],
+     "Damage": [
+      "2-16",
+      "3-24"
+     ],
+     "No. Appearing": [
+      "0 (1-4, ½ H)",
+      "0 (1-4, H)"
+     ],
+     "Save As": [
+      "Fighter 4",
+      "Fighter 8"
+     ],
+     "Morale": [
+      "8",
+      "9"
+     ],
+     "Spells": [
+      "3",
+      "3/3"
+     ]
+    }
+   },
+   {
+    "variants": [
+     "Old",
+     "Ancient"
+    ],
+    "fields": {
+     "Armor Class": [
+      "-1",
+      "-3"
+     ],
+     "Hit Dice": [
+      "12*** (L)",
+      "16**** (G)"
+     ],
+     "Move Swim/Fly": [
+      ". . . 180’ (60’) . . ."
+     ],
+     "Attacks": [
+      ". . . 1 bite or spit . . ."
+     ],
+     "Damage": [
+      "4-32",
+      "5-40"
+     ],
+     "No. Appearing": [
+      "0 (1-3, H, I)",
+      "0 (1-2, Hx2, I)"
+     ],
+     "Save As": [
+      "Fighter 12",
+      "Fighter 16+"
+     ],
+     "Morale": [
+      "9",
+      "10"
+     ],
+     "Spells": [
+      "4/4/3",
+      "5/5/4/3"
+     ]
+    }
+   }
+  ],
+  "page": 107
+ },
+ {
+  "name": "Sea Serpent, Lesser",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "5"
+     ],
+     "Hit Dice": [
+      "6 (G)"
+     ],
+     "Move/Swim": [
+      "150’ (50’)"
+     ],
+     "Attacks": [
+      "1 bite or squeeze"
+     ],
+     "Damage": [
+      "2-12"
+     ],
+     "No. Appearing": [
+      "0 (2-12)"
+     ],
+     "Save As": [
+      "Fighter 3"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 108
+ },
+ {
+  "name": "Shadow*",
+  "meta": "Planar, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "7"
+     ],
+     "Hit Dice": [
+      "2+2* (M)"
+     ],
+     "Move": [
+      "90’ (30’)"
+     ],
+     "Attacks": [
+      "1 strike"
+     ],
+     "Damage": [
+      "1-4 + special"
+     ],
+     "No. Appearing": [
+      "1-8 (1-12)"
+     ],
+     "Save As": [
+      "Fighter 2"
+     ],
+     "Morale": [
+      "12"
+     ]
+    }
+   }
+  ],
+  "page": 108
+ },
+ {
+  "name": "Shark, Bull",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "4"
+     ],
+     "Hit Dice": [
+      "2 (L)"
+     ],
+     "Move/Swim": [
+      "180’ (60’)"
+     ],
+     "Attacks": [
+      "1 bite"
+     ],
+     "Damage": [
+      "2-8"
+     ],
+     "No. Appearing": [
+      "0 (3-18)"
+     ],
+     "Save As": [
+      "Fighter 1"
+     ],
+     "Morale": [
+      "7"
+     ]
+    }
+   }
+  ],
+  "page": 108
+ },
+ {
+  "name": "Shark, Mako",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "4"
+     ],
+     "Hit Dice": [
+      "4 (G)"
+     ],
+     "Move/Swim": [
+      "180’ (60’)"
+     ],
+     "Attacks": [
+      "1 bite"
+     ],
+     "Damage": [
+      "2-12"
+     ],
+     "No. Appearing": [
+      "0 (2-12)"
+     ],
+     "Save As": [
+      "Fighter 2"
+     ],
+     "Morale": [
+      "7"
+     ]
+    }
+   }
+  ],
+  "page": 108
+ },
+ {
+  "name": "Shark, Great White",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "4"
+     ],
+     "Hit Dice": [
+      "8 (G)"
+     ],
+     "Move/Swim": [
+      "180’ (60’)"
+     ],
+     "Attacks": [
+      "1 bite"
+     ],
+     "Damage": [
+      "2-20"
+     ],
+     "No. Appearing": [
+      "0 (1-4)"
+     ],
+     "Save As": [
+      "Fighter 4"
+     ],
+     "Morale": [
+      "7"
+     ]
+    }
+   }
+  ],
+  "page": 109
+ },
+ {
+  "name": "Shrew, Giant",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "4"
+     ],
+     "Hit Dice": [
+      "1 (S)"
+     ],
+     "Move": [
+      "180’ (60’)"
+     ],
+     "Attacks": [
+      "2 bites"
+     ],
+     "Damage": [
+      "1-6/1-6"
+     ],
+     "No. Appearing": [
+      "1-4 (1-8)"
+     ],
+     "Save As": [
+      "Fighter 1"
+     ],
+     "Morale": [
+      "10"
+     ]
+    }
+   }
+  ],
+  "page": 109
+ },
+ {
+  "name": "Shrieker",
+  "meta": "Mold/Slime, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "7"
+     ],
+     "Hit Dice": [
+      "3 (S)"
+     ],
+     "Move": [
+      "9’ (3’)"
+     ],
+     "Attacks": [
+      "see below"
+     ],
+     "Damage": [
+      "Nil"
+     ],
+     "No. Appearing": [
+      "1-8 (0)"
+     ],
+     "Save As": [
+      "Fighter 1"
+     ],
+     "Morale": [
+      "12"
+     ]
+    }
+   }
+  ],
+  "page": 109
+ },
+ {
+  "name": "Skeleton",
+  "meta": "Undead, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "7"
+     ],
+     "Hit Dice": [
+      "1 (M)"
+     ],
+     "Move": [
+      "60’ (20’)"
+     ],
+     "Attacks": [
+      "1 claw or weapon"
+     ],
+     "Damage": [
+      "1-6 or by weapon"
+     ],
+     "No. Appearing": [
+      "3-12 (3-30)"
+     ],
+     "Save As": [
+      "Fighter 1"
+     ],
+     "Morale": [
+      "12"
+     ]
+    }
+   }
+  ],
+  "page": 109
+ },
+ {
+  "name": "Slime Worm",
+  "meta": "Insect/Vermin, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "5"
+     ],
+     "Hit Dice": [
+      "10* (L)"
+     ],
+     "Move": [
+      "60’ (20’)"
+     ],
+     "Attacks": [
+      "1 bite"
+     ],
+     "Damage": [
+      "2-12"
+     ],
+     "No. Appearing": [
+      "1 (1, D)"
+     ],
+     "Save As": [
+      "Fighter 5"
+     ],
+     "Morale": [
+      "9"
+     ]
+    }
+   }
+  ],
+  "page": 109
+ },
+ {
+  "name": "Snake, Hypno",
+  "meta": "Animal, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "4"
+     ],
+     "Hit Dice": [
+      "8* (G)"
+     ],
+     "Move": [
+      "90’ (30’)"
+     ],
+     "Attacks": [
+      "1 bite or gaze/1 tail"
+     ],
+     "Damage": [
+      "1-8 or sleep/1-10"
+     ],
+     "No. Appearing": [
+      "1 (1, D)"
+     ],
+     "Save As": [
+      "Magic-user 8"
+     ],
+     "Morale": [
+      "9"
+     ]
+    }
+   }
+  ],
+  "page": 110
+ },
+ {
+  "name": "Snake, Giant Marble",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "8"
+     ],
+     "Hit Dice": [
+      "3* (M)"
+     ],
+     "Move": [
+      "150’ (50’)"
+     ],
+     "Attacks": [
+      "1 bite + special"
+     ],
+     "Damage": [
+      "1-6"
+     ],
+     "No. Appearing": [
+      "1-4 (1-12, C)"
+     ],
+     "Save As": [
+      "Fighter 2"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 110
+ },
+ {
+  "name": "Snake, Pit Viper",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "6"
+     ],
+     "Hit Dice": [
+      "2* (M)"
+     ],
+     "Move": [
+      "90’ (30’)"
+     ],
+     "Attacks": [
+      "1 bite"
+     ],
+     "Damage": [
+      "1-4 + poison"
+     ],
+     "No. Appearing": [
+      "1-8 (1-8)"
+     ],
+     "Save As": [
+      "Fighter 1"
+     ],
+     "Morale": [
+      "7"
+     ]
+    }
+   }
+  ],
+  "page": 110
+ },
+ {
+  "name": "Snake, Giant Rattler",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "5"
+     ],
+     "Hit Dice": [
+      "4* (L)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 bite + 1 bite (see below)"
+     ],
+     "Damage": [
+      "1-4 + poison/1-4 + poison"
+     ],
+     "No. Appearing": [
+      "1-4, U (1-4, U)"
+     ],
+     "Save As": [
+      "Fighter 2"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 110
+ },
+ {
+  "name": "Snake, Rock Python",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "6"
+     ],
+     "Hit Dice": [
+      "5* (G)"
+     ],
+     "Move": [
+      "90’ (30’)"
+     ],
+     "Attacks": [
+      "1 bite/1 squeeze"
+     ],
+     "Damage": [
+      "1-4/2-8"
+     ],
+     "No. Appearing": [
+      "1-3, U (1-3, U)"
+     ],
+     "Save As": [
+      "Fighter 3"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 111
+ },
+ {
+  "name": "Snake, Sea Snake",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "6"
+     ],
+     "Hit Dice": [
+      "3* (M)"
+     ],
+     "Move/Swim": [
+      "90’ (30’)"
+     ],
+     "Attacks": [
+      "1 bite"
+     ],
+     "Damage": [
+      "1 + poison"
+     ],
+     "No. Appearing": [
+      "1-8 (1-8)"
+     ],
+     "Save As": [
+      "Fighter 2"
+     ],
+     "Morale": [
+      "7"
+     ]
+    }
+   }
+  ],
+  "page": 111
+ },
+ {
+  "name": "Snake, Spitting Cobra",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "7"
+     ],
+     "Hit Dice": [
+      "1* (S)"
+     ],
+     "Move": [
+      "90’ (30’)"
+     ],
+     "Attacks": [
+      "1 bite or 1 spit"
+     ],
+     "Damage": [
+      "1-3 + poison"
+     ],
+     "No. Appearing": [
+      "1-6 (1-6)"
+     ],
+     "Save As": [
+      "Fighter 1"
+     ],
+     "Morale": [
+      "7"
+     ]
+    }
+   }
+  ],
+  "page": 111
+ },
+ {
+  "name": "Spectre*",
+  "meta": "Undead, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "2"
+     ],
+     "Hit Dice": [
+      "6** (M)"
+     ],
+     "Move": [
+      "150’ (50’)"
+     ],
+     "Fly": [
+      "300’ (100’)"
+     ],
+     "Attacks": [
+      "1 touch"
+     ],
+     "Damage": [
+      "1-8 + double level drain"
+     ],
+     "No. Appearing": [
+      "1-4 (1-8, E)"
+     ],
+     "Save As": [
+      "Fighter 6"
+     ],
+     "Morale": [
+      "11"
+     ]
+    }
+   }
+  ],
+  "page": 111
+ },
+ {
+  "name": "Spider, Aranea",
+  "meta": "Insect/Vermin, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "7"
+     ],
+     "Hit Dice": [
+      "3** (M)"
+     ],
+     "Move": [
+      "60’ (20’)",
+      "Web:",
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 bite or spell"
+     ],
+     "Damage": [
+      "1-6+poison or by spell"
+     ],
+     "No. Appearing": [
+      "1-3 (1-6, D)"
+     ],
+     "Save As": [
+      "Magic-user 3"
+     ],
+     "Morale": [
+      "7"
+     ]
+    }
+   }
+  ],
+  "page": 111
+ },
+ {
+  "name": "Spider, Giant Black Widow",
+  "meta": "Insect/Vermin, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "6"
+     ],
+     "Hit Dice": [
+      "3* (L)"
+     ],
+     "Move": [
+      "60’ (20’)",
+      "In Web:",
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 bite"
+     ],
+     "Damage": [
+      "2-12 + poison"
+     ],
+     "No. Appearing": [
+      "1-3, U (1-3, U)"
+     ],
+     "Save As": [
+      "Fighter 2"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 112
+ },
+ {
+  "name": "Spider, Giant Crab",
+  "meta": "Insect/Vermin, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "7"
+     ],
+     "Hit Dice": [
+      "2* (M)"
+     ],
+     "Move": [
+      "120’ (40’)",
+      "In Web:",
+      "no webs"
+     ],
+     "Attacks": [
+      "1 bite"
+     ],
+     "Damage": [
+      "1-8 + poison"
+     ],
+     "No. Appearing": [
+      "1-4, U (1-4, U)"
+     ],
+     "Save As": [
+      "Fighter 1"
+     ],
+     "Morale": [
+      "7"
+     ]
+    }
+   }
+  ],
+  "page": 112
+ },
+ {
+  "name": "Spider, Rhagodessa",
+  "meta": "Insect/Vermin, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "5"
+     ],
+     "Hit Dice": [
+      "4+2* (M)"
+     ],
+     "Move": [
+      "150’ (50’)",
+      "In Web:",
+      "no webs"
+     ],
+     "Attacks": [
+      "1 leg/1 bite"
+     ],
+     "Damage": [
+      "0/2-16"
+     ],
+     "No. Appearing": [
+      "1-4, U (1-6, U)"
+     ],
+     "Save As": [
+      "Fighter 2"
+     ],
+     "Morale": [
+      "9"
+     ]
+    }
+   }
+  ],
+  "page": 112
+ },
+ {
+  "name": "Spider, Tarantella",
+  "meta": "Insect/Vermin, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "5"
+     ],
+     "Hit Dice": [
+      "4* (L)"
+     ],
+     "Move": [
+      "120’ (40’)",
+      "In Web:",
+      "no webs"
+     ],
+     "Attacks": [
+      "1 bite"
+     ],
+     "Damage": [
+      "1-8 + poison"
+     ],
+     "No. Appearing": [
+      "1-3, U (1-3, U)"
+     ],
+     "Save As": [
+      "Fighter 2"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 112
+ },
+ {
+  "name": "Sprite",
+  "meta": "Humanoid, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "5"
+     ],
+     "Hit Dice": [
+      "½ * (1-4 hit points, S)"
+     ],
+     "Move": [
+      "60’ (20’)"
+     ],
+     "Fly": [
+      "180’ (60’)"
+     ],
+     "Attacks": [
+      "1 spell"
+     ],
+     "Damage": [
+      "see below"
+     ],
+     "No. Appearing": [
+      "3-18, S (5-40, S)"
+     ],
+     "Save As": [
+      "Elf 1"
+     ],
+     "Morale": [
+      "7"
+     ]
+    }
+   }
+  ],
+  "page": 113
+ },
+ {
+  "name": "Squid, Giant",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "7"
+     ],
+     "Hit Dice": [
+      "6 (G)"
+     ],
+     "Move/Swim": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "8 tentacles/1 bite"
+     ],
+     "Damage": [
+      "1-4 x8/1-10"
+     ],
+     "No. Appearing": [
+      "0 (1-4, V)"
+     ],
+     "Save As": [
+      "Fighter 3"
+     ],
+     "Morale": [
+      "7"
+     ]
+    }
+   }
+  ],
+  "page": 113
+ },
+ {
+  "name": "Stegosaurus",
+  "meta": "Prehistoric Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "3"
+     ],
+     "Hit Dice": [
+      "11 (G)"
+     ],
+     "Move": [
+      "60’ (20’)"
+     ],
+     "Attacks": [
+      "1 tail or trample"
+     ],
+     "Damage": [
+      "2-16 or 2-16"
+     ],
+     "No. Appearing": [
+      "0 (1-4)"
+     ],
+     "Save As": [
+      "Fighter 6"
+     ],
+     "Morale": [
+      "7"
+     ]
+    }
+   }
+  ],
+  "page": 113
+ },
+ {
+  "name": "Stirge",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "7"
+     ],
+     "Hit Dice": [
+      "1* (S)"
+     ],
+     "Move": [
+      "30’ (10’)"
+     ],
+     "Fly": [
+      "180’ (60’)"
+     ],
+     "Attacks": [
+      "1 bite"
+     ],
+     "Damage": [
+      "1-3"
+     ],
+     "No. Appearing": [
+      "1-100 (3-36, L)"
+     ],
+     "Save As": [
+      "Fighter 2"
+     ],
+     "Morale": [
+      "9"
+     ]
+    }
+   }
+  ],
+  "page": 113
+ },
+ {
+  "name": "Sun Brother",
+  "meta": "Humanoid, Lawful",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "0"
+     ],
+     "Hit Dice": [
+      "10* - 14* (L)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 weapon"
+     ],
+     "Damage": [
+      "1-8+3 or by weapon +3"
+     ],
+     "No. Appearing": [
+      "1 (1)"
+     ],
+     "Save As": [
+      "Fighter 10-14"
+     ],
+     "Morale": [
+      "9 (12)"
+     ]
+    }
+   }
+  ],
+  "page": 114
+ },
+ {
+  "name": "Termite, Water",
+  "meta": "Insect/Vermin, Neutral",
+  "sections": [
+   {
+    "variants": [
+     "Swamp",
+     "Fresh Water"
+    ],
+    "fields": {
+     "Armor Class": [
+      "4",
+      "6"
+     ],
+     "Hit Dice": [
+      "1+1 (S)",
+      "2+1 (S)"
+     ],
+     "Move/Swim": [
+      "90’ (30’)",
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      ". . . see below . . ."
+     ],
+     "Damage": [
+      "1-3",
+      "1-4"
+     ],
+     "No. Appearing": [
+      "0 (1-4)",
+      "0 (1-3)"
+     ],
+     "Save As": [
+      "Fighter 1",
+      "Fighter 1"
+     ],
+     "Morale": [
+      "10",
+      "8"
+     ]
+    }
+   },
+   {
+    "variants": [
+     "Salt Water"
+    ],
+    "fields": {
+     "Armor Class": [
+      "5"
+     ],
+     "Hit Dice": [
+      "4 (M)"
+     ],
+     "Move/Swim": [
+      "180’ (60’)"
+     ],
+     "Attacks": [
+      "see below"
+     ],
+     "Damage": [
+      "1-6"
+     ],
+     "No. Appearing": [
+      "0 (2-7)"
+     ],
+     "Save As": [
+      "Fighter 2"
+     ],
+     "Morale": [
+      "11"
+     ]
+    }
+   }
+  ],
+  "page": 114
+ },
+ {
+  "name": "Thoul",
+  "meta": "Humanoid, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "6"
+     ],
+     "Hit Dice": [
+      "3** (M)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "2 claws or 1 weapon"
+     ],
+     "Damage": [
+      "1-3/1-3 or by weapon"
+     ],
+     "No. Appearing": [
+      "1-6 (1-10, C)"
+     ],
+     "Save As": [
+      "Fighter 3"
+     ],
+     "Morale": [
+      "10"
+     ]
+    }
+   }
+  ],
+  "page": 114
+ },
+ {
+  "name": "Titanothere",
+  "meta": "Prehistoric Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "5"
+     ],
+     "Hit Dice": [
+      "12 (G)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 head butt or trample"
+     ],
+     "Damage": [
+      "2-12 or 3-24"
+     ],
+     "No. Appearing": [
+      "0 (1-6)"
+     ],
+     "Save As": [
+      "Fighter 6"
+     ],
+     "Morale": [
+      "7"
+     ]
+    }
+   }
+  ],
+  "page": 114
+ },
+ {
+  "name": "Toad, Giant",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "7"
+     ],
+     "Hit Dice": [
+      "2+2 (M)"
+     ],
+     "Move": [
+      "90’ (30’)"
+     ],
+     "Attacks": [
+      "1 bite"
+     ],
+     "Damage": [
+      "2-5"
+     ],
+     "No. Appearing": [
+      "1-4 (1-4)"
+     ],
+     "Save As": [
+      "Fighter 1"
+     ],
+     "Morale": [
+      "6"
+     ]
+    }
+   }
+  ],
+  "page": 115
+ },
+ {
+  "name": "Trachodon",
+  "meta": "Prehistoric Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "5"
+     ],
+     "Hit Dice": [
+      "14 (G)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 tail"
+     ],
+     "Damage": [
+      "2-12"
+     ],
+     "No. Appearing": [
+      "0 (1-6)"
+     ],
+     "Save As": [
+      "Fighter 7"
+     ],
+     "Morale": [
+      "6"
+     ]
+    }
+   }
+  ],
+  "page": 115
+ },
+ {
+  "name": "Trader",
+  "meta": "Humanoid, Any",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "6"
+     ],
+     "Hit Dice": [
+      "1 (M)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 weapon"
+     ],
+     "Damage": [
+      "1-6 or by weapon"
+     ],
+     "No. Appearing": [
+      "1-8, U+V (3-18, U+V)"
+     ],
+     "Save As": [
+      "Fighter 1"
+     ],
+     "Morale": [
+      "7"
+     ]
+    }
+   }
+  ],
+  "page": 115
+ },
+ {
+  "name": "Treant",
+  "meta": "Plant, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "2"
+     ],
+     "Hit Dice": [
+      "8 (G)"
+     ],
+     "Move": [
+      "60’ (20’)"
+     ],
+     "Attacks": [
+      "2 strikes"
+     ],
+     "Damage": [
+      "2-12/2-12"
+     ],
+     "No. Appearing": [
+      "0 (1-8, C)"
+     ],
+     "Save As": [
+      "Fighter 8"
+     ],
+     "Morale": [
+      "9"
+     ]
+    }
+   }
+  ],
+  "page": 115
+ },
+ {
+  "name": "Triceratops",
+  "meta": "Prehistoric Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "2"
+     ],
+     "Hit Dice": [
+      "11 (G)"
+     ],
+     "Move": [
+      "90’ (30’)"
+     ],
+     "Attacks": [
+      "1 gore or trample"
+     ],
+     "Damage": [
+      "3-18 or 3-18"
+     ],
+     "No. Appearing": [
+      "0 (1-4)"
+     ],
+     "Save As": [
+      "Fighter 6"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 115
+ },
+ {
+  "name": "Troglodyte",
+  "meta": "Humanoid, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "5"
+     ],
+     "Hit Dice": [
+      "2* (M)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "2 claws/1 bite"
+     ],
+     "Damage": [
+      "1-4/1-4/1-4"
+     ],
+     "No. Appearing": [
+      "1-8 (5-40, A)"
+     ],
+     "Save As": [
+      "Fighter 2"
+     ],
+     "Morale": [
+      "9"
+     ]
+    }
+   }
+  ],
+  "page": 115
+ },
+ {
+  "name": "Troll",
+  "meta": "Humanoid, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "4"
+     ],
+     "Hit Dice": [
+      "6+3* (L)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "2 claws/1 bite"
+     ],
+     "Damage": [
+      "1-6/1-6/1-10"
+     ],
+     "No. Appearing": [
+      "1-8 (1-8, D)"
+     ],
+     "Save As": [
+      "Fighter 6"
+     ],
+     "Morale": [
+      "10 (8)"
+     ]
+    }
+   }
+  ],
+  "page": 116
+ },
+ {
+  "name": "Tyrannosaurus Rex",
+  "meta": "Prehistoric Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "3"
+     ],
+     "Hit Dice": [
+      "20 (G)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 bite"
+     ],
+     "Damage": [
+      "6-36"
+     ],
+     "No. Appearing": [
+      "0 (1, V x3)"
+     ],
+     "Save As": [
+      "Fighter 10"
+     ],
+     "Morale": [
+      "11"
+     ]
+    }
+   }
+  ],
+  "page": 116
+ },
+ {
+  "name": "Ubue",
+  "meta": "Humanoid, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "7"
+     ],
+     "Hit Dice": [
+      "3 (M)"
+     ],
+     "Move": [
+      "60’ (20’)"
+     ],
+     "Attacks": [
+      "3 claws"
+     ],
+     "Damage": [
+      "1-6/1-4/1-6"
+     ],
+     "No. Appearing": [
+      "1-6 (3-30, Q+U+V)"
+     ],
+     "Save As": [
+      "Fighter 3"
+     ],
+     "Morale": [
+      "9"
+     ]
+    }
+   }
+  ],
+  "page": 116
+ },
+ {
+  "name": "Unicorn",
+  "meta": "Animal, Lawful",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "2"
+     ],
+     "Hit Dice": [
+      "4* (L)"
+     ],
+     "Move": [
+      "240’ (80’)"
+     ],
+     "Attacks": [
+      "2 hooves/1 horn"
+     ],
+     "Damage": [
+      "1-8/1-8/1-8"
+     ],
+     "No. Appearing": [
+      "1-6 (1-8)"
+     ],
+     "Save As": [
+      "Fighter 8"
+     ],
+     "Morale": [
+      "7"
+     ]
+    }
+   }
+  ],
+  "page": 117
+ },
+ {
+  "name": "Vampire*",
+  "meta": "Undead, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "2"
+     ],
+     "Hit Dice": [
+      "7**-9** (M)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Fly": [
+      "180’ (60’)"
+     ],
+     "Attacks": [
+      "1 touch + special"
+     ],
+     "Damage": [
+      "1-10 + double energy drain"
+     ],
+     "No. Appearing": [
+      "1-4 (1-6, F)"
+     ],
+     "Save As": [
+      "Fighter 7-9"
+     ],
+     "Morale": [
+      "11"
+     ]
+    }
+   }
+  ],
+  "page": 117
+ },
+ {
+  "name": "Vampire Rose",
+  "meta": "Plant, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "7"
+     ],
+     "Hit Dice": [
+      "4* (M)"
+     ],
+     "Move": [
+      "30’ (10’)"
+     ],
+     "Attacks": [
+      "1 thorn"
+     ],
+     "Damage": [
+      "1-8 + blood drain"
+     ],
+     "No. Appearing": [
+      "0 (1-8,)"
+     ],
+     "Save As": [
+      "Fighter 2"
+     ],
+     "Morale": [
+      "12"
+     ]
+    }
+   }
+  ],
+  "page": 118
+ },
+ {
+  "name": "Veteran",
+  "meta": "Humanoid, Any",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "2"
+     ],
+     "Hit Dice": [
+      "1-3 (M)"
+     ],
+     "Move": [
+      "60’ (20’)"
+     ],
+     "Attacks": [
+      "1 weapon"
+     ],
+     "Damage": [
+      "1-8 or by weapon"
+     ],
+     "No. Appearing": [
+      "2-8, V (2-12, V)"
+     ],
+     "Save As": [
+      "Fighter 1-3"
+     ],
+     "Morale": [
+      "9"
+     ]
+    }
+   }
+  ],
+  "page": 118
+ },
+ {
+  "name": "Weasel, Giant",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "7"
+     ],
+     "Hit Dice": [
+      "4+4 (L)"
+     ],
+     "Move": [
+      "150’ (50’)"
+     ],
+     "Attacks": [
+      "1 bite + special"
+     ],
+     "Damage": [
+      "2-8 + blood drain"
+     ],
+     "No. Appearing": [
+      "1-6 (1-8, V)"
+     ],
+     "Save As": [
+      "Fighter 2"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 118
+ },
+ {
+  "name": "Whale, Killer",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "6"
+     ],
+     "Hit Dice": [
+      "6 (G)"
+     ],
+     "Move/Swim": [
+      "240’ (80’)"
+     ],
+     "Attacks": [
+      "1 bite"
+     ],
+     "Damage": [
+      "1-20"
+     ],
+     "No. Appearing": [
+      "0 (1-8, V)"
+     ],
+     "Save As": [
+      "Fighter 3"
+     ],
+     "Morale": [
+      "10"
+     ]
+    }
+   }
+  ],
+  "page": 118
+ },
+ {
+  "name": "Whale, Narwhal",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "7"
+     ],
+     "Hit Dice": [
+      "12 (G)"
+     ],
+     "Move/Swim": [
+      "180’ (60’)"
+     ],
+     "Attacks": [
+      "1 bite/1 horn"
+     ],
+     "Damage": [
+      "1-8/2-12"
+     ],
+     "No. Appearing": [
+      "0 (1-4, see below)"
+     ],
+     "Save As": [
+      "Fighter 12"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 118
+ },
+ {
+  "name": "Whale, Sperm",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "6"
+     ],
+     "Hit Dice": [
+      "36 (G)"
+     ],
+     "Move/Swim": [
+      "180’ (60’)"
+     ],
+     "Attacks": [
+      "1 bite"
+     ],
+     "Damage": [
+      "3-60"
+     ],
+     "No. Appearing": [
+      "0 (1-3, V)"
+     ],
+     "Save As": [
+      "Fighter 16+"
+     ],
+     "Morale": [
+      "7"
+     ]
+    }
+   }
+  ],
+  "page": 119
+ },
+ {
+  "name": "Wight*",
+  "meta": "Undead, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "5"
+     ],
+     "Hit Dice": [
+      "3* (M)"
+     ],
+     "Move": [
+      "90’ (30’)"
+     ],
+     "Attacks": [
+      "1 strike"
+     ],
+     "Damage": [
+      "energy drain"
+     ],
+     "No. Appearing": [
+      "1-6 (1-8, B)"
+     ],
+     "Save As": [
+      "Fighter 3"
+     ],
+     "Morale": [
+      "12"
+     ]
+    }
+   }
+  ],
+  "page": 119
+ },
+ {
+  "name": "Wolf",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "7"
+     ],
+     "Hit Dice": [
+      "2+2 (M)"
+     ],
+     "Move": [
+      "180’ (60’)"
+     ],
+     "Attacks": [
+      "1 bite"
+     ],
+     "Damage": [
+      "1-6"
+     ],
+     "No. Appearing": [
+      "2-12 (3-18)"
+     ],
+     "Save As": [
+      "Fighter 1"
+     ],
+     "Morale": [
+      "8 (6)"
+     ]
+    }
+   }
+  ],
+  "page": 119
+ },
+ {
+  "name": "Wolf, Dire",
+  "meta": "Animal, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "6"
+     ],
+     "Hit Dice": [
+      "4+1 (L)"
+     ],
+     "Move": [
+      "150’ (50’)"
+     ],
+     "Attacks": [
+      "1 bite"
+     ],
+     "Damage": [
+      "2-8"
+     ],
+     "No. Appearing": [
+      "1-4 (2-8)"
+     ],
+     "Save As": [
+      "Fighter 2"
+     ],
+     "Morale": [
+      "8"
+     ]
+    }
+   }
+  ],
+  "page": 119
+ },
+ {
+  "name": "Wraith*",
+  "meta": "Undead, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "3"
+     ],
+     "Hit Dice": [
+      "4** (M)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Fly": [
+      "240’ (80’)"
+     ],
+     "Attacks": [
+      "1 touch + special"
+     ],
+     "Damage": [
+      "1-6 + energy drain"
+     ],
+     "No. Appearing": [
+      "1-4 (1-6, E)"
+     ],
+     "Save As": [
+      "Fighter 4"
+     ],
+     "Morale": [
+      "12"
+     ]
+    }
+   }
+  ],
+  "page": 119
+ },
+ {
+  "name": "Wyvern",
+  "meta": "Dragon, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "3"
+     ],
+     "Hit Dice": [
+      "7* (L)"
+     ],
+     "Move": [
+      "90’ (30’)"
+     ],
+     "Fly": [
+      "240’ (80’)"
+     ],
+     "Attacks": [
+      "1 bite/1 sting"
+     ],
+     "Damage": [
+      "2-16/1-6 + poison"
+     ],
+     "No. Appearing": [
+      "1-2 (1-6, E)"
+     ],
+     "Save As": [
+      "Fighter 4"
+     ],
+     "Morale": [
+      "9"
+     ]
+    }
+   }
+  ],
+  "page": 120
+ },
+ {
+  "name": "Yellow Mold*",
+  "meta": "Mold/Slime, Neutral",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "can always be hit"
+     ],
+     "Hit Dice": [
+      "2 (M)"
+     ],
+     "Move": [
+      "0’ (0’)"
+     ],
+     "Attacks": [
+      "1 spore burst"
+     ],
+     "Damage": [
+      "1-6 + special"
+     ],
+     "No. Appearing": [
+      "1-8 (1-4)"
+     ],
+     "Save As": [
+      "Fighter 2"
+     ],
+     "Morale": [
+      "not applicable"
+     ]
+    }
+   }
+  ],
+  "page": 120
+ },
+ {
+  "name": "Zargon",
+  "meta": "Monstrous, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "0"
+     ],
+     "Hit Dice": [
+      "12* (G)"
+     ],
+     "Move": [
+      "90’ (30’)"
+     ],
+     "Attacks": [
+      "6 tentacles/1 bite"
+     ],
+     "Damage": [
+      "1-8 x6/ 3-24"
+     ],
+     "No. Appearing": [
+      "0 (1, E+I)"
+     ],
+     "Save As": [
+      "Fighter 12"
+     ],
+     "Morale": [
+      "12"
+     ]
+    }
+   }
+  ],
+  "page": 120
+ },
+ {
+  "name": "Zombie",
+  "meta": "Undead, Chaotic",
+  "sections": [
+   {
+    "variants": [],
+    "fields": {
+     "Armor Class": [
+      "8"
+     ],
+     "Hit Dice": [
+      "2 (M)"
+     ],
+     "Move": [
+      "120’ (40’)"
+     ],
+     "Attacks": [
+      "1 strike or weapon"
+     ],
+     "Damage": [
+      "1-8 or by weapon"
+     ],
+     "No. Appearing": [
+      "2-8 (4-24)"
+     ],
+     "Save As": [
+      "Fighter 1"
+     ],
+     "Morale": [
+      "12"
+     ]
+    }
+   }
+  ],
+  "page": 120
+ }
+]

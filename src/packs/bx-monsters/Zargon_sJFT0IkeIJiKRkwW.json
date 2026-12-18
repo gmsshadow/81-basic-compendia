@@ -1,0 +1,229 @@
+{
+  "_id": "sJFT0IkeIJiKRkwW",
+  "name": "Zargon",
+  "type": "monster",
+  "img": "icons/svg/mystery-man.svg",
+  "sort": 0,
+  "system": {
+    "retainer": {
+      "enabled": false,
+      "loyalty": 0,
+      "wage": ""
+    },
+    "hp": {
+      "hd": "12d8",
+      "value": 54,
+      "max": 54
+    },
+    "ac": {
+      "value": 0,
+      "mod": 0
+    },
+    "aac": {
+      "value": 19,
+      "mod": 0
+    },
+    "thac0": {
+      "value": 10,
+      "bba": 9,
+      "mod": {
+        "missile": 0,
+        "melee": 0
+      }
+    },
+    "saves": {
+      "death": {
+        "value": 6
+      },
+      "wand": {
+        "value": 7
+      },
+      "paralysis": {
+        "value": 8
+      },
+      "breath": {
+        "value": 8
+      },
+      "spell": {
+        "value": 10
+      }
+    },
+    "movement": {
+      "base": 90,
+      "value": ""
+    },
+    "initiative": {
+      "value": 0,
+      "mod": 0
+    },
+    "languages": {
+      "value": []
+    },
+    "details": {
+      "biography": "<p><em>Monstrous</em></p><table><tr><th>Armour Class</th><td>0</td></tr><tr><th>Hit Dice</th><td>12* (G)</td></tr><tr><th>Move</th><td>90’ (30’)</td></tr><tr><th>Attacks</th><td>6 tentacles/1 bite</td></tr><tr><th>Damage</th><td>1-8 x6/ 3-24</td></tr><tr><th>No. Appearing</th><td>0 (1, E+I)</td></tr><tr><th>Save As</th><td>Fighter 12</td></tr><tr><th>Morale</th><td>12</td></tr><tr><th>Treasure Type</th><td>E+I</td></tr><tr><th>Alignment</th><td>Chaotic</td></tr><tr><th>XP</th><td>1900</td></tr></table><p>Special abilities and full description: <strong>B/X Rules Omnibus, page 120</strong>.</p>",
+      "alignment": "Chaotic",
+      "xp": 1900,
+      "specialAbilities": 1,
+      "treasure": {
+        "table": "",
+        "type": "E+I"
+      },
+      "appearing": {
+        "d": "",
+        "w": "1"
+      },
+      "morale": 12,
+      "movement": "90’ (30’)"
+    },
+    "attacks": "6 tentacles/1 bite",
+    "spells": {
+      "enabled": false
+    },
+    "config": {}
+  },
+  "prototypeToken": {
+    "name": "Zargon",
+    "displayName": 20,
+    "actorLink": false,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "hp"
+    },
+    "lockRotation": true,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg",
+      "fit": "contain"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "QwbeVutVgO0XoNSo",
+      "name": "Tentacle",
+      "type": "weapon",
+      "img": "systems/ose/assets/default/weapon.png",
+      "sort": 400000,
+      "flags": {},
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "ose",
+        "systemVersion": "3.7.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!sJFT0IkeIJiKRkwW.QwbeVutVgO0XoNSo",
+      "system": {
+        "description": "",
+        "quantity": {
+          "value": 1,
+          "max": 0
+        },
+        "weight": 0,
+        "cost": 0,
+        "containerId": "",
+        "save": "",
+        "equipped": false,
+        "range": {
+          "short": 0,
+          "medium": 0,
+          "long": 0
+        },
+        "pattern": "green",
+        "damage": "1d8",
+        "bonus": 0,
+        "tags": [],
+        "slow": false,
+        "missile": false,
+        "melee": true,
+        "counter": {
+          "value": 6,
+          "max": 6
+        },
+        "itemslots": 1
+      }
+    },
+    {
+      "_id": "mhYy0gxC5wqcAENL",
+      "name": "Bite",
+      "type": "weapon",
+      "img": "systems/ose/assets/default/weapon.png",
+      "sort": 400001,
+      "flags": {},
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "ose",
+        "systemVersion": "3.7.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!sJFT0IkeIJiKRkwW.mhYy0gxC5wqcAENL",
+      "system": {
+        "description": "",
+        "quantity": {
+          "value": 1,
+          "max": 0
+        },
+        "weight": 0,
+        "cost": 0,
+        "containerId": "",
+        "save": "",
+        "equipped": false,
+        "range": {
+          "short": 0,
+          "medium": 0,
+          "long": 0
+        },
+        "pattern": "green",
+        "damage": "3d8",
+        "bonus": 0,
+        "tags": [],
+        "slow": false,
+        "missile": false,
+        "melee": true,
+        "counter": {
+          "value": 1,
+          "max": 1
+        },
+        "itemslots": 1
+      }
+    }
+  ],
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!actors!sJFT0IkeIJiKRkwW"
+}

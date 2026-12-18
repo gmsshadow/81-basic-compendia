@@ -1,0 +1,38 @@
+{
+  "_id": "buEAzwR4gh96Zgge",
+  "name": "Wizard Eye",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "",
+    "lvl": 4,
+    "class": "Magic-User",
+    "castAs": "",
+    "duration": "6 turns",
+    "range": "240′",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>Creates an invisible floating eye that sees with infravision and moves 120′ per turn as the caster directs.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 400,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!buEAzwR4gh96Zgge"
+}

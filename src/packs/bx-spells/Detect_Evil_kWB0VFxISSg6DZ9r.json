@@ -1,0 +1,38 @@
+{
+  "_id": "kWB0VFxISSg6DZ9r",
+  "name": "Detect Evil",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "",
+    "lvl": 1,
+    "class": "Cleric",
+    "castAs": "",
+    "duration": "6 turns",
+    "range": "120′",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>Creatures with evil intent and evilly enchanted objects within range glow. Only the feeling of evil is revealed, not thoughts; traps and poisons are not evil in themselves.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 100,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!kWB0VFxISSg6DZ9r"
+}

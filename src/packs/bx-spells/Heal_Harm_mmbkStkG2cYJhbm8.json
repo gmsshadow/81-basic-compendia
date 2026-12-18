@@ -1,0 +1,38 @@
+{
+  "_id": "mmbkStkG2cYJhbm8",
+  "name": "Heal / Harm",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "",
+    "lvl": 6,
+    "class": "Cleric",
+    "castAs": "",
+    "duration": "Permanent",
+    "range": "Touch",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>Cures all but 1d6 hit points of damage and all diseases and blindness. Reversed, it reduces a creature to 1d6 hit points.</p><p><strong>Reversible:</strong> Harm.</p><p><em>For NPCs above 14th level only.</em></p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 600,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!mmbkStkG2cYJhbm8"
+}

@@ -1,0 +1,39 @@
+{
+  "_id": "BfuKdR6BhFyfs68d",
+  "name": "Read Languages",
+  "type": "ability",
+  "img": "systems/ose/assets/default/ability.png",
+  "system": {
+    "save": "",
+    "pattern": "white",
+    "requirements": "Thief",
+    "roll": "1d100",
+    "rollType": "below",
+    "rollTarget": 80,
+    "targetFrom": "",
+    "noTableLink": false,
+    "exploration": "",
+    "blindroll": false,
+    "description": "<p>From 4th level, an 80% chance to read normal languages, codes, dead languages and treasure maps (not magic). A failed attempt cannot be retried until the thief gains a level.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!BfuKdR6BhFyfs68d"
+}

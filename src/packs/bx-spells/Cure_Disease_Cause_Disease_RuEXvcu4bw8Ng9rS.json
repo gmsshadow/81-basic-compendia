@@ -1,0 +1,38 @@
+{
+  "_id": "RuEXvcu4bw8Ng9rS",
+  "name": "Cure Disease / Cause Disease",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "",
+    "lvl": 3,
+    "class": "Cleric",
+    "castAs": "",
+    "duration": "Permanent",
+    "range": "30′",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>Cures one creature of any disease, including mummy rot and lycanthropy. Reversed, the target (save vs. Spells to resist) cannot be healed magically, heals at half speed and dies in 2–24 days unless cured.</p><p><strong>Reversible:</strong> Cause Disease.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 300,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!RuEXvcu4bw8Ng9rS"
+}

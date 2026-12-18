@@ -1,0 +1,38 @@
+{
+  "_id": "sy62CJNbdgHxMX8k",
+  "name": "Bless / Blight",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "",
+    "lvl": 2,
+    "class": "Cleric",
+    "castAs": "",
+    "duration": "6 turns",
+    "range": "60′",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>Allies in a 20′ square who are not yet in melee gain +1 to morale and +1 to attack and damage rolls. Reversed, enemies in the area suffer the same penalties unless they save vs. Spells.</p><p><strong>Reversible:</strong> Blight.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 200,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!sy62CJNbdgHxMX8k"
+}

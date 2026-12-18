@@ -1,0 +1,38 @@
+{
+  "_id": "bMAExV2XEC7vTuKE",
+  "name": "Detect Magic",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "",
+    "lvl": 1,
+    "class": "Cleric",
+    "castAs": "",
+    "duration": "2 turns",
+    "range": "60′",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>Enchanted creatures, places and objects within range glow for the duration, so several things can be checked.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 100,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!bMAExV2XEC7vTuKE"
+}

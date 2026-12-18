@@ -1,0 +1,56 @@
+{
+  "_id": "Sy22XRtg9K9CpPiG",
+  "name": "Jewellery Value",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "Roll 3d6 and multiply by 100 for each piece's value in gp.",
+  "formula": "3d6",
+  "replacement": true,
+  "displayRoll": true,
+  "sort": 0,
+  "results": [
+    {
+      "_id": "8geqtN01LxH7ms7u",
+      "type": "text",
+      "name": "Piece of jewellery worth 3d6 × 100 gp",
+      "img": "icons/svg/d20-black.svg",
+      "description": "",
+      "weight": 16,
+      "range": [
+        3,
+        18
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "ose",
+        "systemVersion": "3.7.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "documentUuid": null,
+      "_key": "!tables.results!Sy22XRtg9K9CpPiG.8geqtN01LxH7ms7u"
+    }
+  ],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!tables!Sy22XRtg9K9CpPiG"
+}

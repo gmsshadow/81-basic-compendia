@@ -1,0 +1,39 @@
+{
+  "_id": "SvfZ7BfmmDiHyc8d",
+  "name": "Open Locks",
+  "type": "ability",
+  "img": "systems/ose/assets/default/ability.png",
+  "system": {
+    "save": "",
+    "pattern": "white",
+    "requirements": "Thief",
+    "roll": "1d100",
+    "rollType": "below",
+    "rollTarget": 0,
+    "targetFrom": "skills.ol",
+    "noTableLink": false,
+    "exploration": "",
+    "blindroll": false,
+    "description": "<p>Opens a lock with tools. Only one try per lock until the thief gains a level.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!SvfZ7BfmmDiHyc8d"
+}

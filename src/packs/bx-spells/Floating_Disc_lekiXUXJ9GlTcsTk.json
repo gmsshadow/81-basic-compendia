@@ -1,0 +1,38 @@
+{
+  "_id": "lekiXUXJ9GlTcsTk",
+  "name": "Floating Disc",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "",
+    "lvl": 1,
+    "class": "Magic-User",
+    "castAs": "",
+    "duration": "6 turns",
+    "range": "6′",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>Creates a waist-high, 3′ wide invisible disc that carries up to 5,000 coins of weight and follows the caster, staying within 6′.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 100,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!lekiXUXJ9GlTcsTk"
+}

@@ -1,0 +1,38 @@
+{
+  "_id": "bcVZmBfAjBB8KU2x",
+  "name": "Stone to Flesh / Flesh to Stone",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "spell",
+    "lvl": 6,
+    "class": "Magic-User",
+    "castAs": "",
+    "duration": "Permanent",
+    "range": "120′",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>Restores a petrified creature to flesh. Reversed, it turns a creature to stone unless it saves vs. Turn to Stone.</p><p><strong>Reversible:</strong> Flesh to Stone.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 600,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!bcVZmBfAjBB8KU2x"
+}

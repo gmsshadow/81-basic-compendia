@@ -1,0 +1,38 @@
+{
+  "_id": "4aSxdgNH5dpM0CeM",
+  "name": "Protection from Evil 10′ Radius",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "",
+    "lvl": 4,
+    "class": "Cleric",
+    "castAs": "",
+    "duration": "12 turns",
+    "range": "Caster",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>As Protection from Evil, but it protects everyone within 10′ of the caster.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 400,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!4aSxdgNH5dpM0CeM"
+}

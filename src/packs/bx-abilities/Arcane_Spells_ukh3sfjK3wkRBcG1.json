@@ -1,0 +1,39 @@
+{
+  "_id": "ukh3sfjK3wkRBcG1",
+  "name": "Arcane Spells",
+  "type": "ability",
+  "img": "systems/ose/assets/default/ability.png",
+  "system": {
+    "save": "",
+    "pattern": "white",
+    "requirements": "Elf",
+    "roll": "",
+    "rollType": "result",
+    "rollTarget": 0,
+    "targetFrom": "",
+    "noTableLink": false,
+    "exploration": "",
+    "blindroll": false,
+    "description": "<p>Elves memorise and cast spells from the magic-user and elf list, using a spell book, exactly as magic-users do.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!ukh3sfjK3wkRBcG1"
+}

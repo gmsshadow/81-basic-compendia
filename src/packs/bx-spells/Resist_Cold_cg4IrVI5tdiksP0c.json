@@ -1,0 +1,38 @@
+{
+  "_id": "cg4IrVI5tdiksP0c",
+  "name": "Resist Cold",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "",
+    "lvl": 1,
+    "class": "Cleric",
+    "castAs": "",
+    "duration": "6 turns",
+    "range": "30′",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>All creatures within range are unharmed by normal cold and gain +2 to saves against magical cold and cold breath, taking 1 less damage per die from such attacks.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 100,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!cg4IrVI5tdiksP0c"
+}

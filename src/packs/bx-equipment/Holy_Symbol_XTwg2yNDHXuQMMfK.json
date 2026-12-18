@@ -1,0 +1,39 @@
+{
+  "_id": "XTwg2yNDHXuQMMfK",
+  "name": "Holy Symbol",
+  "type": "item",
+  "img": "systems/ose/assets/default/item.png",
+  "system": {
+    "treasure": false,
+    "description": "<p>Clerics need one to cast spells and Turn undead.</p>",
+    "tags": [],
+    "equipped": false,
+    "cost": 25,
+    "containerId": "",
+    "quantity": {
+      "value": 1,
+      "max": 0
+    },
+    "weight": 0,
+    "itemslots": 1
+  },
+  "effects": [],
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!XTwg2yNDHXuQMMfK"
+}

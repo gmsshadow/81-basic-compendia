@@ -1,0 +1,39 @@
+{
+  "_id": "UqtiDaRWWOH7lt6u",
+  "name": "Detect Construction Tricks",
+  "type": "ability",
+  "img": "systems/ose/assets/default/ability.png",
+  "system": {
+    "save": "",
+    "pattern": "white",
+    "requirements": "Dwarf",
+    "roll": "1d6",
+    "rollType": "below",
+    "rollTarget": 2,
+    "targetFrom": "",
+    "noTableLink": false,
+    "exploration": "ft",
+    "blindroll": true,
+    "description": "<p>When searching, a dwarf finds slanting passages, traps, shifting walls and new construction on a roll of 1–2 on 1d6.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!UqtiDaRWWOH7lt6u"
+}

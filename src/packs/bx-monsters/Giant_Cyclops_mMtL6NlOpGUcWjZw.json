@@ -1,0 +1,229 @@
+{
+  "_id": "mMtL6NlOpGUcWjZw",
+  "name": "Giant, Cyclops",
+  "type": "monster",
+  "img": "icons/svg/mystery-man.svg",
+  "sort": 0,
+  "system": {
+    "retainer": {
+      "enabled": false,
+      "loyalty": 0,
+      "wage": ""
+    },
+    "hp": {
+      "hd": "13d8",
+      "value": 58,
+      "max": 58
+    },
+    "ac": {
+      "value": 5,
+      "mod": 0
+    },
+    "aac": {
+      "value": 14,
+      "mod": 0
+    },
+    "thac0": {
+      "value": 10,
+      "bba": 9,
+      "mod": {
+        "missile": 0,
+        "melee": 0
+      }
+    },
+    "saves": {
+      "death": {
+        "value": 4
+      },
+      "wand": {
+        "value": 5
+      },
+      "paralysis": {
+        "value": 6
+      },
+      "breath": {
+        "value": 5
+      },
+      "spell": {
+        "value": 8
+      }
+    },
+    "movement": {
+      "base": 90,
+      "value": ""
+    },
+    "initiative": {
+      "value": 0,
+      "mod": 0
+    },
+    "languages": {
+      "value": []
+    },
+    "details": {
+      "biography": "<p><em>Giant</em></p><table><tr><th>Armour Class</th><td>5</td></tr><tr><th>Hit Dice</th><td>13* (G)</td></tr><tr><th>Move</th><td>90’ (30’)</td></tr><tr><th>Attacks</th><td>1 club or rock</td></tr><tr><th>Damage</th><td>3-30/3-18</td></tr><tr><th>No. Appearing</th><td>1 (1-4, E + 5,000 gp)</td></tr><tr><th>Save As</th><td>Fighter 13</td></tr><tr><th>Morale</th><td>9</td></tr><tr><th>Treasure Type</th><td>E + 5,000 gp</td></tr><tr><th>Alignment</th><td>Chaotic</td></tr><tr><th>XP</th><td>2300</td></tr></table><p>Special abilities and full description: <strong>B/X Rules Omnibus, page 81</strong>.</p>",
+      "alignment": "Chaotic",
+      "xp": 2300,
+      "specialAbilities": 1,
+      "treasure": {
+        "table": "",
+        "type": "E + 5,000 gp"
+      },
+      "appearing": {
+        "d": "1",
+        "w": "1d4"
+      },
+      "morale": 9,
+      "movement": "90’ (30’)"
+    },
+    "attacks": "1 club or rock",
+    "spells": {
+      "enabled": false
+    },
+    "config": {}
+  },
+  "prototypeToken": {
+    "name": "Giant, Cyclops",
+    "displayName": 20,
+    "actorLink": false,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "hp"
+    },
+    "lockRotation": true,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg",
+      "fit": "contain"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "sSa5hsPdidSQYcAz",
+      "name": "Club",
+      "type": "weapon",
+      "img": "systems/ose/assets/default/weapon.png",
+      "sort": 400000,
+      "flags": {},
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "ose",
+        "systemVersion": "3.7.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!mMtL6NlOpGUcWjZw.sSa5hsPdidSQYcAz",
+      "system": {
+        "description": "",
+        "quantity": {
+          "value": 1,
+          "max": 0
+        },
+        "weight": 0,
+        "cost": 0,
+        "containerId": "",
+        "save": "",
+        "equipped": false,
+        "range": {
+          "short": 0,
+          "medium": 0,
+          "long": 0
+        },
+        "pattern": "green",
+        "damage": "3d10",
+        "bonus": 0,
+        "tags": [],
+        "slow": false,
+        "missile": false,
+        "melee": true,
+        "counter": {
+          "value": 1,
+          "max": 1
+        },
+        "itemslots": 1
+      }
+    },
+    {
+      "_id": "3czhuDO8UKL4Z7gr",
+      "name": "Rock",
+      "type": "weapon",
+      "img": "systems/ose/assets/default/weapon.png",
+      "sort": 400001,
+      "flags": {},
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "ose",
+        "systemVersion": "3.7.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!mMtL6NlOpGUcWjZw.3czhuDO8UKL4Z7gr",
+      "system": {
+        "description": "Alternative attack.",
+        "quantity": {
+          "value": 1,
+          "max": 0
+        },
+        "weight": 0,
+        "cost": 0,
+        "containerId": "",
+        "save": "",
+        "equipped": false,
+        "range": {
+          "short": 0,
+          "medium": 0,
+          "long": 0
+        },
+        "pattern": "red",
+        "damage": "",
+        "bonus": 0,
+        "tags": [],
+        "slow": false,
+        "missile": false,
+        "melee": true,
+        "counter": {
+          "value": 1,
+          "max": 1
+        },
+        "itemslots": 1
+      }
+    }
+  ],
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!actors!mMtL6NlOpGUcWjZw"
+}

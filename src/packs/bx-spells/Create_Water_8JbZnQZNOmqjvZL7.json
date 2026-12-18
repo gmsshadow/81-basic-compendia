@@ -1,0 +1,38 @@
+{
+  "_id": "8JbZnQZNOmqjvZL7",
+  "name": "Create Water",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "",
+    "lvl": 4,
+    "class": "Cleric",
+    "castAs": "",
+    "duration": "Permanent",
+    "range": "Touch",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>Opens a magical spring that gives about 50 gallons, enough water for 12 people and their mounts for a day. Above 8th level, more water per extra level.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 400,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!8JbZnQZNOmqjvZL7"
+}

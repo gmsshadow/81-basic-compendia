@@ -1,0 +1,38 @@
+{
+  "_id": "YKp73xAGNvKCUT5o",
+  "name": "Read Magic",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "",
+    "lvl": 1,
+    "class": "Magic-User",
+    "castAs": "",
+    "duration": "1 turn",
+    "range": "Caster only",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>The caster can read magical writing on scrolls and in spell books. Once read this way, a scroll or book can be read again without the spell.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 100,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!YKp73xAGNvKCUT5o"
+}

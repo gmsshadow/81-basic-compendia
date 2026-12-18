@@ -1,0 +1,39 @@
+{
+  "_id": "tpoNqjwyBDGteKcZ",
+  "name": "Weapon Restriction",
+  "type": "ability",
+  "img": "systems/ose/assets/default/ability.png",
+  "system": {
+    "save": "",
+    "pattern": "white",
+    "requirements": "Dwarf",
+    "roll": "",
+    "rollType": "result",
+    "rollTarget": 0,
+    "targetFrom": "",
+    "noTableLink": false,
+    "exploration": "",
+    "blindroll": false,
+    "description": "<p>Dwarves may use small and normal-sized weapons but not long bows or two-handed swords.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!tpoNqjwyBDGteKcZ"
+}

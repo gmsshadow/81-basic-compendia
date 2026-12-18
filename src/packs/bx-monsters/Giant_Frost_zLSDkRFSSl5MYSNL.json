@@ -1,0 +1,175 @@
+{
+  "_id": "zLSDkRFSSl5MYSNL",
+  "name": "Giant, Frost",
+  "type": "monster",
+  "img": "icons/svg/mystery-man.svg",
+  "sort": 0,
+  "system": {
+    "retainer": {
+      "enabled": false,
+      "loyalty": 0,
+      "wage": ""
+    },
+    "hp": {
+      "hd": "10d8+1",
+      "value": 46,
+      "max": 46
+    },
+    "ac": {
+      "value": 4,
+      "mod": 0
+    },
+    "aac": {
+      "value": 15,
+      "mod": 0
+    },
+    "thac0": {
+      "value": 11,
+      "bba": 8,
+      "mod": {
+        "missile": 0,
+        "melee": 0
+      }
+    },
+    "saves": {
+      "death": {
+        "value": 6
+      },
+      "wand": {
+        "value": 7
+      },
+      "paralysis": {
+        "value": 8
+      },
+      "breath": {
+        "value": 8
+      },
+      "spell": {
+        "value": 10
+      }
+    },
+    "movement": {
+      "base": 120,
+      "value": ""
+    },
+    "initiative": {
+      "value": 0,
+      "mod": 0
+    },
+    "languages": {
+      "value": []
+    },
+    "details": {
+      "biography": "<p><em>Giant</em></p><table><tr><th>Armour Class</th><td>4</td></tr><tr><th>Hit Dice</th><td>10+1 (G)</td></tr><tr><th>Move</th><td>120’ (40’)</td></tr><tr><th>Attacks</th><td>1 giant weapon</td></tr><tr><th>Damage</th><td>4-24</td></tr><tr><th>No. Appearing</th><td>1-2 (1-4, E + 5,000 gp)</td></tr><tr><th>Save As</th><td>Fighter 10</td></tr><tr><th>Morale</th><td>9</td></tr><tr><th>Treasure Type</th><td>E + 5,000 gp</td></tr><tr><th>Alignment</th><td>Chaotic</td></tr><tr><th>XP</th><td>900</td></tr></table><p>Special abilities and full description: <strong>B/X Rules Omnibus, page 82</strong>.</p>",
+      "alignment": "Chaotic",
+      "xp": 900,
+      "specialAbilities": 0,
+      "treasure": {
+        "table": "",
+        "type": "E + 5,000 gp"
+      },
+      "appearing": {
+        "d": "1d2",
+        "w": "1d4"
+      },
+      "morale": 9,
+      "movement": "120’ (40’)"
+    },
+    "attacks": "1 giant weapon",
+    "spells": {
+      "enabled": false
+    },
+    "config": {}
+  },
+  "prototypeToken": {
+    "name": "Giant, Frost",
+    "displayName": 20,
+    "actorLink": false,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "hp"
+    },
+    "lockRotation": true,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg",
+      "fit": "contain"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "EtSYbjv7z2d8pqcH",
+      "name": "Giant weapon",
+      "type": "weapon",
+      "img": "systems/ose/assets/default/weapon.png",
+      "sort": 400000,
+      "flags": {},
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "ose",
+        "systemVersion": "3.7.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!zLSDkRFSSl5MYSNL.EtSYbjv7z2d8pqcH",
+      "system": {
+        "description": "",
+        "quantity": {
+          "value": 1,
+          "max": 0
+        },
+        "weight": 0,
+        "cost": 0,
+        "containerId": "",
+        "save": "",
+        "equipped": false,
+        "range": {
+          "short": 0,
+          "medium": 0,
+          "long": 0
+        },
+        "pattern": "green",
+        "damage": "4d6",
+        "bonus": 0,
+        "tags": [],
+        "slow": false,
+        "missile": false,
+        "melee": true,
+        "counter": {
+          "value": 1,
+          "max": 1
+        },
+        "itemslots": 1
+      }
+    }
+  ],
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!actors!zLSDkRFSSl5MYSNL"
+}

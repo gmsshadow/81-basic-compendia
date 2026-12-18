@@ -1,0 +1,38 @@
+{
+  "_id": "sqg6RbIAGyF3UjiT",
+  "name": "Pass-Wall",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "",
+    "lvl": 5,
+    "class": "Magic-User",
+    "castAs": "",
+    "duration": "3 turns",
+    "range": "30′",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>Opens a 5′ wide, 10′ deep passage through rock or stone that closes when the spell ends.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 500,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!sqg6RbIAGyF3UjiT"
+}

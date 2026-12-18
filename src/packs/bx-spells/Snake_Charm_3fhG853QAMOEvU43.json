@@ -1,0 +1,38 @@
+{
+  "_id": "3fhG853QAMOEvU43",
+  "name": "Snake Charm",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "",
+    "lvl": 2,
+    "class": "Cleric",
+    "castAs": "",
+    "duration": "Special",
+    "range": "60′",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>Charms 1 HD of snakes per caster level, which rise and sway harmlessly. Lasts 2–5 rounds against attacking snakes, otherwise 2–5 turns.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 200,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!3fhG853QAMOEvU43"
+}

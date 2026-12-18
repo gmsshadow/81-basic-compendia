@@ -1,0 +1,38 @@
+{
+  "_id": "550mgaJl6EFXNJpF",
+  "name": "Fire Ball",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "spell",
+    "lvl": 3,
+    "class": "Magic-User",
+    "castAs": "",
+    "duration": "Instant",
+    "range": "240′",
+    "roll": "(@casterLevel)d6",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>An exploding ball of flame fills a 40′ diameter sphere, dealing 1d6 damage per caster level; a save vs. Spells halves it.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 300,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!550mgaJl6EFXNJpF"
+}

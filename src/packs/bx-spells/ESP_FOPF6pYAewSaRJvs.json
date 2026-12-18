@@ -1,0 +1,38 @@
+{
+  "_id": "FOPF6pYAewSaRJvs",
+  "name": "ESP",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "spell",
+    "lvl": 2,
+    "class": "Magic-User",
+    "castAs": "",
+    "duration": "12 turns",
+    "range": "60′",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>The caster hears the surface thoughts of a creature they concentrate on for a turn, through up to 2′ of rock; a thin coating of lead blocks it. The subject may save vs. Spells.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 200,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!FOPF6pYAewSaRJvs"
+}

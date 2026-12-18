@@ -1,0 +1,38 @@
+{
+  "_id": "iE6cdytuHHvcffc0",
+  "name": "Teleport",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "",
+    "lvl": 5,
+    "class": "Magic-User",
+    "castAs": "",
+    "duration": "Instant",
+    "range": "10′",
+    "roll": "1d100",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>Sends the caster or one creature, with its gear, to a place anywhere on the same plane. The chance of arriving safely depends on how well the caster knows the destination; otherwise it lands high or low.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 500,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!iE6cdytuHHvcffc0"
+}

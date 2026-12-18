@@ -1,0 +1,38 @@
+{
+  "_id": "tAgpmswgtYPAFfso",
+  "name": "Quest / Remove Quest",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "spell",
+    "lvl": 5,
+    "class": "Cleric",
+    "castAs": "",
+    "duration": "Special",
+    "range": "30′",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>Commands a creature to carry out a task (save vs. Spells to refuse). Refusing or abandoning the quest brings a curse chosen by the referee until it is done. Reversed, it removes an active quest.</p><p><strong>Reversible:</strong> Remove Quest.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 500,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!tAgpmswgtYPAFfso"
+}

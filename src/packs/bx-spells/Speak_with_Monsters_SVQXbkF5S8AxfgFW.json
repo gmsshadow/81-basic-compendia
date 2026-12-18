@@ -1,0 +1,38 @@
+{
+  "_id": "SVQXbkF5S8AxfgFW",
+  "name": "Speak with Monsters",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "",
+    "lvl": 6,
+    "class": "Cleric",
+    "castAs": "",
+    "duration": "3d4 turns",
+    "range": "Caster only",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>The caster can talk with any creature that has a language, and they will usually listen.</p><p><em>For NPCs above 14th level only.</em></p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 600,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!SVQXbkF5S8AxfgFW"
+}

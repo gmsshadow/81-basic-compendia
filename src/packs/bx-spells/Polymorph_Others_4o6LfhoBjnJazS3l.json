@@ -1,0 +1,38 @@
+{
+  "_id": "4o6LfhoBjnJazS3l",
+  "name": "Polymorph Others",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "spell",
+    "lvl": 4,
+    "class": "Magic-User",
+    "castAs": "",
+    "duration": "Special",
+    "range": "60′",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>Changes a creature into another kind of creature, with its new form's abilities but not its mind; HD cannot exceed twice the original. An unwilling target saves vs. Spells.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 400,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!4o6LfhoBjnJazS3l"
+}

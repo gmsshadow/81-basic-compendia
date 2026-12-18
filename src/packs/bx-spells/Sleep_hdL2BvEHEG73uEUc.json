@@ -1,0 +1,38 @@
+{
+  "_id": "hdL2BvEHEG73uEUc",
+  "name": "Sleep",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "",
+    "lvl": 1,
+    "class": "Magic-User",
+    "castAs": "",
+    "duration": "4d4 turns",
+    "range": "240′",
+    "roll": "2d8",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>Puts 2d8 HD of creatures (none above 4+1 HD) in a 40′ square to sleep, with no save. Undead and very large creatures are unaffected. Sleepers can be slain with a single blow.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 100,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!hdL2BvEHEG73uEUc"
+}

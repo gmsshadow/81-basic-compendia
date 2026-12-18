@@ -1,0 +1,175 @@
+{
+  "_id": "Mk5jJze38WYoq2hL",
+  "name": "Crocodile, Giant",
+  "type": "monster",
+  "img": "icons/svg/mystery-man.svg",
+  "sort": 0,
+  "system": {
+    "retainer": {
+      "enabled": false,
+      "loyalty": 0,
+      "wage": ""
+    },
+    "hp": {
+      "hd": "15d8",
+      "value": 67,
+      "max": 67
+    },
+    "ac": {
+      "value": 1,
+      "mod": 0
+    },
+    "aac": {
+      "value": 18,
+      "mod": 0
+    },
+    "thac0": {
+      "value": 9,
+      "bba": 10,
+      "mod": {
+        "missile": 0,
+        "melee": 0
+      }
+    },
+    "saves": {
+      "death": {
+        "value": 8
+      },
+      "wand": {
+        "value": 9
+      },
+      "paralysis": {
+        "value": 10
+      },
+      "breath": {
+        "value": 10
+      },
+      "spell": {
+        "value": 12
+      }
+    },
+    "movement": {
+      "base": 90,
+      "value": ""
+    },
+    "initiative": {
+      "value": 0,
+      "mod": 0
+    },
+    "languages": {
+      "value": []
+    },
+    "details": {
+      "biography": "<p><em>Prehistoric Animal</em></p><table><tr><th>Armour Class</th><td>1</td></tr><tr><th>Hit Dice</th><td>15 (G)</td></tr><tr><th>Move</th><td>90’ (30’) / 90’ (30’) swimming</td></tr><tr><th>Attacks</th><td>1 bite</td></tr><tr><th>Damage</th><td>3-24</td></tr><tr><th>No. Appearing</th><td>0 (1-3)</td></tr><tr><th>Save As</th><td>Fighter 8</td></tr><tr><th>Morale</th><td>9</td></tr><tr><th>Treasure Type</th><td>Nil</td></tr><tr><th>Alignment</th><td>Neutral</td></tr><tr><th>XP</th><td>1350</td></tr></table><p>Special abilities and full description: <strong>B/X Rules Omnibus, page 70</strong>.</p>",
+      "alignment": "Neutral",
+      "xp": 1350,
+      "specialAbilities": 0,
+      "treasure": {
+        "table": "",
+        "type": ""
+      },
+      "appearing": {
+        "d": "",
+        "w": "1d3"
+      },
+      "morale": 9,
+      "movement": "90’ (30’) / 90’ (30’) swimming"
+    },
+    "attacks": "1 bite",
+    "spells": {
+      "enabled": false
+    },
+    "config": {}
+  },
+  "prototypeToken": {
+    "name": "Crocodile, Giant",
+    "displayName": 20,
+    "actorLink": false,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "hp"
+    },
+    "lockRotation": true,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg",
+      "fit": "contain"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "PlzVZ7sFTJ2l5MI2",
+      "name": "Bite",
+      "type": "weapon",
+      "img": "systems/ose/assets/default/weapon.png",
+      "sort": 400000,
+      "flags": {},
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "ose",
+        "systemVersion": "3.7.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!Mk5jJze38WYoq2hL.PlzVZ7sFTJ2l5MI2",
+      "system": {
+        "description": "",
+        "quantity": {
+          "value": 1,
+          "max": 0
+        },
+        "weight": 0,
+        "cost": 0,
+        "containerId": "",
+        "save": "",
+        "equipped": false,
+        "range": {
+          "short": 0,
+          "medium": 0,
+          "long": 0
+        },
+        "pattern": "green",
+        "damage": "3d8",
+        "bonus": 0,
+        "tags": [],
+        "slow": false,
+        "missile": false,
+        "melee": true,
+        "counter": {
+          "value": 1,
+          "max": 1
+        },
+        "itemslots": 1
+      }
+    }
+  ],
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!actors!Mk5jJze38WYoq2hL"
+}

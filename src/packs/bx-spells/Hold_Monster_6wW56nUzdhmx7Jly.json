@@ -1,0 +1,38 @@
+{
+  "_id": "6wW56nUzdhmx7Jly",
+  "name": "Hold Monster",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "spell",
+    "lvl": 5,
+    "class": "Magic-User",
+    "castAs": "",
+    "duration": "6 turns + 1/level",
+    "range": "120′",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>As Hold Person, but works on any living creature: up to 4 targets, or one at −2 to its save vs. Spells.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 500,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!6wW56nUzdhmx7Jly"
+}

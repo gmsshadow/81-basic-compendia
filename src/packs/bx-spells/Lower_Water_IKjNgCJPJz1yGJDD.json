@@ -1,0 +1,38 @@
+{
+  "_id": "IKjNgCJPJz1yGJDD",
+  "name": "Lower Water",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "",
+    "lvl": 6,
+    "class": "Magic-User",
+    "castAs": "",
+    "duration": "10 turns",
+    "range": "240′",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>Halves the depth of a body of water over a large area, and can stop a ship in its tracks.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 600,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!IKjNgCJPJz1yGJDD"
+}

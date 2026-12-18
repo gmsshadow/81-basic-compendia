@@ -1,0 +1,38 @@
+{
+  "_id": "PdTNPn66ZgA3mbGp",
+  "name": "Conjure Elemental",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "",
+    "lvl": 5,
+    "class": "Magic-User",
+    "castAs": "",
+    "duration": "Indefinite",
+    "range": "240′",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>Summons a 16 HD elemental of the caster's choice (one of each kind per day). It obeys while the caster concentrates; if control is lost it attacks the caster.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 500,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!PdTNPn66ZgA3mbGp"
+}

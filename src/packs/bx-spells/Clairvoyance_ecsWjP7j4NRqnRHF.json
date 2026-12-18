@@ -1,0 +1,38 @@
+{
+  "_id": "ecsWjP7j4NRqnRHF",
+  "name": "Clairvoyance",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "",
+    "lvl": 3,
+    "class": "Magic-User",
+    "castAs": "",
+    "duration": "12 turns",
+    "range": "60′",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>The caster sees through the eyes of one creature in range, chosen each turn; 2′ of rock or a lead coating blocks it.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 300,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!ecsWjP7j4NRqnRHF"
+}

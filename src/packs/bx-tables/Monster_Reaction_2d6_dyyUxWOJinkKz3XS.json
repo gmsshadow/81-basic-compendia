@@ -1,0 +1,164 @@
+{
+  "_id": "dyyUxWOJinkKz3XS",
+  "name": "Monster Reaction (2d6)",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "Adjust by the Charisma of the character who speaks for the party.",
+  "formula": "2d6",
+  "replacement": true,
+  "displayRoll": true,
+  "sort": 0,
+  "results": [
+    {
+      "_id": "ZtLfDTaMFmBmn2zI",
+      "type": "text",
+      "name": "Immediate attack",
+      "img": "icons/svg/d20-black.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "ose",
+        "systemVersion": "3.7.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "documentUuid": null,
+      "_key": "!tables.results!dyyUxWOJinkKz3XS.ZtLfDTaMFmBmn2zI"
+    },
+    {
+      "_id": "3TDVneBd0dYiO9iR",
+      "type": "text",
+      "name": "Hostile, possible attack",
+      "img": "icons/svg/d20-black.svg",
+      "description": "",
+      "weight": 3,
+      "range": [
+        3,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "ose",
+        "systemVersion": "3.7.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "documentUuid": null,
+      "_key": "!tables.results!dyyUxWOJinkKz3XS.3TDVneBd0dYiO9iR"
+    },
+    {
+      "_id": "hfjnPy6RiqxvQm1C",
+      "type": "text",
+      "name": "Uncertain, monster confused",
+      "img": "icons/svg/d20-black.svg",
+      "description": "",
+      "weight": 3,
+      "range": [
+        6,
+        8
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "ose",
+        "systemVersion": "3.7.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "documentUuid": null,
+      "_key": "!tables.results!dyyUxWOJinkKz3XS.hfjnPy6RiqxvQm1C"
+    },
+    {
+      "_id": "1n2s6sJn7xiqVZwr",
+      "type": "text",
+      "name": "No attack, monster leaves or considers offers",
+      "img": "icons/svg/d20-black.svg",
+      "description": "",
+      "weight": 3,
+      "range": [
+        9,
+        11
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "ose",
+        "systemVersion": "3.7.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "documentUuid": null,
+      "_key": "!tables.results!dyyUxWOJinkKz3XS.1n2s6sJn7xiqVZwr"
+    },
+    {
+      "_id": "K5GyHKTpkbIrg0Jz",
+      "type": "text",
+      "name": "Enthusiastic friendship",
+      "img": "icons/svg/d20-black.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "ose",
+        "systemVersion": "3.7.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "documentUuid": null,
+      "_key": "!tables.results!dyyUxWOJinkKz3XS.K5GyHKTpkbIrg0Jz"
+    }
+  ],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!tables!dyyUxWOJinkKz3XS"
+}

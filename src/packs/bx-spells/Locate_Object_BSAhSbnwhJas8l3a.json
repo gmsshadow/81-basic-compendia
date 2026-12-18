@@ -1,0 +1,38 @@
+{
+  "_id": "BSAhSbnwhJas8l3a",
+  "name": "Locate Object",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "",
+    "lvl": 3,
+    "class": "Cleric",
+    "castAs": "",
+    "duration": "6 turns",
+    "range": "120′",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>The caster senses the direction of a known kind of object, or the nearest such object if several are in range.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 300,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!BSAhSbnwhJas8l3a"
+}

@@ -1,0 +1,39 @@
+{
+  "_id": "rgDgRoIkyqWPfQcp",
+  "name": "Weapon Restriction",
+  "type": "ability",
+  "img": "systems/ose/assets/default/ability.png",
+  "system": {
+    "save": "",
+    "pattern": "white",
+    "requirements": "Cleric",
+    "roll": "",
+    "rollType": "result",
+    "rollTarget": 0,
+    "targetFrom": "",
+    "noTableLink": false,
+    "exploration": "",
+    "blindroll": false,
+    "description": "<p>Clerics may not use edged or pointed weapons (including arrows). Club, flail, mace, sling, staff and war hammer are allowed.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!rgDgRoIkyqWPfQcp"
+}

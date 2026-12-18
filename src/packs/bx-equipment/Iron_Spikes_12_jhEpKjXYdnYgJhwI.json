@@ -1,0 +1,39 @@
+{
+  "_id": "jhEpKjXYdnYgJhwI",
+  "name": "Iron Spikes (12)",
+  "type": "item",
+  "img": "systems/ose/assets/default/item.png",
+  "system": {
+    "treasure": false,
+    "description": "",
+    "tags": [],
+    "equipped": false,
+    "cost": 1,
+    "containerId": "",
+    "quantity": {
+      "value": 12,
+      "max": 0
+    },
+    "weight": 0,
+    "itemslots": 1
+  },
+  "effects": [],
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!jhEpKjXYdnYgJhwI"
+}

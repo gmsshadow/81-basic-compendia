@@ -1,0 +1,38 @@
+{
+  "_id": "m7XO5KVePNFtz73C",
+  "name": "Wall of Ice",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "",
+    "lvl": 4,
+    "class": "Magic-User",
+    "castAs": "",
+    "duration": "12 turns",
+    "range": "120′",
+    "roll": "1d6",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>Creates a wall of ice up to 1,200 square feet. Creatures under 4 HD cannot break through; others take 1d6 (double for fire creatures) breaking through.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 400,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!m7XO5KVePNFtz73C"
+}

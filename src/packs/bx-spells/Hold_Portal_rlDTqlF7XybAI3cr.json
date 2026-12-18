@@ -1,0 +1,38 @@
+{
+  "_id": "rlDTqlF7XybAI3cr",
+  "name": "Hold Portal",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "",
+    "lvl": 1,
+    "class": "Magic-User",
+    "castAs": "",
+    "duration": "2d6 turns",
+    "range": "10′",
+    "roll": "2d6",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>Magically holds a door, gate or similar portal shut. Knock opens it; creatures of 3 HD more than the caster can break it.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 100,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!rlDTqlF7XybAI3cr"
+}

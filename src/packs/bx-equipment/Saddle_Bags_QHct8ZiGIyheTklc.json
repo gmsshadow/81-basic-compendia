@@ -1,0 +1,38 @@
+{
+  "_id": "QHct8ZiGIyheTklc",
+  "name": "Saddle Bags",
+  "type": "container",
+  "img": "systems/ose/assets/default/bag.png",
+  "system": {
+    "description": "<p>Hold 300 coins of weight.</p>",
+    "tags": [],
+    "cost": 0,
+    "containerId": "",
+    "quantity": {
+      "value": 1,
+      "max": 0
+    },
+    "weight": 0,
+    "itemslots": 1,
+    "itemIds": []
+  },
+  "effects": [],
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!QHct8ZiGIyheTklc"
+}

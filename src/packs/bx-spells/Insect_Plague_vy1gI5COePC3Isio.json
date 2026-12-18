@@ -1,0 +1,38 @@
+{
+  "_id": "vy1gI5COePC3Isio",
+  "name": "Insect Plague",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "",
+    "lvl": 5,
+    "class": "Cleric",
+    "castAs": "",
+    "duration": "1 day",
+    "range": "480′",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>Summons a 60′ diameter swarm that blocks vision, drives off creatures of 2 HD or less, and moves 20′ per round as the caster directs while concentrating. Works only outdoors.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 500,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!vy1gI5COePC3Isio"
+}

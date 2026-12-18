@@ -1,0 +1,38 @@
+{
+  "_id": "Kj75p2rLoCN69R5b",
+  "name": "Animate Dead",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "",
+    "lvl": 5,
+    "class": "Magic-User",
+    "castAs": "",
+    "duration": "Indefinite",
+    "range": "60′",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>Raises skeletons and zombies from bodies or bones, 1 HD of undead per caster level, which obey the caster until destroyed or dispelled.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 500,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!Kj75p2rLoCN69R5b"
+}

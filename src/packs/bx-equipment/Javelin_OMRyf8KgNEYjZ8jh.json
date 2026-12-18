@@ -1,0 +1,54 @@
+{
+  "_id": "OMRyf8KgNEYjZ8jh",
+  "name": "Javelin",
+  "type": "weapon",
+  "img": "systems/ose/assets/default/weapon.png",
+  "system": {
+    "damage": "1d4",
+    "description": "<p>Light throwing spear.</p>",
+    "tags": [],
+    "equipped": false,
+    "save": "",
+    "range": {
+      "short": 30,
+      "medium": 60,
+      "long": 90
+    },
+    "bonus": 0,
+    "pattern": "transparent",
+    "missile": true,
+    "melee": true,
+    "slow": false,
+    "counter": {
+      "value": 0,
+      "max": 0
+    },
+    "cost": 1,
+    "containerId": "",
+    "quantity": {
+      "value": 1,
+      "max": 0
+    },
+    "weight": 10,
+    "itemslots": 1
+  },
+  "effects": [],
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!OMRyf8KgNEYjZ8jh"
+}

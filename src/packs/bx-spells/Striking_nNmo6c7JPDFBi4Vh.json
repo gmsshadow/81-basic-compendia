@@ -1,0 +1,38 @@
+{
+  "_id": "nNmo6c7JPDFBi4Vh",
+  "name": "Striking",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "",
+    "lvl": 3,
+    "class": "Cleric",
+    "castAs": "",
+    "duration": "1 turn",
+    "range": "30′",
+    "roll": "1d6",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>One weapon deals an extra 1d6 damage per hit and counts as magical, so it can harm creatures hit only by magic weapons.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 300,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!nNmo6c7JPDFBi4Vh"
+}

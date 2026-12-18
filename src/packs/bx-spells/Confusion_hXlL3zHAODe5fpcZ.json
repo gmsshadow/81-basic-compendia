@@ -1,0 +1,38 @@
+{
+  "_id": "hXlL3zHAODe5fpcZ",
+  "name": "Confusion",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "spell",
+    "lvl": 4,
+    "class": "Magic-User",
+    "castAs": "",
+    "duration": "12 rounds",
+    "range": "120′",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>Confuses 3d6 creatures in a 30′ area. Those of 2+1 HD or more save vs. Spells each round. Each round a confused creature rolls 2d6: 2–5 attacks the caster's party, 6–8 does nothing, 9–12 attacks its own side.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 400,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!hXlL3zHAODe5fpcZ"
+}

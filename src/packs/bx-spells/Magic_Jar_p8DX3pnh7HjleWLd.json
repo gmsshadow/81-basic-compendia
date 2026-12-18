@@ -1,0 +1,38 @@
+{
+  "_id": "p8DX3pnh7HjleWLd",
+  "name": "Magic Jar",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "spell",
+    "lvl": 5,
+    "class": "Magic-User",
+    "castAs": "",
+    "duration": "Special",
+    "range": "30′",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>The caster moves their life force into a gem or jar, then may try to possess a body within 120′ (save vs. Spells to resist). If the jar is destroyed while the caster is in it, they die.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 500,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!p8DX3pnh7HjleWLd"
+}

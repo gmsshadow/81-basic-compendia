@@ -1,0 +1,39 @@
+{
+  "_id": "BozMX9dhJRo5Cqvg",
+  "name": "Read Magic-User Scrolls",
+  "type": "ability",
+  "img": "systems/ose/assets/default/ability.png",
+  "system": {
+    "save": "",
+    "pattern": "white",
+    "requirements": "Thief",
+    "roll": "1d100",
+    "rollType": "below",
+    "rollTarget": 10,
+    "targetFrom": "",
+    "noTableLink": false,
+    "exploration": "",
+    "blindroll": false,
+    "description": "<p>From 10th level a thief can cast spells from magic-user or elf scrolls, with a 10% chance of the spell backfiring.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!BozMX9dhJRo5Cqvg"
+}

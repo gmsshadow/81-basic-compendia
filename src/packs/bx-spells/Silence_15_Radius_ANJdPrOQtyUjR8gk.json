@@ -1,0 +1,38 @@
+{
+  "_id": "ANJdPrOQtyUjR8gk",
+  "name": "Silence 15′ Radius",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "spell",
+    "lvl": 2,
+    "class": "Cleric",
+    "castAs": "",
+    "duration": "12 turns",
+    "range": "180′",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>No sound can be made or heard in a 30′ diameter sphere, cast on a point or on a creature (who may save vs. Spells to avoid it). Spellcasting in the area is impossible.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 200,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!ANJdPrOQtyUjR8gk"
+}

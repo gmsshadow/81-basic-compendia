@@ -1,0 +1,38 @@
+{
+  "_id": "AXylijdtXfTfW5pk",
+  "name": "Delayed Blast Fire Ball",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "spell",
+    "lvl": 7,
+    "class": "Magic-User",
+    "castAs": "",
+    "duration": "1–10 rounds",
+    "range": "240′",
+    "roll": "(@casterLevel)d6",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>As Fire Ball, but the caster chooses how many rounds pass before it explodes.</p><p><em>For NPCs above 14th level only.</em></p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 700,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!AXylijdtXfTfW5pk"
+}

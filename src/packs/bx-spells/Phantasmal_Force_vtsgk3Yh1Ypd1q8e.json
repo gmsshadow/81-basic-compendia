@@ -1,0 +1,38 @@
+{
+  "_id": "vtsgk3Yh1Ypd1q8e",
+  "name": "Phantasmal Force",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "",
+    "lvl": 2,
+    "class": "Magic-User",
+    "castAs": "",
+    "duration": "Concentration",
+    "range": "240′",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>Creates a visual illusion up to 20′ square. An illusory monster or attack can fight and cause damage, but anyone who touches it or disbelieves it sees through it, and the damage is not real.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 200,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!vtsgk3Yh1Ypd1q8e"
+}

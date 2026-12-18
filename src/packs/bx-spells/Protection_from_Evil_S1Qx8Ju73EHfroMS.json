@@ -1,0 +1,38 @@
+{
+  "_id": "S1Qx8Ju73EHfroMS",
+  "name": "Protection from Evil",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "",
+    "lvl": 1,
+    "class": "Cleric",
+    "castAs": "",
+    "duration": "12 turns",
+    "range": "Caster only",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>Enchanted or evil attackers suffer −1 to hit the caster, and the caster gains +1 to saves against their attacks. Enchanted monsters that need to touch cannot do so in melee unless the caster attacks them.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 100,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!S1Qx8Ju73EHfroMS"
+}

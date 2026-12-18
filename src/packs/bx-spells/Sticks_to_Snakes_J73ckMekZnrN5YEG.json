@@ -1,0 +1,38 @@
+{
+  "_id": "J73ckMekZnrN5YEG",
+  "name": "Sticks to Snakes",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "",
+    "lvl": 4,
+    "class": "Cleric",
+    "castAs": "",
+    "duration": "6 turns",
+    "range": "120′",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>Turns up to 16 sticks into snakes (AC 6, HD 1, bite 1d4, 50% poisonous) that obey the caster and change back when the spell ends.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 400,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!J73ckMekZnrN5YEG"
+}

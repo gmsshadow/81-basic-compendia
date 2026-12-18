@@ -1,0 +1,38 @@
+{
+  "_id": "Kghh9nTwSaWK1giZ",
+  "name": "Reverse Gravity",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "",
+    "lvl": 7,
+    "class": "Magic-User",
+    "castAs": "",
+    "duration": "1 round",
+    "range": "90′",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>Gravity reverses in a 30′ cube; creatures fall upward and may be hurt by the fall.</p><p><em>For NPCs above 14th level only.</em></p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 700,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!Kghh9nTwSaWK1giZ"
+}

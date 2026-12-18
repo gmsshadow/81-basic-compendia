@@ -1,0 +1,54 @@
+{
+  "_id": "LxbT94HAu5WboFSd",
+  "name": "Lance",
+  "type": "weapon",
+  "img": "systems/ose/assets/default/weapon.png",
+  "system": {
+    "damage": "1d6",
+    "description": "<p>Mounted on open ground, a charge from over 20 yards deals double damage on a hit; otherwise used as a spear.</p>",
+    "tags": [],
+    "equipped": false,
+    "save": "",
+    "range": {
+      "short": 0,
+      "medium": 0,
+      "long": 0
+    },
+    "bonus": 0,
+    "pattern": "transparent",
+    "missile": false,
+    "melee": true,
+    "slow": false,
+    "counter": {
+      "value": 0,
+      "max": 0
+    },
+    "cost": 5,
+    "containerId": "",
+    "quantity": {
+      "value": 1,
+      "max": 0
+    },
+    "weight": 0,
+    "itemslots": 1
+  },
+  "effects": [],
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!LxbT94HAu5WboFSd"
+}

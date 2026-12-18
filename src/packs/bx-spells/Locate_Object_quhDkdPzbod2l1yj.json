@@ -1,0 +1,38 @@
+{
+  "_id": "quhDkdPzbod2l1yj",
+  "name": "Locate Object",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "",
+    "lvl": 2,
+    "class": "Magic-User",
+    "castAs": "",
+    "duration": "2 turns",
+    "range": "60′ + 10′/level",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>The caster senses the direction of a known kind of object, or a specific object they know well.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 200,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!quhDkdPzbod2l1yj"
+}

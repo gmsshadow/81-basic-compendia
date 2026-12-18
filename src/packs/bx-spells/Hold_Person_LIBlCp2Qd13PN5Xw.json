@@ -1,0 +1,38 @@
+{
+  "_id": "LIBlCp2Qd13PN5Xw",
+  "name": "Hold Person",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "spell",
+    "lvl": 3,
+    "class": "Magic-User",
+    "castAs": "",
+    "duration": "1 turn/level",
+    "range": "120′",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>As the clerical spell: paralyses up to 4 humanoids, or one target at −2 to its save vs. Spells.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 300,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!LIBlCp2Qd13PN5Xw"
+}

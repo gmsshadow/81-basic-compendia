@@ -1,0 +1,38 @@
+{
+  "_id": "GIehERvxoK0SDXf8",
+  "name": "Remove Curse / Curse",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "",
+    "lvl": 4,
+    "class": "Magic-User",
+    "castAs": "",
+    "duration": "Permanent",
+    "range": "Touch",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>As the clerical spell: removes a curse, or reversed, lays one (save vs. Spells).</p><p><strong>Reversible:</strong> Curse.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 400,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!GIehERvxoK0SDXf8"
+}

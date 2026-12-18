@@ -1,0 +1,38 @@
+{
+  "_id": "i2wetUseo2heeDGq",
+  "name": "Polymorph Self",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "",
+    "lvl": 4,
+    "class": "Magic-User",
+    "castAs": "",
+    "duration": "6 turns + 1/level",
+    "range": "Caster only",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>The caster takes the shape of another creature of no more HD than their level, gaining its physical abilities but keeping their own hit points, saves and attack rolls. They cannot cast spells in the new form.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 400,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!i2wetUseo2heeDGq"
+}

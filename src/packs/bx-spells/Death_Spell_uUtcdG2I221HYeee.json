@@ -1,0 +1,38 @@
+{
+  "_id": "uUtcdG2I221HYeee",
+  "name": "Death Spell",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "death",
+    "lvl": 6,
+    "class": "Magic-User",
+    "castAs": "",
+    "duration": "1 round",
+    "range": "240′",
+    "roll": "4d8",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>Kills 4d8 HD of creatures of 7 HD or less in a 60′ cube; each may save vs. Death Ray. Undead and creatures of 8+ HD are unaffected.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 600,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!uUtcdG2I221HYeee"
+}

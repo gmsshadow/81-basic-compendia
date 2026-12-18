@@ -1,0 +1,331 @@
+{
+  "_id": "5Y5DijqB1MCePjkJ",
+  "name": "Dwarf",
+  "type": "class",
+  "img": "icons/sundries/books/book-embossed-gold-red.webp",
+  "system": {
+    "key": "dwarf",
+    "description": "<p>Stout demi-human warriors, resistant to magic, with infravision and a knack for spotting stonework tricks.</p><p><strong>Prime requisite:</strong> STR<br><strong>Requirements:</strong> CON 9<br><strong>Hit dice:</strong> 1d8<br><strong>Maximum level:</strong> 12<br><strong>Armour:</strong> Any armour and shields<br><strong>Weapons:</strong> Any small or normal-sized weapon; not long bows or two-handed swords<br><strong>Languages:</strong> Common, Dwarvish, Alignment language, Gnomish, Kobold, Goblin</p>",
+    "requirements": {
+      "str": {
+        "min": null,
+        "max": null
+      },
+      "int": {
+        "min": null,
+        "max": null
+      },
+      "wis": {
+        "min": null,
+        "max": null
+      },
+      "dex": {
+        "min": null,
+        "max": null
+      },
+      "con": {
+        "min": 9,
+        "max": null
+      },
+      "cha": {
+        "min": null,
+        "max": null
+      }
+    },
+    "requirementsText": "",
+    "primeReqs": [
+      {
+        "ability": "str",
+        "minScore": 3,
+        "percentage": -20,
+        "concatLogic": "and",
+        "group": ""
+      },
+      {
+        "ability": "str",
+        "minScore": 6,
+        "percentage": -10,
+        "concatLogic": "and",
+        "group": ""
+      },
+      {
+        "ability": "str",
+        "minScore": 9,
+        "percentage": 0,
+        "concatLogic": "and",
+        "group": ""
+      },
+      {
+        "ability": "str",
+        "minScore": 13,
+        "percentage": 5,
+        "concatLogic": "and",
+        "group": ""
+      },
+      {
+        "ability": "str",
+        "minScore": 16,
+        "percentage": 10,
+        "concatLogic": "and",
+        "group": ""
+      }
+    ],
+    "maxLevel": 12,
+    "hitDie": "1d8",
+    "advancedHitDie": "",
+    "spellList": "",
+    "maxSpellLevel": 1,
+    "languages": [
+      "Common",
+      "Dwarvish",
+      "Alignment language",
+      "Gnomish",
+      "Kobold",
+      "Goblin"
+    ],
+    "titles": [
+      "Dwarven Veteran",
+      "Dwarven Warrior",
+      "Dwarven Swordmaster",
+      "Dwarven Hero",
+      "Dwarven Swashbuckler",
+      "Dwarven Myrmidon",
+      "Dwarven Champion",
+      "Dwarven Superhero",
+      "Dwarven Lord/Lady",
+      "Dwarven Lord/Lady",
+      "Dwarven Lord/Lady",
+      "Dwarven Lord/Lady"
+    ],
+    "levels": [
+      {
+        "xp": 0,
+        "hd": "1d8",
+        "hdcon": true,
+        "thac0": 19,
+        "bba": 0,
+        "saves": {
+          "death": 8,
+          "wand": 9,
+          "paralysis": 10,
+          "breath": 13,
+          "spell": 12
+        },
+        "spellSlots": {}
+      },
+      {
+        "xp": 2200,
+        "hd": "2d8",
+        "hdcon": true,
+        "thac0": 19,
+        "bba": 0,
+        "saves": {
+          "death": 8,
+          "wand": 9,
+          "paralysis": 10,
+          "breath": 13,
+          "spell": 12
+        },
+        "spellSlots": {}
+      },
+      {
+        "xp": 4400,
+        "hd": "3d8",
+        "hdcon": true,
+        "thac0": 19,
+        "bba": 0,
+        "saves": {
+          "death": 8,
+          "wand": 9,
+          "paralysis": 10,
+          "breath": 13,
+          "spell": 12
+        },
+        "spellSlots": {}
+      },
+      {
+        "xp": 8800,
+        "hd": "4d8",
+        "hdcon": true,
+        "thac0": 17,
+        "bba": 2,
+        "saves": {
+          "death": 6,
+          "wand": 7,
+          "paralysis": 8,
+          "breath": 10,
+          "spell": 10
+        },
+        "spellSlots": {}
+      },
+      {
+        "xp": 17000,
+        "hd": "5d8",
+        "hdcon": true,
+        "thac0": 17,
+        "bba": 2,
+        "saves": {
+          "death": 6,
+          "wand": 7,
+          "paralysis": 8,
+          "breath": 10,
+          "spell": 10
+        },
+        "spellSlots": {}
+      },
+      {
+        "xp": 35000,
+        "hd": "6d8",
+        "hdcon": true,
+        "thac0": 17,
+        "bba": 2,
+        "saves": {
+          "death": 6,
+          "wand": 7,
+          "paralysis": 8,
+          "breath": 10,
+          "spell": 10
+        },
+        "spellSlots": {}
+      },
+      {
+        "xp": 70000,
+        "hd": "7d8",
+        "hdcon": true,
+        "thac0": 14,
+        "bba": 5,
+        "saves": {
+          "death": 4,
+          "wand": 5,
+          "paralysis": 6,
+          "breath": 7,
+          "spell": 8
+        },
+        "spellSlots": {}
+      },
+      {
+        "xp": 140000,
+        "hd": "8d8",
+        "hdcon": true,
+        "thac0": 14,
+        "bba": 5,
+        "saves": {
+          "death": 4,
+          "wand": 5,
+          "paralysis": 6,
+          "breath": 7,
+          "spell": 8
+        },
+        "spellSlots": {}
+      },
+      {
+        "xp": 270000,
+        "hd": "9d8",
+        "hdcon": true,
+        "thac0": 14,
+        "bba": 5,
+        "saves": {
+          "death": 4,
+          "wand": 5,
+          "paralysis": 6,
+          "breath": 7,
+          "spell": 8
+        },
+        "spellSlots": {}
+      },
+      {
+        "xp": 400000,
+        "hd": "9d8+3",
+        "hdcon": false,
+        "thac0": 12,
+        "bba": 7,
+        "saves": {
+          "death": 2,
+          "wand": 3,
+          "paralysis": 4,
+          "breath": 4,
+          "spell": 6
+        },
+        "spellSlots": {}
+      },
+      {
+        "xp": 530000,
+        "hd": "9d8+6",
+        "hdcon": false,
+        "thac0": 12,
+        "bba": 7,
+        "saves": {
+          "death": 2,
+          "wand": 3,
+          "paralysis": 4,
+          "breath": 4,
+          "spell": 6
+        },
+        "spellSlots": {}
+      },
+      {
+        "xp": 660000,
+        "hd": "9d8+9",
+        "hdcon": false,
+        "thac0": 12,
+        "bba": 7,
+        "saves": {
+          "death": 2,
+          "wand": 3,
+          "paralysis": 4,
+          "breath": 4,
+          "spell": 6
+        },
+        "spellSlots": {}
+      }
+    ],
+    "tables": [],
+    "abilities": [
+      {
+        "uuid": "Compendium.81-basic-compendia.bx-abilities.Item.txRsObjbrevl4GZL",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.81-basic-compendia.bx-abilities.Item.UqtiDaRWWOH7lt6u",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.81-basic-compendia.bx-abilities.Item.tpoNqjwyBDGteKcZ",
+        "level": 1
+      }
+    ],
+    "armour": [
+      "leather",
+      "chain",
+      "plate",
+      "shield"
+    ],
+    "armourText": "Any armour and shields",
+    "weapons": [],
+    "weaponsText": "Any small or normal-sized weapon; not long bows or two-handed swords",
+    "stealthSkills": [],
+    "demihuman": true,
+    "level": 1,
+    "xp": 0,
+    "xpBonusOverride": null
+  },
+  "effects": [],
+  "sort": 1000,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!5Y5DijqB1MCePjkJ"
+}

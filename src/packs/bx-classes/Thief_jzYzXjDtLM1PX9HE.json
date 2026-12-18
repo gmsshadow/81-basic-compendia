@@ -1,0 +1,568 @@
+{
+  "_id": "jzYzXjDtLM1PX9HE",
+  "name": "Thief",
+  "type": "class",
+  "img": "icons/sundries/books/book-embossed-gold-red.webp",
+  "system": {
+    "key": "thief",
+    "description": "<p>Humans skilled in stealth, locks and traps, who can back-stab unwary foes and later read languages and scrolls.</p><p><strong>Prime requisite:</strong> DEX<br><strong>Requirements:</strong> None<br><strong>Hit dice:</strong> 1d4<br><strong>Maximum level:</strong> 14<br><strong>Armour:</strong> Leather armour only; no shields<br><strong>Weapons:</strong> Any weapon<br><strong>Languages:</strong> Common, Alignment language</p>",
+    "requirements": {
+      "str": {
+        "min": null,
+        "max": null
+      },
+      "int": {
+        "min": null,
+        "max": null
+      },
+      "wis": {
+        "min": null,
+        "max": null
+      },
+      "dex": {
+        "min": null,
+        "max": null
+      },
+      "con": {
+        "min": null,
+        "max": null
+      },
+      "cha": {
+        "min": null,
+        "max": null
+      }
+    },
+    "requirementsText": "",
+    "primeReqs": [
+      {
+        "ability": "dex",
+        "minScore": 3,
+        "percentage": -20,
+        "concatLogic": "and",
+        "group": ""
+      },
+      {
+        "ability": "dex",
+        "minScore": 6,
+        "percentage": -10,
+        "concatLogic": "and",
+        "group": ""
+      },
+      {
+        "ability": "dex",
+        "minScore": 9,
+        "percentage": 0,
+        "concatLogic": "and",
+        "group": ""
+      },
+      {
+        "ability": "dex",
+        "minScore": 13,
+        "percentage": 5,
+        "concatLogic": "and",
+        "group": ""
+      },
+      {
+        "ability": "dex",
+        "minScore": 16,
+        "percentage": 10,
+        "concatLogic": "and",
+        "group": ""
+      }
+    ],
+    "maxLevel": 14,
+    "hitDie": "1d4",
+    "advancedHitDie": "",
+    "spellList": "",
+    "maxSpellLevel": 1,
+    "languages": [
+      "Common",
+      "Alignment language"
+    ],
+    "titles": [
+      "Apprentice",
+      "Footpad",
+      "Robber",
+      "Burglar",
+      "Cutpurse",
+      "Sharper",
+      "Pilferer",
+      "Thief",
+      "Master Thief",
+      "Master Thief",
+      "Master Thief",
+      "Master Thief",
+      "Master Thief",
+      "Master Thief"
+    ],
+    "levels": [
+      {
+        "xp": 0,
+        "hd": "1d4",
+        "hdcon": true,
+        "thac0": 19,
+        "bba": 0,
+        "saves": {
+          "death": 13,
+          "wand": 14,
+          "paralysis": 13,
+          "breath": 16,
+          "spell": 15
+        },
+        "spellSlots": {}
+      },
+      {
+        "xp": 1200,
+        "hd": "2d4",
+        "hdcon": true,
+        "thac0": 19,
+        "bba": 0,
+        "saves": {
+          "death": 13,
+          "wand": 14,
+          "paralysis": 13,
+          "breath": 16,
+          "spell": 15
+        },
+        "spellSlots": {}
+      },
+      {
+        "xp": 2400,
+        "hd": "3d4",
+        "hdcon": true,
+        "thac0": 19,
+        "bba": 0,
+        "saves": {
+          "death": 13,
+          "wand": 14,
+          "paralysis": 13,
+          "breath": 16,
+          "spell": 15
+        },
+        "spellSlots": {}
+      },
+      {
+        "xp": 4800,
+        "hd": "4d4",
+        "hdcon": true,
+        "thac0": 19,
+        "bba": 0,
+        "saves": {
+          "death": 13,
+          "wand": 14,
+          "paralysis": 13,
+          "breath": 16,
+          "spell": 15
+        },
+        "spellSlots": {}
+      },
+      {
+        "xp": 10000,
+        "hd": "5d4",
+        "hdcon": true,
+        "thac0": 17,
+        "bba": 2,
+        "saves": {
+          "death": 12,
+          "wand": 13,
+          "paralysis": 11,
+          "breath": 14,
+          "spell": 13
+        },
+        "spellSlots": {}
+      },
+      {
+        "xp": 20000,
+        "hd": "6d4",
+        "hdcon": true,
+        "thac0": 17,
+        "bba": 2,
+        "saves": {
+          "death": 12,
+          "wand": 13,
+          "paralysis": 11,
+          "breath": 14,
+          "spell": 13
+        },
+        "spellSlots": {}
+      },
+      {
+        "xp": 40000,
+        "hd": "7d4",
+        "hdcon": true,
+        "thac0": 17,
+        "bba": 2,
+        "saves": {
+          "death": 12,
+          "wand": 13,
+          "paralysis": 11,
+          "breath": 14,
+          "spell": 13
+        },
+        "spellSlots": {}
+      },
+      {
+        "xp": 80000,
+        "hd": "8d4",
+        "hdcon": true,
+        "thac0": 17,
+        "bba": 2,
+        "saves": {
+          "death": 12,
+          "wand": 13,
+          "paralysis": 11,
+          "breath": 14,
+          "spell": 13
+        },
+        "spellSlots": {}
+      },
+      {
+        "xp": 160000,
+        "hd": "9d4",
+        "hdcon": true,
+        "thac0": 14,
+        "bba": 5,
+        "saves": {
+          "death": 10,
+          "wand": 11,
+          "paralysis": 9,
+          "breath": 12,
+          "spell": 10
+        },
+        "spellSlots": {}
+      },
+      {
+        "xp": 280000,
+        "hd": "9d4+2",
+        "hdcon": false,
+        "thac0": 14,
+        "bba": 5,
+        "saves": {
+          "death": 10,
+          "wand": 11,
+          "paralysis": 9,
+          "breath": 12,
+          "spell": 10
+        },
+        "spellSlots": {}
+      },
+      {
+        "xp": 400000,
+        "hd": "9d4+4",
+        "hdcon": false,
+        "thac0": 14,
+        "bba": 5,
+        "saves": {
+          "death": 10,
+          "wand": 11,
+          "paralysis": 9,
+          "breath": 12,
+          "spell": 10
+        },
+        "spellSlots": {}
+      },
+      {
+        "xp": 520000,
+        "hd": "9d4+6",
+        "hdcon": false,
+        "thac0": 14,
+        "bba": 5,
+        "saves": {
+          "death": 10,
+          "wand": 11,
+          "paralysis": 9,
+          "breath": 12,
+          "spell": 10
+        },
+        "spellSlots": {}
+      },
+      {
+        "xp": 640000,
+        "hd": "9d4+8",
+        "hdcon": false,
+        "thac0": 12,
+        "bba": 7,
+        "saves": {
+          "death": 8,
+          "wand": 9,
+          "paralysis": 7,
+          "breath": 10,
+          "spell": 8
+        },
+        "spellSlots": {}
+      },
+      {
+        "xp": 760000,
+        "hd": "9d4+10",
+        "hdcon": false,
+        "thac0": 12,
+        "bba": 7,
+        "saves": {
+          "death": 8,
+          "wand": 9,
+          "paralysis": 7,
+          "breath": 10,
+          "spell": 8
+        },
+        "spellSlots": {}
+      }
+    ],
+    "tables": [
+      {
+        "key": "skills",
+        "label": "Thieves' Abilities",
+        "columns": [
+          {
+            "key": "ol",
+            "name": "Open Locks"
+          },
+          {
+            "key": "tr",
+            "name": "Find/Remove Traps"
+          },
+          {
+            "key": "pp",
+            "name": "Pick Pockets"
+          },
+          {
+            "key": "ms",
+            "name": "Move Silently"
+          },
+          {
+            "key": "cs",
+            "name": "Climb Sheer Surfaces"
+          },
+          {
+            "key": "hs",
+            "name": "Hide in Shadows"
+          },
+          {
+            "key": "hn",
+            "name": "Hear Noise"
+          }
+        ],
+        "legend": [
+          {
+            "value": "#",
+            "text": "Percentage chance (Hear Noise: range on 1d6)"
+          }
+        ],
+        "rows": [
+          {
+            "ol": 15,
+            "tr": 10,
+            "pp": 20,
+            "ms": 20,
+            "cs": 87,
+            "hs": 10,
+            "hn": "1-2"
+          },
+          {
+            "ol": 20,
+            "tr": 15,
+            "pp": 25,
+            "ms": 25,
+            "cs": 88,
+            "hs": 15,
+            "hn": "1-2"
+          },
+          {
+            "ol": 25,
+            "tr": 20,
+            "pp": 30,
+            "ms": 30,
+            "cs": 89,
+            "hs": 20,
+            "hn": "1-3"
+          },
+          {
+            "ol": 30,
+            "tr": 25,
+            "pp": 35,
+            "ms": 35,
+            "cs": 90,
+            "hs": 25,
+            "hn": "1-3"
+          },
+          {
+            "ol": 35,
+            "tr": 30,
+            "pp": 40,
+            "ms": 40,
+            "cs": 91,
+            "hs": 30,
+            "hn": "1-3"
+          },
+          {
+            "ol": 45,
+            "tr": 40,
+            "pp": 45,
+            "ms": 45,
+            "cs": 92,
+            "hs": 35,
+            "hn": "1-3"
+          },
+          {
+            "ol": 55,
+            "tr": 50,
+            "pp": 55,
+            "ms": 55,
+            "cs": 93,
+            "hs": 45,
+            "hn": "1-4"
+          },
+          {
+            "ol": 65,
+            "tr": 60,
+            "pp": 65,
+            "ms": 65,
+            "cs": 94,
+            "hs": 55,
+            "hn": "1-4"
+          },
+          {
+            "ol": 75,
+            "tr": 70,
+            "pp": 75,
+            "ms": 75,
+            "cs": 95,
+            "hs": 65,
+            "hn": "1-4"
+          },
+          {
+            "ol": 85,
+            "tr": 80,
+            "pp": 85,
+            "ms": 85,
+            "cs": 96,
+            "hs": 75,
+            "hn": "1-4"
+          },
+          {
+            "ol": 95,
+            "tr": 90,
+            "pp": 95,
+            "ms": 95,
+            "cs": 97,
+            "hs": 85,
+            "hn": "1-5"
+          },
+          {
+            "ol": 96,
+            "tr": 95,
+            "pp": 105,
+            "ms": 96,
+            "cs": 98,
+            "hs": 90,
+            "hn": "1-5"
+          },
+          {
+            "ol": 97,
+            "tr": 97,
+            "pp": 115,
+            "ms": 98,
+            "cs": 99,
+            "hs": 95,
+            "hn": "1-5"
+          },
+          {
+            "ol": 99,
+            "tr": 99,
+            "pp": 125,
+            "ms": 99,
+            "cs": 99,
+            "hs": 99,
+            "hn": "1-5"
+          }
+        ]
+      }
+    ],
+    "abilities": [
+      {
+        "uuid": "Compendium.81-basic-compendia.bx-abilities.Item.SvfZ7BfmmDiHyc8d",
+        "level": 1,
+        "target": "skills.ol"
+      },
+      {
+        "uuid": "Compendium.81-basic-compendia.bx-abilities.Item.ptHcz7arkT8ccTa9",
+        "level": 1,
+        "target": "skills.tr"
+      },
+      {
+        "uuid": "Compendium.81-basic-compendia.bx-abilities.Item.zOebBGxisvDTSNvL",
+        "level": 1,
+        "target": "skills.pp"
+      },
+      {
+        "uuid": "Compendium.81-basic-compendia.bx-abilities.Item.5JagcgCoDgV69lD0",
+        "level": 1,
+        "target": "skills.ms"
+      },
+      {
+        "uuid": "Compendium.81-basic-compendia.bx-abilities.Item.QMsyGGErZhiLLYFe",
+        "level": 1,
+        "target": "skills.cs"
+      },
+      {
+        "uuid": "Compendium.81-basic-compendia.bx-abilities.Item.Ibv6qHEsMlhM9l9Q",
+        "level": 1,
+        "target": "skills.hs"
+      },
+      {
+        "uuid": "Compendium.81-basic-compendia.bx-abilities.Item.ctavBjbznb7ezt2J",
+        "level": 1,
+        "target": "skills.hn"
+      },
+      {
+        "uuid": "Compendium.81-basic-compendia.bx-abilities.Item.Cd7jwLDbObzXkDsT",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.81-basic-compendia.bx-abilities.Item.BfuKdR6BhFyfs68d",
+        "level": 4
+      },
+      {
+        "uuid": "Compendium.81-basic-compendia.bx-abilities.Item.BozMX9dhJRo5Cqvg",
+        "level": 10
+      }
+    ],
+    "armour": [
+      "leather"
+    ],
+    "armourText": "Leather armour only; no shields",
+    "weapons": [],
+    "weaponsText": "Any weapon",
+    "stealthSkills": [
+      "Open Locks",
+      "Find or Remove Traps",
+      "Pick Pockets",
+      "Move Silently",
+      "Climb Sheer Surfaces",
+      "Hide in Shadows",
+      "Hear Noise"
+    ],
+    "demihuman": false,
+    "level": 1,
+    "xp": 0,
+    "xpBonusOverride": null
+  },
+  "effects": [],
+  "sort": 6000,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!jzYzXjDtLM1PX9HE"
+}

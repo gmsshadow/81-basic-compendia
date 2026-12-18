@@ -1,0 +1,175 @@
+{
+  "_id": "iThggXwetvNHcNWL",
+  "name": "Grab Grass",
+  "type": "monster",
+  "img": "icons/svg/mystery-man.svg",
+  "sort": 0,
+  "system": {
+    "retainer": {
+      "enabled": false,
+      "loyalty": 0,
+      "wage": ""
+    },
+    "hp": {
+      "hd": "1d8",
+      "value": 4,
+      "max": 4
+    },
+    "ac": {
+      "value": 9,
+      "mod": 0
+    },
+    "aac": {
+      "value": 10,
+      "mod": 0
+    },
+    "thac0": {
+      "value": 19,
+      "bba": 0,
+      "mod": {
+        "missile": 0,
+        "melee": 0
+      }
+    },
+    "saves": {
+      "death": {
+        "value": 14
+      },
+      "wand": {
+        "value": 15
+      },
+      "paralysis": {
+        "value": 16
+      },
+      "breath": {
+        "value": 17
+      },
+      "spell": {
+        "value": 18
+      }
+    },
+    "movement": {
+      "base": 0,
+      "value": ""
+    },
+    "initiative": {
+      "value": 0,
+      "mod": 0
+    },
+    "languages": {
+      "value": []
+    },
+    "details": {
+      "biography": "<p><em>Plant</em></p><table><tr><th>Armour Class</th><td>9</td></tr><tr><th>Hit Dice</th><td>1 per 5’ square (M-G)</td></tr><tr><th>Move</th><td>none</td></tr><tr><th>Attacks</th><td>1 grab</td></tr><tr><th>Damage</th><td>none</td></tr><tr><th>No. Appearing</th><td>not applicable</td></tr><tr><th>Save As</th><td>Normal Man</td></tr><tr><th>Morale</th><td>12</td></tr><tr><th>Treasure Type</th><td>Nil</td></tr><tr><th>Alignment</th><td>Neutral</td></tr><tr><th>XP</th><td>10</td></tr></table><p>Special abilities and full description: <strong>B/X Rules Omnibus, page 84</strong>.</p>",
+      "alignment": "Neutral",
+      "xp": 10,
+      "specialAbilities": 0,
+      "treasure": {
+        "table": "",
+        "type": ""
+      },
+      "appearing": {
+        "d": "",
+        "w": ""
+      },
+      "morale": 12,
+      "movement": "none"
+    },
+    "attacks": "1 grab",
+    "spells": {
+      "enabled": false
+    },
+    "config": {}
+  },
+  "prototypeToken": {
+    "name": "Grab Grass",
+    "displayName": 20,
+    "actorLink": false,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "hp"
+    },
+    "lockRotation": true,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg",
+      "fit": "contain"
+    },
+    "width": 1,
+    "height": 1
+  },
+  "items": [
+    {
+      "_id": "YVpf9AInRZtri4LQ",
+      "name": "Grab",
+      "type": "weapon",
+      "img": "systems/ose/assets/default/weapon.png",
+      "sort": 400000,
+      "flags": {},
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "ose",
+        "systemVersion": "3.7.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!iThggXwetvNHcNWL.YVpf9AInRZtri4LQ",
+      "system": {
+        "description": "",
+        "quantity": {
+          "value": 1,
+          "max": 0
+        },
+        "weight": 0,
+        "cost": 0,
+        "containerId": "",
+        "save": "",
+        "equipped": false,
+        "range": {
+          "short": 0,
+          "medium": 0,
+          "long": 0
+        },
+        "pattern": "green",
+        "damage": "",
+        "bonus": 0,
+        "tags": [],
+        "slow": false,
+        "missile": false,
+        "melee": true,
+        "counter": {
+          "value": 1,
+          "max": 1
+        },
+        "itemslots": 1
+      }
+    }
+  ],
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!actors!iThggXwetvNHcNWL"
+}

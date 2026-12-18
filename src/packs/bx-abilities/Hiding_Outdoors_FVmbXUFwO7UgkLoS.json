@@ -1,0 +1,39 @@
+{
+  "_id": "FVmbXUFwO7UgkLoS",
+  "name": "Hiding (Outdoors)",
+  "type": "ability",
+  "img": "systems/ose/assets/default/ability.png",
+  "system": {
+    "save": "",
+    "pattern": "white",
+    "requirements": "Halfling",
+    "roll": "1d100",
+    "rollType": "below",
+    "rollTarget": 90,
+    "targetFrom": "",
+    "noTableLink": false,
+    "exploration": "",
+    "blindroll": true,
+    "description": "<p>In woods or undergrowth a halfling can vanish from sight, with only a 10% chance of being detected.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!FVmbXUFwO7UgkLoS"
+}

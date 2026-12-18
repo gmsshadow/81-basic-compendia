@@ -1,0 +1,38 @@
+{
+  "_id": "PugLpqYYvREkWo31",
+  "name": "Invisible Stalker",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "",
+    "lvl": 6,
+    "class": "Magic-User",
+    "castAs": "",
+    "duration": "Special",
+    "range": "Caster",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>Summons an invisible stalker that carries out one task for the caster, whatever the distance, until it is done.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 600,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!PugLpqYYvREkWo31"
+}

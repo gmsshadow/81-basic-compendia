@@ -1,0 +1,38 @@
+{
+  "_id": "kboHNpWICJMWBFYi",
+  "name": "Cure Serious Wounds / Cause Serious Wounds",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "",
+    "lvl": 4,
+    "class": "Cleric",
+    "castAs": "",
+    "duration": "Permanent",
+    "range": "Touch",
+    "roll": "2d6+2",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>Heals 4–14 (2d6+2) hit points of a living creature touched. Reversed, it inflicts 4–14 damage on a creature hit with a melee attack roll.</p><p><strong>Reversible:</strong> Cause Serious Wounds.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 400,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!kboHNpWICJMWBFYi"
+}

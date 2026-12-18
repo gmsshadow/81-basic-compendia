@@ -1,0 +1,38 @@
+{
+  "_id": "g6qXQk3DdXQOcjlY",
+  "name": "Resist Fire",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "",
+    "lvl": 2,
+    "class": "Cleric",
+    "castAs": "",
+    "duration": "2 turns",
+    "range": "30′",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>One creature is unharmed by normal fire and gains +2 to saves against magical fire and fire breath, taking 1 less damage per die from such attacks.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 200,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!g6qXQk3DdXQOcjlY"
+}

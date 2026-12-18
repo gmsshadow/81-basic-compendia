@@ -1,0 +1,38 @@
+{
+  "_id": "4xjnUKquz6tuqz5b",
+  "name": "Magic Missile",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "",
+    "lvl": 1,
+    "class": "Magic-User",
+    "castAs": "",
+    "duration": "1 turn",
+    "range": "150′",
+    "roll": "1d6+1",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>Fires a glowing arrow that always hits a visible target for 2–7 (1d6+1) damage. The caster gains two more missiles at 6th, 11th and 16th level.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 100,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!4xjnUKquz6tuqz5b"
+}

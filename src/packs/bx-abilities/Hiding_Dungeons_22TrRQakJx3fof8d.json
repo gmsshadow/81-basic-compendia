@@ -1,0 +1,39 @@
+{
+  "_id": "22TrRQakJx3fof8d",
+  "name": "Hiding (Dungeons)",
+  "type": "ability",
+  "img": "systems/ose/assets/default/ability.png",
+  "system": {
+    "save": "",
+    "pattern": "white",
+    "requirements": "Halfling",
+    "roll": "1d6",
+    "rollType": "below",
+    "rollTarget": 2,
+    "targetFrom": "",
+    "noTableLink": false,
+    "exploration": "",
+    "blindroll": true,
+    "description": "<p>In dungeons, a halfling with cover such as shadows who stays still and quiet goes unseen on 1–2 on 1d6.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!22TrRQakJx3fof8d"
+}

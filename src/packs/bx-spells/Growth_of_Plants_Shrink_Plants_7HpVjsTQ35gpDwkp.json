@@ -1,0 +1,38 @@
+{
+  "_id": "7HpVjsTQ35gpDwkp",
+  "name": "Growth of Plants / Shrink Plants",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "",
+    "lvl": 4,
+    "class": "Magic-User",
+    "castAs": "",
+    "duration": "Special",
+    "range": "120′",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>Makes normal plants in an area up to 3,000 square feet grow into a thick, near-impassable tangle. Reversed, it shrinks such growth.</p><p><strong>Reversible:</strong> Shrink Plants.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 400,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!7HpVjsTQ35gpDwkp"
+}

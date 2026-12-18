@@ -1,0 +1,39 @@
+{
+  "_id": "GcJaH0ExMqJm2Eyn",
+  "name": "Turn Undead",
+  "type": "ability",
+  "img": "systems/ose/assets/default/ability.png",
+  "system": {
+    "save": "",
+    "pattern": "white",
+    "requirements": "Cleric",
+    "roll": "2d6",
+    "rollType": "above",
+    "rollTarget": 7,
+    "targetFrom": "",
+    "noTableLink": false,
+    "exploration": "",
+    "blindroll": false,
+    "description": "<p>When undead are within 60′, the cleric may try to Turn them instead of attacking. Find the cleric's level and the undead type on the <em>Clerics vs. Undead</em> table on the class.</p><p><strong>–</strong>: no effect. <strong>Number</strong>: roll 2d6 and turn on that number or more. <strong>T</strong>: turned automatically. <strong>D</strong>: destroyed (dispelled) automatically.</p><p>On a success, roll 2d6 for the total Hit Dice affected, weakest first; at least one creature is always affected. Turned undead will not touch the cleric and flee if they can.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!GcJaH0ExMqJm2Eyn"
+}

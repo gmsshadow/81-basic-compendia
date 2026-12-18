@@ -1,0 +1,38 @@
+{
+  "_id": "954ZF98pYc4xLaG4",
+  "name": "Geas / Remove Geas",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "spell",
+    "lvl": 6,
+    "class": "Magic-User",
+    "castAs": "",
+    "duration": "Special",
+    "range": "30′",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>Compels a creature to perform or avoid a task (save vs. Spells to resist). Ignoring it brings growing penalties until the creature obeys or dies. Reversed, it removes a geas.</p><p><strong>Reversible:</strong> Remove Geas.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 600,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!954ZF98pYc4xLaG4"
+}

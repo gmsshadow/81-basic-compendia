@@ -1,0 +1,38 @@
+{
+  "_id": "AGUjzrSf7Q66dmdb",
+  "name": "Feeblemind",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "spell",
+    "lvl": 5,
+    "class": "Magic-User",
+    "castAs": "",
+    "duration": "Indefinite",
+    "range": "240′",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>Reduces a spellcaster to the intellect of an animal, unable to cast spells, until dispelled. Magic-users and elves save vs. Spells at −4.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 500,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!AGUjzrSf7Q66dmdb"
+}

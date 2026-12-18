@@ -1,0 +1,38 @@
+{
+  "_id": "VA93mu1Vc9CeKGfc",
+  "name": "Contact Higher Plane",
+  "type": "spell",
+  "img": "systems/ose/assets/default/spell.png",
+  "system": {
+    "save": "",
+    "lvl": 5,
+    "class": "Magic-User",
+    "castAs": "",
+    "duration": "Special",
+    "range": "Caster",
+    "roll": "",
+    "memorized": 0,
+    "cast": 0,
+    "description": "<p>The caster asks questions of a being on another plane, choosing how far to reach. Higher planes allow more questions and truer answers but risk insanity for weeks.</p>",
+    "tags": []
+  },
+  "effects": [],
+  "sort": 500,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "folder": null,
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "ose",
+    "systemVersion": "3.7.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!VA93mu1Vc9CeKGfc"
+}
