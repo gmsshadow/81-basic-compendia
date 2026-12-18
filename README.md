@@ -8,7 +8,7 @@ B/X as written. No separate game system is needed: OSE is a restatement of B/X, 
 ## Install
 
 1. In Foundry's *Add-on Modules* tab choose *Install Module* and paste this manifest URL:
-   `https://github.com/gmsshadow/81-basic-compendia/releases/latest/download/module.json`
+   `https://raw.githubusercontent.com/gmsshadow/81-basic-compendia/refs/heads/main/module.json`
    (or unzip a release zip into `Data/modules/` so the path is `Data/modules/81-basic-compendia/module.json`).
 2. Install the **Old-School Essentials** system (3.7.0+) from Foundry's system browser.
 3. Restart Foundry, open an OSE world, and enable **81 Basic Compendia** in *Manage Modules*.
@@ -35,8 +35,9 @@ page of the *B/X Rules Omnibus* where its full description is found.
 - `tools/build.py` regenerates `src/packs/` from `tools/data_classes.py`, `tools/data_spells.py` and
   `data/monsters-raw.json` (monster stat blocks extracted from the B/X Rules Omnibus).
 - `npm install`, then `npm run all` (build + compile) or `npm run compile` after editing JSON by hand.
-- Publishing a GitHub release tagged e.g. `v1.0.1` builds the zip and attaches it with `module.json`,
-  which the manifest URL above points to.
+- The manifest URL installs straight from `main` (the download is the branch archive). Raise `version` in
+  `module.json` when you change anything, so Foundry offers the update. Publishing a GitHub release also builds a
+  standalone zip via `.github/workflows/release.yml`.
 
 ## Notice
 
